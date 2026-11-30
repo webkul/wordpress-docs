@@ -9,7 +9,7 @@ Efficient catalog management is the foundation of any thriving multi-vendor mark
 
 <a class="doc-image-link" href="./assets/vendor-product-management.webp"><img src="./assets/vendor-product-management.webp" alt="Vendor Product Management Overview" /></a>
 
-This guide covers the complete product management lifecycle: exploring the three product onboarding pathways, creating products using the guided 3-step wizard or the streamlined single-page form, utilizing the interactive **Listing Completeness** gauge, tailoring the form navigation layout in **Site Setting**, and navigating the product approval workflow.
+This guide covers the complete product management lifecycle: exploring the three product onboarding pathways, creating products using the guided 3-step wizard, utilizing the interactive **Listing Completeness** gauge, tailoring the form navigation layout in **Site Setting**, and navigating the product approval workflow.
 
 ---
 
@@ -130,8 +130,8 @@ When vendors navigate to list a product by clicking **Add Product** or opening *
   <span class="wkmp-pathway-lead__text">If the product doesn't exist, create your own.</span>
 </div>
 
-Vendors build original standalone or complex listings from scratch using the guided wizard or single-page form:
-- Guided 3-Step Stepper Wizard or Single-Page ("In One Go") mode
+Vendors build original standalone or complex listings from scratch using the guided wizard:
+- Structured 3-Step Stepper Wizard (Basics → Details → Complete Listing)
 - AI-powered content generation (Magic AI title & description)
 - Simple, Variable, Grouped, and External product architectures
 - Multi-category taxonomy assignment & stock management
@@ -168,9 +168,11 @@ Vendors import or update hundreds of catalog listings or offers simultaneously:
 
 ---
 
+<span id="adding-a-new-product-3-step-wizard-vs-in-one-go"></span>
+
 ## Adding a New Product: The 3-Step Wizard Flow
 
-When clicking **Create New Products**, the vendor is directed to the structured 3-step product creation wizard. The marketplace guides sellers sequentially through three progressive stages to ensure completeness before publishing:
+When clicking **Create New Products**, the vendor is directed to the structured 3-step product creation wizard. The marketplace exclusively supports this sequential 3-step workflow to ensure product completeness and data integrity before publishing (single-page or "in one go" product creation is not supported):
 
 <div class="wkmp-mode-grid">
   <div class="wkmp-mode-card" style="grid-column: 1 / -1;">
@@ -198,8 +200,8 @@ When clicking **Create New Products**, the vendor is directed to the structured 
 </div>
 
 ::: tip Stepper Banner Visibility vs. Form Navigation
-- **Product Stepper Toggle:** In **Settings > Site Setting**, toggling the **Product Stepper** on or off only shows or hides the Step 1–3 progress banner UI. It does not convert the creation workflow into a single-page form; creation always follows the structured 3-step sequence.
-- **Form Navigation Layouts:** The **Form navigation** setting (Horizontal Tabs, Vertical Tabs, or Stacked Form) controls how the multiple cards and sections are arranged on the **Step 3 (Complete Listing / Product Editor)** form.
+- **Product Stepper Toggle:** In **Settings > Site Setting**, toggling the **Product Stepper** on or off only shows or hides the Step 1–3 progress banner UI and step names at the top of the creation screens. It does not convert the creation workflow into a single-page form; product creation always follows the structured 3-step sequence.
+- **Form Navigation Layouts:** The **Form navigation** setting (Horizontal Tabs, Vertical Tabs, or Stacked Form) controls how the multiple operational cards and tabs are structured exclusively on the **Step 3 (Complete Listing)** and product editing forms where multiple tabs or cards are present for filling detailed product information. It does not alter the sequential 3-step creation process.
 :::
 
 ---
@@ -631,8 +633,8 @@ Vendors can choose how the 7 sections of their product editing workspace are vis
 - **Control:** Checkbox toggle (`wkmp_site_settings[show_stepper]`)
 - **Description:** *"Show the Step 1–3 progress on the add and edit product screens."*
 - **Usage:**
-  - **Checked (Enabled):** Displays the guided Step 1, Step 2, and Step 3 progress bar on product creation and editing screens.
-  - **Unchecked (Disabled):** Removes step banners from the product creation and editing forms.
+  - **Checked (Enabled):** Displays the visual Step 1, Step 2, and Step 3 progress bar and step labels across product creation and editing screens.
+  - **Unchecked (Disabled):** Hides the top step banner UI and step labels. *(Note: Hiding the banner does not convert product creation into a single-page flow; the workflow remains a sequential 3-step wizard).*
 
 ### 2. Listing Completeness Toggle
 - **Field Label:** `Listing Completeness`
@@ -646,6 +648,7 @@ Vendors can choose how the 7 sections of their product editing workspace are vis
 - **Field Label:** `Form navigation`
 - **Control:** Dropdown selector (`wkmp_site_settings[layout]`)
 - **Description:** *"Choose how the sections of the edit product form are laid out."*
+- **Scope & Behavior:** Customizes the internal layout structure of **Step 3 (Complete Listing)** and the subsequent **Product Editor** screens where multiple tabs/cards are present for filling detailed product information (it does not alter the sequential 3-step creation flow).
 - **Available Layouts:**
 
 | Layout Option | Value | Visual Behavior & Ideal Use Case |

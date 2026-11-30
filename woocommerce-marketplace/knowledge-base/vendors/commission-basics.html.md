@@ -7,7 +7,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/
 
 You set the marketplace commission from the admin, and per-vendor rules are supported. When an order is placed, each vendor's earning is the sale amount minus your commission.
 
-- Configure it under the plugin's commission settings. See [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- Configure it under the plugin's commission settings. See [Default Commission Configuration](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission).
 - For rules beyond a single marketplace-wide rate, the [Advanced Commission add-on](https://store.webkul.com/woocommerce-multi-vendor-commission.html) adds tiered and category-based rules.
 
 ::: warning ⏳ Pending verified answer

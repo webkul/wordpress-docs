@@ -8,69 +8,45 @@ Canonical site: https://wpdoc.webkul.com/woocommerce-marketplace/
 
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/ -->
 
-<section class="stats">
-  <div class="stat">
-    <img class="badge-img" src="https://wpdoc.webkul.com/woocommerce-marketplace/assets/woocommerce-featured-author.webp" alt="CodeCanyon Featured Author">
-    <div class="badge-label">CodeCanyon<br><strong>Featured Author</strong></div>
-  </div>
-  <a class="stat" href="https://codecanyon.net/user/webkul" target="_blank" rel="noopener">
-    <img class="badge-img" src="https://wpdoc.webkul.com/woocommerce-marketplace/assets/author-level-10.webp" alt="CodeCanyon Author Level 10">
-    <div class="badge-label">CodeCanyon<br><strong>Author Level 10</strong></div>
-  </a>
-  <div class="stat">
-    <img class="badge-img" src="https://wpdoc.webkul.com/woocommerce-marketplace/assets/github.webp" alt="WooCommerce Core Contributor">
-    <div class="badge-label">WooCommerce<br><strong>Core Contributor</strong></div>
-  </div>
-  <a class="stat" href="https://www.google.com/search?q=webkul#lrd=0x390ce561c5555555:0xcfb40ae166ce6c21,1" target="_blank" rel="noopener">
-    <svg class="badge-img g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"></path></svg>
-    <div class="badge-label"><span class="g-rating">4.5</span> <span class="stars">★★★★★</span><br><strong>Google Review</strong></div>
-  </a>
-</section>
+# WooCommerce Multi-Vendor Marketplace Documentation
 
-<section class="home-learn" aria-label="Get started and learn more">
-  <div class="home-learn-grid">
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">1</span>
-        <h2>Set up</h2>
-      </div>
-      <p>Install the plugin and configure your marketplace foundations.</p>
-      <nav aria-label="Set up guides">
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/">Introduction</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/features.html">Features</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html">Installation</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html">General settings</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/video-tutorials.html">Video Tutorials</a>
-      </nav>
-    </div>
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">2</span>
-        <h2>Configure the marketplace</h2>
-      </div>
-      <p>Shape commissions, payouts, endpoints, and the seller experience.</p>
-      <nav aria-label="Configure the marketplace guides">
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html">Commission management</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html">Withdrawal settings</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-endpoints.html">Endpoints</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-seller-central.html">Seller Central</a>
-      </nav>
-    </div>
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">3</span>
-        <h2>Run day to day</h2>
-      </div>
-      <p>Manage vendors, products, orders, and customer flows.</p>
-      <nav aria-label="Run day to day guides">
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-dashboard.html">Vendor dashboard</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-order-management.html">Vendor orders</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html">Vendor &amp; product assignment</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-order-placement.html">Customer order placement</a>
-      </nav>
-    </div>
-  </div>
-</section>
+Welcome to the official documentation for Webkul's WooCommerce Multi-Vendor Marketplace plugin. This comprehensive guide covers everything required to build, operate, and scale a multi-seller commerce platform on WordPress and WooCommerce.
+
+## Quick Overview & Architecture
+
+The WooCommerce Multi-Vendor Marketplace plugin transforms an existing WooCommerce store into an online marketplace with multiple independent sellers. Vendors gain individual storefronts, dedicated dashboards, product management capabilities, order fulfilment workflows, and earnings transparency, while store administrators maintain complete oversight of commissions, vendor approvals, product catalogs, and payouts.
+
+### Key Guide Sections
+
+1. **Getting Started & Setup**:
+   - Understand system prerequisites, server configurations, and installation procedures.
+   - Configure global marketplace foundations, permalinks, and initial vendor registration workflows.
+   - Explore marketplace features and compatible Elementor shortcodes.
+
+2. **Store Administration Guide**:
+   - Manage license keys, general settings, endpoints, and admin notifications.
+   - Configure flexible commission tiers (fixed, percentage, or category-based).
+   - Set up automatic or manual vendor withdrawal rules and payout gateways.
+   - Control product approval policies, staff privileges, and storefront pickup options.
+
+3. **Vendor Workflows & Dashboard**:
+   - Access the intuitive seller dashboard for real-time sales and order tracking.
+   - Add simple, variable, or digital products, import/export catalogs via bulk CSV, and manage live stock.
+   - Process customer orders, print shipping invoices, track payouts, and manage vacation modes.
+
+4. **Customer Marketplace Experience**:
+   - Browse multi-vendor product listings, vendor profile shops, and customer review systems.
+   - Add items from multiple vendors into a unified cart and complete single or split checkouts.
+   - Track per-seller order shipments and submit vendor reviews or support inquiries.
+
+5. **Magic AI & Generative Commerce**:
+   - Automate product title, description, and meta content generation using AI prompts.
+   - Enhance product catalog imagery with automated image thumbnail enhancement tools.
+   - Administer AI token usage quotas, provider endpoints, and prompt engineering parameters.
+
+6. **Help Center & Technical Support**:
+   - Access common troubleshooting guides for activation, permalink updates, and menu visibility.
+   - Open dedicated support tickets through Webkul UVdesk for technical assistance and customization.
 
 ---
 
@@ -1168,7 +1144,7 @@ Ensure the marketplace module is active and configure how your platform collects
 
 <div class="qs-guide-footer">
 
-- **Detailed Guides**: See [Installation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html), [General Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html), and [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- **Detailed Guides**: See [Installation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html) and [General Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html).
 
 </div>
 
@@ -2002,8 +1978,8 @@ Configures the default commission structure applied to vendor sales when no cust
   - Admin Commission: **$12** ($2 fixed + $10 percentage)
   - Vendor Receives: **$88**
 
-::: info Commission Management & Order Tracking
-For detailed instructions on viewing commission breakdowns in marketplace orders, tracking admin earnings versus vendor payouts, and configuring custom vendor-specific commission overrides, see the [Commission Management](./commission-management.html) guide.
+::: info Commission Tracking & Vendor Overrides
+For detailed instructions on viewing commission breakdowns in marketplace orders and tracking admin earnings versus vendor payouts, see [Vendor Orders](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-order-management.html) and [Vendor Payouts](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html). To configure custom vendor-specific commission overrides, see [Vendor & Product Assignment](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html).
 :::
 
 ---
@@ -2347,7 +2323,7 @@ Enables vendors to import multiple products at once using CSV files, speeding up
 
 ---
 
-- **Detailed Guides**: See [Vendor Product Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-product-management.html), [Bulk Upload Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/bulk-upload.html), and [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- **Detailed Guides**: See [Vendor Product Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-product-management.html) and [Bulk Upload Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/bulk-upload.html).
 
 ---
 
@@ -5317,7 +5293,7 @@ Under the **Commission** tab (`tab=commission&tab-action=manage&seller-id=X`), a
 3. **Save Override**: Click **Save** to apply the vendor-level rates.
 
 ::: tip Commission Hierarchy
-Vendor-level commission rates take priority over global commission rules configured under [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html). If left unset, the marketplace defaults to the storewide commission formula.
+Vendor-level commission rates take priority over global commission rules configured under [General Settings – Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission). If left unset, the marketplace defaults to the storewide commission formula.
 :::
 
 ---
@@ -6803,7 +6779,7 @@ Vendor funds progress through a clear lifecycle from customer purchase to final 
 **Net Vendor Payout (`Total Amt`)** = `(Product Total + Eligible Shipping + Eligible Tax) − Admin Commission`
 
 - **Product Total**: Gross sales value of the vendor's line items.
-- **Admin Commission**: Platform fee configured under [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- **Admin Commission**: Platform fee configured under [Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission).
 - **Shipping & Tax**: Distributed according to the marketplace's configured shipping and tax policies.
 :::
 
@@ -6832,7 +6808,7 @@ When clicking **Export CSV**, the generated spreadsheet contains complete financ
 ## Related Documentation
 
 - [Configuration – Withdrawal](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html): Set up minimum withdrawal limits, automated schedules, and payment gateways.
-- [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html): Configure fixed and percentage commission rates for marketplace vendors.
+- [General Settings – Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission): Configure fixed and percentage commission rates for marketplace vendors.
 - [Vendor Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html): Manage seller profiles, review vendor registrations, and audit individual balances.
 - [Vendor Order Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-order-management.html): Review marketplace orders, customer payments, and fulfillment statuses.
 
@@ -9923,7 +9899,7 @@ Efficient catalog management is the foundation of any thriving multi-vendor mark
 
 <a class="doc-image-link" href="./assets/vendor-product-management.webp"><img src="./assets/vendor-product-management.webp" alt="Vendor Product Management Overview" /></a>
 
-This guide covers the complete product management lifecycle: exploring the three product onboarding pathways, creating products using the guided 3-step wizard or the streamlined single-page form, utilizing the interactive **Listing Completeness** gauge, tailoring the form navigation layout in **Site Setting**, and navigating the product approval workflow.
+This guide covers the complete product management lifecycle: exploring the three product onboarding pathways, creating products using the guided 3-step wizard, utilizing the interactive **Listing Completeness** gauge, tailoring the form navigation layout in **Site Setting**, and navigating the product approval workflow.
 
 ---
 
@@ -10044,8 +10020,8 @@ When vendors navigate to list a product by clicking **Add Product** or opening *
   <span class="wkmp-pathway-lead__text">If the product doesn't exist, create your own.</span>
 </div>
 
-Vendors build original standalone or complex listings from scratch using the guided wizard or single-page form:
-- Guided 3-Step Stepper Wizard or Single-Page ("In One Go") mode
+Vendors build original standalone or complex listings from scratch using the guided wizard:
+- Structured 3-Step Stepper Wizard (Basics → Details → Complete Listing)
 - AI-powered content generation (Magic AI title & description)
 - Simple, Variable, Grouped, and External product architectures
 - Multi-category taxonomy assignment & stock management
@@ -10082,9 +10058,11 @@ Vendors import or update hundreds of catalog listings or offers simultaneously:
 
 ---
 
+<span id="adding-a-new-product-3-step-wizard-vs-in-one-go"></span>
+
 ## Adding a New Product: The 3-Step Wizard Flow
 
-When clicking **Create New Products**, the vendor is directed to the structured 3-step product creation wizard. The marketplace guides sellers sequentially through three progressive stages to ensure completeness before publishing:
+When clicking **Create New Products**, the vendor is directed to the structured 3-step product creation wizard. The marketplace exclusively supports this sequential 3-step workflow to ensure product completeness and data integrity before publishing (single-page or "in one go" product creation is not supported):
 
 <div class="wkmp-mode-grid">
   <div class="wkmp-mode-card" style="grid-column: 1 / -1;">
@@ -10112,8 +10090,8 @@ When clicking **Create New Products**, the vendor is directed to the structured 
 </div>
 
 ::: tip Stepper Banner Visibility vs. Form Navigation
-- **Product Stepper Toggle:** In **Settings > Site Setting**, toggling the **Product Stepper** on or off only shows or hides the Step 1–3 progress banner UI. It does not convert the creation workflow into a single-page form; creation always follows the structured 3-step sequence.
-- **Form Navigation Layouts:** The **Form navigation** setting (Horizontal Tabs, Vertical Tabs, or Stacked Form) controls how the multiple cards and sections are arranged on the **Step 3 (Complete Listing / Product Editor)** form.
+- **Product Stepper Toggle:** In **Settings > Site Setting**, toggling the **Product Stepper** on or off only shows or hides the Step 1–3 progress banner UI and step names at the top of the creation screens. It does not convert the creation workflow into a single-page form; product creation always follows the structured 3-step sequence.
+- **Form Navigation Layouts:** The **Form navigation** setting (Horizontal Tabs, Vertical Tabs, or Stacked Form) controls how the multiple operational cards and tabs are structured exclusively on the **Step 3 (Complete Listing)** and product editing forms where multiple tabs or cards are present for filling detailed product information. It does not alter the sequential 3-step creation process.
 :::
 
 ---
@@ -10545,8 +10523,8 @@ Vendors can choose how the 7 sections of their product editing workspace are vis
 - **Control:** Checkbox toggle (`wkmp_site_settings[show_stepper]`)
 - **Description:** *"Show the Step 1–3 progress on the add and edit product screens."*
 - **Usage:**
-  - **Checked (Enabled):** Displays the guided Step 1, Step 2, and Step 3 progress bar on product creation and editing screens.
-  - **Unchecked (Disabled):** Removes step banners from the product creation and editing forms.
+  - **Checked (Enabled):** Displays the visual Step 1, Step 2, and Step 3 progress bar and step labels across product creation and editing screens.
+  - **Unchecked (Disabled):** Hides the top step banner UI and step labels. *(Note: Hiding the banner does not convert product creation into a single-page flow; the workflow remains a sequential 3-step wizard).*
 
 ### 2. Listing Completeness Toggle
 - **Field Label:** `Listing Completeness`
@@ -10560,6 +10538,7 @@ Vendors can choose how the 7 sections of their product editing workspace are vis
 - **Field Label:** `Form navigation`
 - **Control:** Dropdown selector (`wkmp_site_settings[layout]`)
 - **Description:** *"Choose how the sections of the edit product form are laid out."*
+- **Scope & Behavior:** Customizes the internal layout structure of **Step 3 (Complete Listing)** and the subsequent **Product Editor** screens where multiple tabs/cards are present for filling detailed product information (it does not alter the sequential 3-step creation flow).
 - **Available Layouts:**
 
 | Layout Option | Value | Visual Behavior & Ideal Use Case |
@@ -18405,105 +18384,6 @@ To request a new withdrawal:
 
 ---
 
-<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html -->
-
-# Commission Management
-
-<a class="doc-image-link" href="./assets/marketplace-settings.webp"><img src="./assets/marketplace-settings.webp" alt="Marketplace Commission Settings" /></a>
-
-The **Commission Management** feature allows the admin to define how commissions are calculated and distributed between the admin and vendors.
-
----
-
-## Global Commission Configuration
-
-- The admin can set a **Fixed Commission** and a **Percentage Commission**.
-- These commission rules apply to **all vendors** by default.
-- Configuration path:
-  - **Marketplace → Settings → General → Default Commission**
-
-::: info Global Default Commission Configuration
-To configure the platform-wide fallback commission structure (fixed flat amount, percentage rate, or combined model) and discount deductions, visit the [Default Commission Configuration](./configuration-general-settings.html#default-commission) in General Settings.
-:::
-
----
-
-## Commission Calculation Example
-
-- Fixed Commission: **5 USD**
-- Percentage Commission: **10%**
-- Product Price: **100 USD**
-
-### Calculation
-
-- Percentage Commission: 10% of 100 USD = **10 USD**
-- Fixed Commission: **5 USD**
-- **Total Admin Commission:** 15 USD
-- **Vendor Earnings:** 85 USD
-
----
-
-## Order Management (Commission View)
-
-The commission details are visible from the **Orders section** and not from the Commission settings page.
-
-### Navigation Path
-
-- Go to **Marketplace → Orders**
-- This opens the **Marketplace Orders listing page**
-
-### Commission Details in Orders
-
-Under the **Orders** tab, the admin can view detailed commission-related information for each order.
-
-#### Visible Columns
-
-- Order ID
-- Product
-- Quantity
-- Product Total
-- Shipping
-- Discount
-- **Total Commission**
-- **Total Vendor Amount**
-- Action
-
-This section helps the admin track:
-- Commission earned per order
-- Final payable amount to the vendor
-
-<a class="doc-image-link" href="./assets/sellers-orders-list.webp"><img src="./assets/sellers-orders-list.webp" alt="Seller Orders List" /></a>
-
----
-
-## Vendor-Specific Commission
-
-The admin can set a commission rate for an individual vendor from that vendor's own management view.
-
-### Navigation Path
-
-- Go to **Marketplace → Vendors**
-- The list of all registered vendors is displayed
-- Click the **Manage** button next to the vendor you want to update
-- In the vendor's management view (their profile), open the **Commissions** section
-
-For the full vendor management view, see [Manage Vendor](./vendor-management-and-product-assignment.html#manage-vendor).
-
-### Vendor Commission Configuration
-
-From the vendor's **Commissions** page, the admin can:
-
-- Set a **vendor-specific fixed commission**
-- Set a **vendor-specific percentage commission**
-- Override the **global commission settings** for this vendor
-- View the vendor's total sales and the admin commission earned
-
-> **Note:** Vendor-specific commission settings take precedence over global commission settings.
-
----
-
----
-
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/email-configurations.html -->
 
 # Email Configurations
@@ -18882,7 +18762,7 @@ The **Vendor Notification** section keeps vendors informed about important activ
       <nav class="hc-card__links" aria-label="Store owner links">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html">Installation</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html">General settings</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html">Commission management</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission">Default commission</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-panel-management.html">Admin panel</a>
       </nav>
     </div>
@@ -19284,7 +19164,7 @@ Shop URL rejected for every value? See [Shop URL "Already Exists"](../troublesho
 
 You set the marketplace commission from the admin, and per-vendor rules are supported. When an order is placed, each vendor's earning is the sale amount minus your commission.
 
-- Configure it under the plugin's commission settings. See [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- Configure it under the plugin's commission settings. See [Default Commission Configuration](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission).
 - For rules beyond a single marketplace-wide rate, the [Advanced Commission add-on](https://store.webkul.com/woocommerce-multi-vendor-commission.html) adds tiered and category-based rules.
 
 ::: warning ⏳ Pending verified answer

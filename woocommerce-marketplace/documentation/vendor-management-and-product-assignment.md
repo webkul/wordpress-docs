@@ -225,7 +225,7 @@ Under the **Commission** tab (`tab=commission&tab-action=manage&seller-id=X`), a
 3. **Save Override**: Click **Save** to apply the vendor-level rates.
 
 ::: tip Commission Hierarchy
-Vendor-level commission rates take priority over global commission rules configured under [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html). If left unset, the marketplace defaults to the storewide commission formula.
+Vendor-level commission rates take priority over global commission rules configured under [General Settings – Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission). If left unset, the marketplace defaults to the storewide commission formula.
 :::
 
 ---

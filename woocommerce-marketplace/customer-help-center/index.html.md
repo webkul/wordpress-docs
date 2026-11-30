@@ -22,7 +22,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/customer-help-center/
       <nav class="hc-card__links" aria-label="Store owner links">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html">Installation</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html">General settings</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html">Commission management</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission">Default commission</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-panel-management.html">Admin panel</a>
       </nav>
     </div>

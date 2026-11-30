@@ -236,7 +236,7 @@ Vendor funds progress through a clear lifecycle from customer purchase to final 
 **Net Vendor Payout (`Total Amt`)** = `(Product Total + Eligible Shipping + Eligible Tax) − Admin Commission`
 
 - **Product Total**: Gross sales value of the vendor's line items.
-- **Admin Commission**: Platform fee configured under [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- **Admin Commission**: Platform fee configured under [Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission).
 - **Shipping & Tax**: Distributed according to the marketplace's configured shipping and tax policies.
 :::
 
@@ -265,6 +265,6 @@ When clicking **Export CSV**, the generated spreadsheet contains complete financ
 ## Related Documentation
 
 - [Configuration – Withdrawal](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html): Set up minimum withdrawal limits, automated schedules, and payment gateways.
-- [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html): Configure fixed and percentage commission rates for marketplace vendors.
+- [General Settings – Default Commission](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission): Configure fixed and percentage commission rates for marketplace vendors.
 - [Vendor Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html): Manage seller profiles, review vendor registrations, and audit individual balances.
 - [Vendor Order Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-order-management.html): Review marketplace orders, customer payments, and fulfillment statuses.

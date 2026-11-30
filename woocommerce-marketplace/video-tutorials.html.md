@@ -194,7 +194,7 @@ Video tutorials for the **[Webkul WooCommerce Multi Vendor Marketplace plugin](h
     <div class="vt-card__body">
       <h3 class="vt-card__title"><a href="https://www.youtube.com/watch?v=XmDGb13xKFM&amp;list=PL8h9hTFOactZfCUyenny643EDHONlA7c9" target="_blank" rel="noopener">Advanced Commission</a></h3>
       <p class="vt-card__desc">Commission rules that go beyond the marketplace-wide rate.</p>
-      <a class="vt-card__link" href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html">Commission management</a>
+      <a class="vt-card__link" href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission">Default commission guide</a>
     </div>
   </article>
 

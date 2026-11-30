@@ -47,7 +47,7 @@ Ensure the marketplace module is active and configure how your platform collects
 
 <div class="qs-guide-footer">
 
-- **Detailed Guides**: See [Installation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html), [General Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html), and [Commission Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html).
+- **Detailed Guides**: See [Installation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html) and [General Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html).
 
 </div>
 

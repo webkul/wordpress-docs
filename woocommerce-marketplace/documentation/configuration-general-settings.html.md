@@ -35,8 +35,8 @@ Configures the default commission structure applied to vendor sales when no cust
   - Admin Commission: **$12** ($2 fixed + $10 percentage)
   - Vendor Receives: **$88**
 
-::: info Commission Management & Order Tracking
-For detailed instructions on viewing commission breakdowns in marketplace orders, tracking admin earnings versus vendor payouts, and configuring custom vendor-specific commission overrides, see the [Commission Management](./commission-management.html) guide.
+::: info Commission Tracking & Vendor Overrides
+For detailed instructions on viewing commission breakdowns in marketplace orders and tracking admin earnings versus vendor payouts, see [Vendor Orders](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-order-management.html) and [Vendor Payouts](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html). To configure custom vendor-specific commission overrides, see [Vendor & Product Assignment](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html).
 :::
 
 ---
