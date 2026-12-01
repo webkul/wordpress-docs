@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-
 
 # Which payout gateways are supported for seller disbursement?
 
-The **WooCommerce Multi-Vendor Marketplace** provides built-in support for flexible payment disbursement methods, allowing administrators to pay sellers across different countries, currencies, and banking systems.
+The **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** provides built-in support for flexible payment disbursement methods, allowing administrators to pay sellers across different countries, currencies, and banking systems.
 
 <a class="doc-image-link" href="./assets/withdrawal-settings.webp"><img src="./assets/withdrawal-settings.webp" alt="Admin Configuration - Supported Seller Withdrawal Payment Methods" /></a>
 

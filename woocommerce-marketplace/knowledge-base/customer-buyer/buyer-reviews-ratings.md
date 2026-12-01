@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/customer
 
 # How do buyer reviews and seller ratings work?
 
-In the **WooCommerce Multi-Vendor Marketplace**, customer reviews and star ratings empower shoppers to share genuine purchase feedback, evaluate seller reliability, and make well-informed buying choices.
+In the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer reviews and star ratings empower shoppers to share genuine purchase feedback, evaluate seller reliability, and make well-informed buying choices.
 
 <a class="doc-image-link" href="./assets/customer-vendor-review-rating-header.webp"><img src="./assets/customer-vendor-review-rating-header.webp" alt="Customer Vendor Reviews and Multi-Criteria Rating System Header" /></a>
 

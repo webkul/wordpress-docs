@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-
 
 # Why is a vendor unable to request a payout/withdrawal?
 
-In the **WooCommerce Multi-Vendor Marketplace**, sellers request disbursements of their accumulated earnings through their vendor dashboard.
+In the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, sellers request disbursements of their accumulated earnings through their vendor dashboard.
 
 <a class="doc-image-link" href="./assets/vendor-withdrawal-dashboard.webp"><img src="./assets/vendor-withdrawal-dashboard.webp" alt="Seller Withdrawal Dashboard and Payout Request Management Overview" /></a>
 

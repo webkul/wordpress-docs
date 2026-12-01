@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/customer
 
 # How do buyers flag or report inappropriate vendor listings?
 
-To maintain a secure, high-quality, and authentic marketplace shopping experience, the **WooCommerce Multi-Vendor Marketplace** includes a built-in **Customer Flag & Report** system.
+To maintain a secure, high-quality, and authentic marketplace shopping experience, the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** includes a built-in **Customer Flag & Report** system.
 
 <a class="doc-image-link" href="./assets/customer-flag-report-overview.webp"><img src="./assets/customer-flag-report-overview.webp" alt="Marketplace Customer Flag and Report System Overview" /></a>
 

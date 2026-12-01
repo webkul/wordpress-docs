@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-
 
 **Yes, it's mandatory.** The plugin adds vendor, shop, and Seller Central pages that only work once the rewrite rules are refreshed.
 
+<a class="doc-image-link" href="./assets/wp-permalinks-post-name.webp"><img src="./assets/wp-permalinks-post-name.webp" alt="WordPress Permalink Settings with Post Name Structure Selected" /></a>
+
 ## What to do
 
 1. Go to **Settings → Permalinks**.

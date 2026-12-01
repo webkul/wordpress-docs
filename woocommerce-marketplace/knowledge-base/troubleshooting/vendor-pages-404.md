@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/troubles
 
 Vendor dashboard, shop, or Seller Central URLs show **404 Not Found**. This means the permalink rewrite rules haven't been refreshed since installation.
 
+<a class="doc-image-link" href="./assets/marketplace-vendor-pages-permalinks.webp"><img src="./assets/marketplace-vendor-pages-permalinks.webp" alt="Marketplace General Settings Showing Vendor Page and Seller Central Page Permalink Notice" /></a>
+
 ## Fix
 
 1. Go to **Settings → Permalinks**.

@@ -5,38 +5,46 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-
 
 # Pre-sale FAQs
 
-Short answers to the questions people ask before buying.
+Find quick answers to the most common questions prospective marketplace store owners ask before purchasing the plugin.
+
+<a class="doc-image-link" href="./assets/key-features.webp"><img src="./assets/key-features.webp" alt="Webkul WooCommerce Multi-Vendor Marketplace Key Features" /></a>
 
 ## What does the plugin do?
 
-It turns a standard WooCommerce store into a **multi-vendor marketplace**: vendors register, open shop pages, list and manage products, handle their own orders, and request payouts, while you control approval, commissions, and settings. More in [About](https://wpdoc.webkul.com/woocommerce-marketplace/about.html) and [Features](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/features.html).
+It converts a standard WooCommerce store into a fully functional **multi-vendor marketplace**. Independent vendors can register, open personalized storefronts, list and manage products, fulfill orders, and request payouts, while the site administrator retains complete control over vendor approvals, marketplace commissions, payouts, and global settings.
+
+Read more in [About](https://wpdoc.webkul.com/woocommerce-marketplace/about.html) and our full [Features guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/features.html).
+
+## How many domains does a single license cover?
+
+A single plugin purchase includes lifetime usage for up to **2 domains**:
+
+- **1 Live Production domain** (e.g., `yourstore.com`)
+- **1 Staging or Development domain** (e.g., `staging.yourstore.com` or `dev.local`)
+
+Both environments are registered and validated through Webkul's self-service [License Validator Portal](https://license.aureuserp.com/). If you migrate development domains, you can unlink the inactive staging environment anytime without having to purchase a new license.
 
 ## What kind of marketplace can I build?
 
-Any multi-seller marketplace modeled on the big platforms. You supply the vendors, catalog, and branding. Common builds include:
+Any multi-seller eCommerce marketplace modeled after major industry leaders. Common implementations include:
 
-- **Amazon**-style general marketplace (many vendors, one catalog)
-- **eBay**-style listings marketplace
-- **Etsy**-style handmade / creator marketplace
-- **Souq / Noon**-style regional marketplace
-- **Flipkart**-style multi-category marketplace
+- **Amazon-style marketplace:** Shared catalog where multiple sellers can sell under existing products.
+- **Etsy-style creator marketplace:** Artisans and individual creators selling unique handmade items.
+- **eBay-style multi-seller portal:** Diverse merchant storefronts with independent inventory management.
+- **Hyperlocal & Regional marketplaces:** Multi-vendor grocery, food delivery, or regional retail platforms.
 
-The plugin provides the vendor onboarding, shop pages, commissions, and payouts; the look and niche are yours.
+## Is there a live interactive demo?
 
-## Is there a live demo?
+Yes. You can test both the customer, vendor, and administrator workflows on the official [live marketplace demo](https://wpdemo.webkul.com/woocommerce-marketplace/) prior to purchasing.
 
-Yes. Try the [live marketplace demo](https://wpdemo.webkul.com/woocommerce-marketplace/) before buying.
+## Can I extend the marketplace with add-ons?
 
-## Can I extend it with add-ons?
+Yes. Webkul offers a comprehensive ecosystem of over 50 compatible add-ons for custom requirements, including Split Cart, Shipping Zones, Vendor Vacation, Mobile Apps (Flutter/React Native), POS integration, Custom Product Options, and Wholesale B2B extensions on the [Webkul Store](https://store.webkul.com/).
 
-Yes. Payment gateways, shipping, tax, mobile apps, POS, split cart, quote system and more are sold separately on the [Webkul store](https://store.webkul.com/).
+## Is support and updates included?
 
-## Is support included?
+Yes. Webkul Store purchases come with **1 year of free updates and support** (6 months on Envato / CodeCanyon). Support requests and assistance are handled directly through Webkul's [UVdesk Ticket System](https://webkul.uvdesk.com/) and email ([support@webkul.com](mailto:support@webkul.com)).
 
-Yes. Support comes with your purchase through [uvDesk](https://webkul.uvdesk.com/). Please read [Before you open a ticket](../billing-support/before-you-open-a-ticket.html) first.
+Even after your support period ends, your plugin remains fully functional indefinitely. For full terms, see our [Pricing, refunds & support guide](../billing-support/pricing-refunds-support.html).
 
-::: warning ⏳ Pending verified answer
-**Pricing, what a license includes, and the refund policy** will be added from your official policy. See [Pricing, refunds & support](../billing-support/pricing-refunds-support.html).
-:::
-
-**Related:** [Requirements](./requirements.html) · [Install & activate](./install-and-activate.html)
+**Related:** [Requirements](./requirements.html) · [Install & activate](./install-and-activate.html) · [Pricing, refunds & support](../billing-support/pricing-refunds-support.html)
