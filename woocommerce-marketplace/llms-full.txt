@@ -18746,11 +18746,7 @@ The **Vendor Notification** section keeps vendors informed about important activ
 <section class="hc-hero">
   <h1 class="hc-hero__title">Hi. How can we help?</h1>
   <p class="hc-hero__sub">Search the documentation and help articles, or pick a topic below.</p>
-  <button type="button" class="hc-search" aria-label="Search the documentation">
-    <svg class="hc-search__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.3-4.3M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/></svg>
-    <span class="hc-search__label">Search the docs and help articles…</span>
-    <kbd class="hc-search__key">/</kbd>
-  </button>
+  <SearchBox class="hc-search" aria-label="Help Center" :hot-keys="[]" :locales="{ '/': { placeholder: 'Search docs and help articles…' } }" />
 </section>
 
 <section class="hc-section" aria-label="Find help by role">
@@ -19225,6 +19221,527 @@ For any of these now, please [contact us](https://wpdoc.webkul.com/woocommerce-m
 :::
 
 **Related:** [Before you open a ticket](./before-you-open-a-ticket.html) · [Install & activate](../getting-started/install-and-activate.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-api-keys.html -->
+
+# How to configure Magic AI API keys (OpenAI, Gemini, Grok)?
+
+**Magic AI** integrates with leading AI language and multimodal vision models to generate search-optimized product descriptions, extract attributes, and enhance product photography across your multi-vendor marketplace.
+
+<a class="doc-image-link" href="./assets/marketplace-admin-setting-gen-ai-provider.webp"><img src="./assets/marketplace-admin-setting-gen-ai-provider.webp" alt="Magic AI Provider API Keys Configuration Matrix" /></a>
+
+## Supported AI Providers
+
+Marketplace administrators can configure keys for multiple providers simultaneously:
+
+- **OpenAI:** GPT-4o, GPT-4o-mini, GPT-4 Turbo, and DALL-E 3 image generation.
+- **Google Gemini:** Gemini 1.5 Pro and Gemini 1.5 Flash (high speed and generous token context).
+- **xAI (Grok):** Grok-2 and Grok vision models.
+- **Groq:** Ultra-low latency inference using open weights (Llama 3, Mixtral).
+- **Anthropic Claude:** Claude 3.5 Sonnet and Claude 3 Haiku for high-precision copywriting.
+
+## Step-by-Step Configuration
+
+### 1. Access Provider Settings
+1. Log in to your WordPress Admin dashboard as an **Administrator**.
+2. Navigate to **Marketplace → Magic AI**.
+3. Select the **Provider Settings** or **API Keys** configuration tab.
+
+### 2. Enter Provider API Keys
+1. Obtain an active API key from the provider's developer console (e.g., [platform.openai.com](https://platform.openai.com/) or [aistudio.google.com](https://aistudio.google.com/)).
+2. Paste the private secret key into the respective provider input field (e.g., **OpenAI API Key**, **Gemini API Key**, or **xAI Grok API Key**).
+3. The system securely encrypts and stores the keys in the WordPress options table.
+
+### 3. Select Default Models & Test Connection
+1. Select your preferred default model for **Text Generation** and **Vision / Image Analysis**.
+2. Click the **Test Connection** button next to the configured provider.
+3. A successful response verifies that your API credentials have active billing and can communicate with the provider endpoint.
+4. Click **Save Changes** at the bottom of the section.
+
+::: tip Fallback Provider Routing
+You can configure multiple provider keys. If your primary provider experiences downtime or reaches rate limits, Magic AI can fall back to secondary providers to ensure uninterrupted seller operations.
+:::
+
+**Related:** [Generative AI Overview](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/generative-ai-overview.html) · [Usage Limits & Quotas](./magic-ai-quota-limits.html) · [Magic AI Admin Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/magic-ai-admin-settings.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-quota-limits.html -->
+
+# What happens when vendor AI usage quotas or limits are reached?
+
+To safeguard marketplace store owners against unexpected API billing surges and ensure equitable system resources across all sellers, **Magic AI** includes an automated usage quota governance engine.
+
+<a class="doc-image-link" href="./assets/marketplace-admin-magic-ai-mp-limits-quotas.webp"><img src="./assets/marketplace-admin-magic-ai-mp-limits-quotas.webp" alt="Magic AI Vendor Usage Limits and Quota Governance Settings" /></a>
+
+## How Usage Limits Work
+
+Marketplace administrators establish a centralized quota under **Marketplace → Magic AI → Marketplace Features → Limits**:
+
+- **Per Seller Limit:** The maximum number of successful AI generations allowed per vendor (e.g., `25` generations). Leaving this blank enables **unlimited** access.
+- **Limit Period:** The rolling reset cycle—**Monthly** (default), **Weekly**, **Daily**, or **Lifetime**.
+
+Each vendor receives their own independent allowance. One vendor consuming their quota does **not** reduce or impact the allowances of other sellers.
+
+## What Happens When a Vendor Reaches the Limit?
+
+When a seller reaches their allotted generation threshold for the current cycle, the marketplace enforces the following automatic safeguards:
+
+1. **Generation Controls Disabled:** The "Create Product with AI" launcher button and inline field generation assistants in the seller panel are temporarily locked.
+2. **Clear Warning Notice:** An informational notice displays to the vendor:
+   > *"You have reached your AI generation limit for this period. Your quota will automatically reset at the start of the next cycle."*
+3. **No Additional API Costs:** The system blocks further requests before dispatching them to external AI providers (OpenAI, Gemini, Grok), completely preventing accidental bill overruns.
+4. **Manual Editing Unaffected:** Vendors can continue creating, editing, and publishing products manually without any restriction.
+
+## How Quotas Are Reset or Adjusted
+
+- **Automatic Reset:** Quotas reset automatically at the beginning of the configured **Limit Period** (e.g., on the 1st of each month for monthly cycles).
+- **Admin Override / Increase:** Administrators can increase the global **Per Seller Limit** at any time under **Marketplace → Magic AI → Limits** to immediately restore generation capabilities for all vendors.
+
+::: tip Non-Destructive Review Guarantee
+Previewing generated drafts, unchecking specific fields, or closing the review modal does not consume generations. Usage is only deducted when AI content is generated.
+:::
+
+**Related:** [AI Usage Limits & Quotas Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/usage-limits.html) · [Generative AI Overview](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/generative-ai-overview.html) · [Configure API Keys](./magic-ai-api-keys.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/supported-payout-gateways.html -->
+
+# Which payout gateways are supported for seller disbursement?
+
+The **WooCommerce Multi-Vendor Marketplace** provides built-in support for flexible payment disbursement methods, allowing administrators to pay sellers across different countries, currencies, and banking systems.
+
+<a class="doc-image-link" href="./assets/withdrawal-settings.webp"><img src="./assets/withdrawal-settings.webp" alt="Admin Configuration - Supported Seller Withdrawal Payment Methods" /></a>
+
+Marketplace administrators enable and configure approved payout gateways from **Marketplace → Settings → Withdrawal**.
+
+## Supported Payout Methods
+
+### 1. PayPal
+- **How It Works:** Administrators disburse earnings directly to the vendor's registered PayPal account email.
+- **Vendor Requirements:** The seller enters their verified PayPal email under **Seller Dashboard → Settings → Payment**.
+- **Admin Processing:** Can be executed manually via PayPal mass payments/direct transfer or processed automatically when an integrated PayPal gateway extension is active.
+
+### 2. Direct Bank Transfer (Wire / ACH / SEPA / NEFT)
+- **How It Works:** Funds are transferred directly to the seller's commercial bank account.
+- **Vendor Requirements:** The seller provides complete banking credentials:
+  - **Account Holder Name**
+  - **Bank Account Number / IBAN**
+  - **Bank Name & Branch Address**
+  - **Routing Number / Sort Code / IFSC / SWIFT / BIC**
+- **Admin Processing:** Admins initiate the bank transfer through their institutional business banking portal, then record the transaction reference number in the marketplace ledger to mark the payout as **Paid**.
+
+### 3. UPI (Unified Payments Interface)
+- **How It Works:** Popular for marketplaces operating in India and Southeast Asian regions, enabling real-time mobile disbursements.
+- **Vendor Requirements:** The seller enters their valid UPI Virtual Payment Address (e.g., `merchant@upi` or `seller@bank`).
+- **Admin Processing:** Instant mobile or corporate banking transfer directly to the merchant's verified UPI ID.
+
+## Payout Charges & Transaction Fees
+
+Administrators can choose how banking and payment processing costs are distributed:
+- **Admin Absorbed:** The marketplace pays all gateway fees; the vendor receives the exact requested withdrawal amount.
+- **Vendor Deducted:** Admins can configure a fixed withdrawal charge (e.g., `$2.00` per withdrawal) or percentage fee (e.g., `1.5%`) under Withdrawal Settings to offset third-party bank wire or PayPal transaction fees.
+
+::: tip Payout Request Statuses
+Every withdrawal request advances through a transparent state lifecycle: **Pending** (submitted by vendor) → **Processing** (under review by admin) → **Paid** (disbursed with reference code) or **Rejected** (refunded to vendor balance with explanation).
+:::
+
+**Related:** [Withdrawal Settings Configuration](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html) · [Why is a vendor unable to request a payout?](./vendor-withdrawal-issues.html) · [Vendor Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/vendor-withdrawal-issues.html -->
+
+# Why is a vendor unable to request a payout/withdrawal?
+
+In the **WooCommerce Multi-Vendor Marketplace**, sellers request disbursements of their accumulated earnings through their vendor dashboard.
+
+<a class="doc-image-link" href="./assets/vendor-withdrawal-dashboard.webp"><img src="./assets/vendor-withdrawal-dashboard.webp" alt="Seller Withdrawal Dashboard and Payout Request Management Overview" /></a>
+
+If a vendor finds the **Request Withdrawal** button disabled or cannot submit a payout request, review the common causes below.
+
+## Common Causes & Fixes
+
+### 1. Minimum Withdrawal Threshold Not Met
+- **The Cause:** The marketplace administrator sets a minimum withdrawal limit (e.g., `$50.00` or `$100.00`) under **Marketplace → Settings → Withdrawal**. If a vendor's available withdrawable balance is lower than this minimum threshold, the request button remains disabled.
+- **The Fix:** The seller must accumulate additional completed sales until their net balance matches or exceeds the configured minimum limit. Admins can review or adjust this limit in the Withdrawal settings.
+
+### 2. Orders Not in "Completed" Status
+- **The Cause:** Funds from customer purchases are only transferred to a vendor's active, withdrawable balance once an order reaches the **Completed** status.
+  - While an order is **Processing**, **On Hold**, or **Pending Payment**, the earnings appear in the transaction ledger as provisional or pending funds.
+- **The Fix:** Once the customer receives their order and the vendor (or admin) marks the order status as **Completed**, the corresponding net earnings immediately unlock for withdrawal.
+
+### 3. Existing Withdrawal Request Pending Approval
+- **The Cause:** To maintain strict ledger reconciliation and prevent accidental duplicate disbursements, the marketplace permits only **one active pending withdrawal request** per vendor at a time.
+- **The Fix:** If the vendor has already submitted a payout request that is awaiting admin review or banking transfer clearance, they cannot submit another request until the current one is either **Approved & Paid** or **Cancelled / Rejected** by the administrator.
+
+### 4. Payout Gateway Account Not Configured
+- **The Cause:** The vendor has not configured their payment disbursement credentials.
+- **The Fix:** The seller must navigate to **Seller Dashboard → Settings → Payment**:
+  - For **PayPal**: Enter a valid PayPal account email address.
+  - For **Bank Transfer**: Provide Account Number, Bank Name, Routing/IFSC/SWIFT Code, and Account Holder Name.
+  - For **UPI**: Enter a valid UPI Virtual Payment Address (VPA).
+
+### 5. Maximum Withdrawal Limit Exceeded
+If the admin configured a maximum withdrawal cap per request, the vendor cannot submit a request exceeding that amount in a single withdrawal. They should adjust the request amount to fit within the allowed range.
+
+::: tip Admin Ledger Audit
+Administrators can inspect any vendor's real-time financial ledger, pending balance, and payout history under **Marketplace → Transactions** and **Marketplace → Payouts**.
+:::
+
+**Related:** [Vendor Payout Management Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html) · [Supported Payout Gateways](./supported-payout-gateways.html) · [Commission Basics](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/commission-basics.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/customer-buyer/buyer-reviews-ratings.html -->
+
+# How do buyer reviews and seller ratings work?
+
+In the **WooCommerce Multi-Vendor Marketplace**, customer reviews and star ratings empower shoppers to share genuine purchase feedback, evaluate seller reliability, and make well-informed buying choices.
+
+<a class="doc-image-link" href="./assets/customer-vendor-review-rating-header.webp"><img src="./assets/customer-vendor-review-rating-header.webp" alt="Customer Vendor Reviews and Multi-Criteria Rating System Header" /></a>
+
+The platform separates customer feedback into two specialized levels: **Vendor Store Reviews** and **Product Reviews**.
+
+## Two-Tier Feedback System
+
+### 1. Vendor Store Reviews (Store-Level Feedback)
+Store reviews evaluate the seller's overarching business performance, dispatch punctuality, and customer service rather than a single physical item.
+
+- **Multi-Criteria Rating:** Buyers evaluate the merchant across three distinct dimensions (1 to 5 stars each):
+  1. **Price:** Competitiveness and value for money.
+  2. **Value:** Quality and customer satisfaction relative to expectations.
+  3. **Quality:** Communication, fulfillment speed, and service standard.
+- **Aggregated Overall Score:** The marketplace calculates an overall composite star rating displayed prominently in the vendor's storefront header and profile summary card.
+- **Written Feedback & Title:** Customers provide a headline summary and detailed written remarks regarding their experience with the merchant.
+
+### 2. Product Reviews (Item-Level Feedback)
+Product reviews evaluate the specific merchandise purchased by the customer.
+
+- **Star Rating:** Standard 1-to-5 star overall product assessment.
+- **Verified Owner Badge:** If the reviewer purchased the product on the marketplace, WooCommerce automatically affixes a **"Verified Owner"** badge next to their username, certifying the authenticity of the review.
+- **Photo Attachments:** Customers can upload real-world product photographs to illustrate craftsmanship, build quality, or sizing.
+
+## Who Can Submit Reviews?
+
+Marketplace store administrators configure review access permissions under **Marketplace → Settings → Reviews**:
+
+- **Registered Customers / Verified Buyers:** Requiring an authenticated account or verified completed purchase ensures authentic reviews and prevents competitor spam.
+- **Review Moderation:** Administrators can configure reviews to publish immediately or require administrator approval before appearing publicly on the storefront.
+
+## Where Ratings Appear Across the Marketplace
+
+- **Vendor Storefront:** Total reviews counter, average star rating score, and customer testimonial list.
+- **Marketplace Vendor Directory (PLP):** Star badges on seller listing cards help customers filter and discover top-rated shops.
+- **Product Detail Pages (PDP):** Item reviews appear in the product tabs; vendor ratings appear in the "Seller Information" panel.
+
+::: tip Vendor Responses to Feedback
+Vendors can review customer feedback in their **Seller Dashboard → Feedback / Reviews** and post polite, professional public replies to answer customer concerns or thank repeat buyers.
+:::
+
+**Related:** [Customer Reviews & Ratings Buyer Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-review-rating.html) · [Vendor Badges](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/vendor-trust-badges.html) · [Flag or Report a Vendor](./flag-report-vendor.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/customer-buyer/flag-report-vendor.html -->
+
+# How do buyers flag or report inappropriate vendor listings?
+
+To maintain a secure, high-quality, and authentic marketplace shopping experience, the **WooCommerce Multi-Vendor Marketplace** includes a built-in **Customer Flag & Report** system.
+
+<a class="doc-image-link" href="./assets/customer-flag-report-overview.webp"><img src="./assets/customer-flag-report-overview.webp" alt="Marketplace Customer Flag and Report System Overview" /></a>
+
+Shoppers and guest visitors can flag suspicious storefronts or report inaccurate product listings directly to marketplace administrators with just a few clicks.
+
+## When Should a Buyer Report a Listing?
+
+Buyers should consider submitting a report when they encounter:
+- **Counterfeit or Trademark-Infringing Items:** Goods that appear to be unauthorized replicas or counterfeit branded merchandise.
+- **Inaccurate or Deceptive Specifications:** Product descriptions, dimensions, or images that substantially misrepresent the real item.
+- **Offensive or Prohibited Catalog Content:** Items violating local regulations, prohibited goods, or offensive imagery.
+- **Unresponsive or Suspicious Seller Conduct:** Merchants who refuse to communicate regarding orders or attempt off-platform payment solicitations.
+
+## How to Submit a Report
+
+### 1. Reporting an Entire Vendor Store
+1. Open the seller's public storefront or profile page (e.g., `/shop/?seller=acacia-designs`).
+2. Locate the **Report / Flag Vendor** button in the storefront header or sidebar.
+3. An interactive modal window appears.
+4. Select a pre-defined reason category (e.g., *Fraudulent Seller*, *Poor Service*, or *Counterfeit Goods*).
+5. Enter a detailed explanation describing the incident and submit.
+
+### 2. Reporting an Individual Product Listing
+1. Open the target **Product Detail Page (PDP)**.
+2. Below the product title or seller information card, click **Report Inappropriate Product**.
+3. Choose the violation reason from the dropdown and supply any supporting evidence or context.
+4. Click **Submit Report**.
+
+## How Marketplace Admins Investigate Reports
+
+Submitting a report triggers an immediate workflow for marketplace store administrators:
+
+- **Admin Notification & Central Dashboard:** Reports are routed to **Marketplace → Flagged Vendors / Customer Queries** in the WordPress admin panel.
+- **Dispute Investigation:** Administrators review the buyer's complaint, inspect the vendor's catalog, and can review order communication threads.
+- **Admin Actions:** Depending on the severity of the findings, the administrator can:
+  - Issue a formal warning to the seller.
+  - Temporarily pause or delist the problematic product.
+  - Suspend or permanently deactivate the vendor account to protect the marketplace community.
+
+::: tip Anonymous Reporting
+Depending on marketplace settings configured by the administrator, customers can report listings anonymously without exposing their personal email or identity to the vendor.
+:::
+
+**Related:** [Report / Flag a Vendor Customer Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-flag-report.html) · [Customer Reviews & Ratings](./buyer-reviews-ratings.html) · [Admin Flag Configuration](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-vendor-flags.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/orders-fulfilment/split-checkout-multi-vendor.html -->
+
+# How does split checkout work for multi-vendor carts?
+
+In a multi-vendor marketplace, shoppers can browse products from dozens of independent merchants and add items from multiple sellers into a single, unified shopping basket.
+
+<a class="doc-image-link" href="./assets/customer-cart-overview.webp"><img src="./assets/customer-cart-overview.webp" alt="WooCommerce Multi-Vendor Cart Overview with Grouped Seller Products" /></a>
+
+## The Multi-Vendor Cart Experience
+
+The marketplace engine coordinates items from different merchants into a seamless customer journey:
+
+### 1. Vendor Attribution in Cart & Drawer
+Whenever an item is added to the cart, the slide-over mini-cart drawer and the dedicated `/cart/` page display clear vendor attribution:
+- Each product line item displays a prominent **"Sold by: [Vendor Name]"** label linking directly to the seller's storefront.
+- Items are visually grouped by seller, giving the buyer immediate clarity on dispatch origin and expected fulfillment packages.
+
+### 2. Transparent Multi-Vendor Shipping & Taxes
+Because sellers may operate in different physical locations and configure their own shipping methods (Flat Rate, Free Shipping, Store Pickup):
+- Shipping rates and taxes are calculated specifically per vendor package.
+- The checkout page displays itemized shipping options for each vendor package, allowing buyers to select different shipping methods for different sellers if desired.
+
+### 3. Unified Customer Payment
+Rather than requiring the customer to complete separate payment transactions for each seller:
+- The customer makes a **single payment transaction** covering the combined order total via any enabled payment gateway (Credit Card, Stripe, PayPal, Cash on Delivery).
+- WooCommerce records the parent order under WooCommerce → Orders.
+
+### 4. Automated Vendor Sub-Order Splitting
+Immediately after the unified payment completes, the marketplace engine splits the parent transaction into independent **vendor sub-orders**:
+- **Isolated Vendor Dashboards:** Each vendor sees only the products, line items, and shipping charges belonging to their shop under their **Seller Dashboard → Orders**.
+- **Privacy Protection:** Vendors cannot view items purchased from rival sellers, nor can they access personal customer data unrelated to their fulfillment package.
+- **Independent Fulfillment & Tracking:** Each vendor can print invoices, update fulfillment statuses, and add parcel tracking numbers independently without impacting other merchants in the order.
+
+::: tip Extending to Dedicated Checkout
+For marketplaces that prefer customers to purchase from only one seller at a time or require split cart payment gateways, explore Webkul's [WooCommerce Marketplace Split Cart](https://store.webkul.com/woocommerce-multi-vendor-split-cart.html) add-on.
+:::
+
+**Related:** [Multi-Vendor Cart Customer Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-multi-vendor-cart.html) · [Store Pickup Verification](./store-pickup-verification.html) · [Commission Basics](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/commission-basics.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/orders-fulfilment/store-pickup-verification.html -->
+
+# How does Store Pickup verification work with pickup codes?
+
+The **Store Pickup** feature allows buyers to order products online from local sellers and pick them up directly at a physical store or warehouse location, bypassing delivery fees.
+
+<a class="doc-image-link" href="./assets/vendor-store-pickup-verification-box.webp"><img src="./assets/vendor-store-pickup-verification-box.webp" alt="Vendor Store Pickup Verification Box with OTP Verification Code" /></a>
+
+To prevent fraudulent order collections or accidental order completion, the marketplace includes a cryptographic **Pickup Verification Code** guardrail.
+
+## How the 6-Digit Pickup Verification Flow Operates
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor Customer as Customer / Buyer
+    actor Staff as Store Staff / Vendor
+    participant System as Marketplace Engine
+    
+    Customer->>System: Places Store Pickup order at checkout
+    System-->>Customer: Order Confirmation Email
+    Customer->>Staff: Arrives at retail desk to collect items
+    Staff->>System: Clicks "Send Code" in Order Dashboard
+    System-->>Customer: Dispatches 6-Digit Verification OTP via email
+    Customer->>Staff: Shares 6-digit OTP code in person
+    Staff->>System: Inputs OTP in Verification Box & clicks "Verify OTP"
+    System-->>Staff: Order marked Verified (Audit trail recorded)
+    Staff->>System: Updates order status to Completed
+```
+
+### 1. Order Placement with Store Pickup
+During checkout, the buyer selects **Store Pickup** as their shipping method. The order is received and assigned to the respective vendor in the **Processing** status.
+
+### 2. Physical Collection & Code Generation
+When the buyer arrives at the retail store to collect their package:
+1. The vendor or authorized store staff opens the order in their dashboard (**Seller Dashboard → Orders** or **Store Pickup Orders**).
+2. The staff member clicks the **Send code** button inside the **Pickup Verification Box**.
+3. The marketplace automatically dispatches an instant email to the customer containing a unique **6-digit alphanumeric OTP**.
+4. A live countdown timer starts, based on the **Code Expiry** duration (e.g., 15 minutes) set by the administrator.
+
+### 3. OTP Verification at the Desk
+1. The customer reads the 6-digit code received on their mobile phone to the store cashier or clerk.
+2. The staff member enters the code into the verification input field and clicks **Verify OTP**.
+3. Once validated, the verification box displays a green confirmation status.
+
+### 4. Completed Order Guardrail
+The marketplace enforces a mandatory security check on order status changes:
+- If a vendor or administrator attempts to change the order status to **Completed** before verifying the pickup code, the system blocks the action and displays an error: *"Verify the pickup code before completing this order."*
+- Upon successful verification, the system records an immutable audit log in the order history: *"Store pickup verified by [Staff/Vendor Name] on [Date/Time]."*
+
+::: tip Delegating Pickup Access to Staff
+Vendors can allow cashiers and warehouse assistants to verify pickup orders without sharing master account passwords by creating staff accounts with the **Orders** permission.
+:::
+
+**Related:** [Admin Store Pickup Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-store-pickup.html) · [Vendor Staff Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-staff.html) · [Multi-Vendor Cart](./split-checkout-multi-vendor.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/vacation-mode-checkout.html -->
+
+# How does Vacation Mode affect vendor products and cart checkout?
+
+When sellers go on holiday, travel, or temporarily pause fulfillment operations, enabling **Vacation Mode** protects their shop reputation by notifying buyers and preventing unfulfillable orders.
+
+<a class="doc-image-link" href="./assets/vendor-vacation-overview.webp"><img src="./assets/vendor-vacation-overview.webp" alt="Seller Vacation Mode Dashboard Overview" /></a>
+
+## How Vendors Enable Vacation Mode
+
+Sellers manage their vacation settings directly from the vendor panel under **Seller Dashboard → Vacation**:
+
+1. **Vacation Type:** Choose **Instant Vacation** (store closes immediately) or schedule a future **Date Range** (from a specified start date to an end date).
+2. **Custom Vacation Notice:** Enter a personalized message displayed to customers (e.g., *"We are closed for inventory restocking until Dec 10th. Orders placed prior to this date are being processed normally."*).
+3. **Turn Off Vacation:** When returning early, the vendor can toggle the status back to **Closed** or click **Resume Store** to restore immediate purchasing.
+
+## Impact on Storefront, Products & Checkout
+
+Enabling Vacation Mode automatically triggers safeguards across the customer shopping journey:
+
+### 1. Storefront Notice Banner
+A prominent alert banner displays at the top of the vendor's profile page and public storefront, broadcasting the seller's custom holiday message and expected reopening date.
+
+### 2. "Add to Cart" Controls Disabled
+On all individual Product Detail Pages (PDPs) belonging to that seller:
+- The standard **Add to Cart** button is disabled or replaced with an informational holiday notice.
+- Shoppers can still browse product images, read specifications, and view reviews (maintaining valuable SEO search index rankings), but cannot initiate new purchases.
+
+### 3. Cart Checkout Protection
+If a customer added items to their shopping cart before the vendor enabled Vacation Mode:
+- When the buyer opens their cart or proceeds to checkout, the marketplace detects that the vendor is currently on holiday.
+- An alert notifies the customer that the vendor's items cannot be ordered currently, prompting them to remove the holiday item or purchase only from available active merchants.
+
+### 4. Automatic Store Reopening
+If the vendor configured a scheduled end date, the system automatically turns off Vacation Mode at `23:59:59` on the selected date. The alert banner vanishes, and "Add to Cart" buttons are instantly restored without requiring manual intervention.
+
+::: tip Admin Global Overrides
+Marketplace administrators can review all vendor vacation schedules, configure default holiday button labels, or turn off vacation mode on behalf of a vendor under **Marketplace → Vacation Settings**.
+:::
+
+**Related:** [Vacation Mode Vendor Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-vacation.html) · [Admin Vacation Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-vacation-setting.html) · [Commission Basics](./commission-basics.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/vendor-staff-permissions.html -->
+
+# How do vendors manage staff members and permissions?
+
+As vendor operations expand, business owners need to delegate daily store tasks—such as inventory updating, order dispatch, or customer communication—without sharing their master login password.
+
+<a class="doc-image-link" href="./assets/vendor-staff-overview.webp"><img src="./assets/vendor-staff-overview.webp" alt="Vendor Staff Management Dashboard Overview" /></a>
+
+The **Vendor Staff** feature allows sellers to create dedicated sub-user accounts with individualized permissions tailored to each team member's role.
+
+## Adding a Staff Member
+
+Vendors can invite team assistants directly from their seller panel:
+
+1. Log in to the **Seller Dashboard**.
+2. Navigate to the **Vendor Staff** menu.
+3. Click **Add Staff** to open the staff creation form.
+4. Fill in the team member's details:
+   - **First Name & Last Name**
+   - **Username** (used for system login)
+   - **Email Address** (where login invitations and verification notifications are dispatched)
+   - **Password** (or generate a secure temporary password)
+
+## Assigning Granular Permissions
+
+Below the profile details, vendors configure specific permission toggles for that assistant:
+
+| Section | Granular Actions Available |
+|---|---|
+| **Products** | View Products, Add New Products, Edit Existing Products, Delete Products |
+| **Orders** | View Orders, Update Order Status, Verify Store Pickup Codes |
+| **Inventory** | View Stock Balances, Update Product Quantities |
+| **Communication / Queries** | View Customer Messages, Reply to Inquiry Threads |
+| **Store Profile** | View Store Settings, Edit Shop Banners and Bio |
+
+Staff members only see menu options in their seller dashboard that match their assigned permissions. For instance, a warehouse fulfillment assistant granted only **Orders** cannot modify product pricing or access financial payout reports.
+
+## Admin Master Whitelist Governance
+
+To prevent vendors from delegating sensitive marketplace capabilities (such as altering financial payout accounts or modifying commission structures):
+
+- The marketplace administrator configures a **Master Capability Whitelist** under **Marketplace → Settings → Staffs**.
+- If the administrator disables a capability globally (e.g., *Delete Products*), no vendor can delegate that capability to any staff member, even if the vendor attempts to enable it.
+- Administrators can also set a **Maximum Staff Limit** per vendor to prevent database bloat.
+
+::: tip Independent Audit Trail
+When a staff member performs an action—such as verifying a store pickup code or updating parcel shipping information—the system logs the staff member's individual name in the order history for accountability.
+:::
+
+**Related:** [Vendor Staff Seller Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-staff.html) · [Admin Staff Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-staff-setting.html) · [Store Pickup Verification](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/orders-fulfilment/store-pickup-verification.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/vendor-trust-badges.html -->
+
+# How do vendor trust badges work?
+
+**Vendor Badges** serve as verified digital credentials displayed across seller storefronts and product listings to reward high-performing merchants and increase buyer purchasing confidence.
+
+<a class="doc-image-link" href="./assets/badges-settings.webp"><img src="./assets/badges-settings.webp" alt="Marketplace Admin Vendor Badges Management and Configuration Overview" /></a>
+
+## How Badges Build Customer Trust
+
+Shoppers in an open marketplace often hesitate when purchasing from unfamiliar sellers. Badges highlight merchants who demonstrate proven excellence:
+
+- **Top Seller Badge:** Awarded to merchants achieving high order volumes and reliable dispatch metrics.
+- **Fast Shipper Badge:** Highlights sellers who fulfill orders within hours of purchase.
+- **Verified Merchant Badge:** Identifies sellers who completed official business registration and KYC documentation.
+- **Authentic / Artisan Badge:** Distinguishes creators who produce certified handmade or original items.
+
+## Creating & Customizing Badges
+
+Marketplace administrators create and manage badges under **Marketplace → Badges**:
+
+1. **Badge Title:** A descriptive name visible to shoppers (e.g., *Verified Platinum Seller*).
+2. **Badge Icon / Image:** Upload a high-resolution `.webp` or `.png` icon badge representing the achievement.
+3. **Badge Description:** A concise explanation displayed when a customer hovers over or inspects the badge on the storefront.
+4. **Display Priority:** A numerical rank that determines the order of appearance when multiple badges are awarded to the same merchant.
+
+## Assigning Badges to Vendors
+
+Admins can assign badges to sellers through the admin panel:
+
+1. Navigate to **Marketplace → Vendors**.
+2. Select the target seller and click **Edit Vendor**.
+3. Under the **Assigned Badges** section, select one or more badges from the multi-select dropdown.
+4. Click **Save / Update**.
+
+## Frontend Display & Buyer Visibility
+
+Once assigned, badges appear across key touchpoints in the customer experience:
+
+- **Vendor Storefront Header:** Displayed alongside the vendor's avatar, store rating, and follower counts.
+- **Product Detail Pages (PDP):** Displayed next to the "Sold By" vendor link in the product summary.
+- **Marketplace Vendor Directory (PLP):** Highlighted on seller profile cards in the merchant listing catalog.
+
+::: tip Motivating Seller Performance
+Badges act as a powerful gamification incentive for vendors to maintain fast shipping speeds, prompt query responses, and low dispute ratios to earn and keep verified credentials.
+:::
+
+**Related:** [Vendor Badge Management Admin Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-mangement.html) · [Vendor Reviews & Ratings](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/customer-buyer/buyer-reviews-ratings.html) · [Commission Basics](./commission-basics.html)
 
 ---
 

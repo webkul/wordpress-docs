@@ -6,11 +6,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/customer-help-center/
 <section class="hc-hero">
   <h1 class="hc-hero__title">Hi. How can we help?</h1>
   <p class="hc-hero__sub">Search the documentation and help articles, or pick a topic below.</p>
-  <button type="button" class="hc-search" aria-label="Search the documentation">
-    <svg class="hc-search__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.3-4.3M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z"/></svg>
-    <span class="hc-search__label">Search the docs and help articles…</span>
-    <kbd class="hc-search__key">/</kbd>
-  </button>
+  <SearchBox class="hc-search" aria-label="Help Center" :hot-keys="[]" :locales="{ '/': { placeholder: 'Search docs and help articles…' } }" />
 </section>
 
 <section class="hc-section" aria-label="Find help by role">
