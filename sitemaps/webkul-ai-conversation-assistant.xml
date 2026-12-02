@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/faq-notes.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/features.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/installation.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/lite-analytics-history.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/lite-configuration.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/lite-content-creation.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/lite-data-training.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/lite-frontend-chat.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/overview.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/pro-commerce-agents.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/pro-locked-behavior.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+<url>
+  <loc>https://wpdoc.webkul.com/webkul-ai-conversation-assistant/chatbot/pro-woo-training.html</loc>
+  <lastmod>2026-12-02T00:00:00+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+
+</urlset>
