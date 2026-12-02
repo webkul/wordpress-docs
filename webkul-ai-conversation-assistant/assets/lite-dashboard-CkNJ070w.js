@@ -1,0 +1,1 @@
+var e=`/webkul-ai-conversation-assistant/assets/lite-dashboard-C7Uq32WE.webp`;export{e as t};
