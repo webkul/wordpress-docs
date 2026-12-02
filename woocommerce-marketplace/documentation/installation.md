@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installat
 
 # Installation
 
-This guide explains how to properly install and activate the **WooCommerce Multi Vendor Marketplace plugin** on your WordPress website.
+This guide explains how to properly install and activate the **[Webkul WooCommerce Multi Vendor Marketplace plugin](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** on your WordPress website.
 
 Follow each step carefully to ensure a smooth setup.
 
@@ -77,7 +77,7 @@ Once installed:
 
 <a class="doc-image-link" href="./assets/license-wizard.webp"><img src="./assets/license-wizard.webp" alt="Activate License" /></a>
 
-- **[License Activation Guide](https://wpdoc.webkul.com/license-validator/)** – Step-by-step instructions on activating your plugin license.
+- **[License Activation Guide](./admin-license.html)** – Detailed step-by-step instructions on generating and activating your plugin license.
 
 ---
 

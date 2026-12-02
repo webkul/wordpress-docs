@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/video-tutorials.html
 
 # Video Tutorials
 
-Video tutorials for the **Webkul WooCommerce Multi-Vendor Marketplace** plugin. Fifteen walkthroughs from Webkul's YouTube channel show the marketplace being set up and run: backend configuration, vendors adding products, orders and commissions, shipping methods, and the add-ons that extend the plugin. Click any thumbnail to watch it in a full-size player.
+Video tutorials for the **[Webkul WooCommerce Multi Vendor Marketplace plugin](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**. Fifteen walkthroughs from Webkul's YouTube channel show the marketplace being set up and run: backend configuration, vendors adding products, orders and commissions, shipping methods, and the add-ons that extend the plugin. Click any thumbnail to watch it in a full-size player.
 
 <div class="vt-bar">
   <div class="vt-bar__stats">
@@ -194,7 +194,7 @@ Video tutorials for the **Webkul WooCommerce Multi-Vendor Marketplace** plugin. 
     <div class="vt-card__body">
       <h3 class="vt-card__title"><a href="https://www.youtube.com/watch?v=XmDGb13xKFM&amp;list=PL8h9hTFOactZfCUyenny643EDHONlA7c9" target="_blank" rel="noopener">Advanced Commission</a></h3>
       <p class="vt-card__desc">Commission rules that go beyond the marketplace-wide rate.</p>
-      <a class="vt-card__link" href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/commission-management.html">Commission management</a>
+      <a class="vt-card__link" href="https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#default-commission">Default commission guide</a>
     </div>
   </article>
 
