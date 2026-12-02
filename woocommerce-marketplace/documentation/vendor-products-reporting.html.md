@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-pr
 
 # Products Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Products Reporting** console gives vendors a real-time analytics suite to assess catalog performance, product demand, and inventory velocity. Instead of manually tallying sales figures across separate orders, sellers can view top-level volume statistics, interactive trend graphs, and itemized leaderboards highlighting which items generate the highest revenue and transaction volume.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Products Reporting** console gives vendors a real-time analytics suite to assess catalog performance, product demand, and inventory velocity. Instead of manually tallying sales figures across separate orders, sellers can view top-level volume statistics, interactive trend graphs, and itemized leaderboards highlighting which items generate the highest revenue and transaction volume.
 
 <a class="doc-image-link" href="./assets/vendor-products-reporting-dashboard.webp"><img src="./assets/vendor-products-reporting-dashboard.webp" alt="Vendor Products Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 

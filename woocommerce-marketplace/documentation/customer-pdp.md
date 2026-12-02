@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-
 
 # Product Detail Page (PDP)
 
-The **Product Detail Page (PDP)** is the main page where buyers explore individual items, review vendor information, select product options, and make a purchase in the **WooCommerce Multi-Vendor Marketplace**.
+The **Product Detail Page (PDP)** is the main page where buyers explore individual items, review vendor information, select product options, and make a purchase in the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**.
 
 Unlike a standard single-store shop, a multi-vendor marketplace connects customers with multiple independent sellers. The PDP gives customers full transparency by showing **who sells the product**, **how other buyers rate it**, and **how to report a listing** if there is an issue.
 

@@ -149,7 +149,7 @@ The top bar remains pinned across all seller screens for quick navigation:
 The sidebar organizes all marketplace operations into logical functional groups:
 
 - **Dashboard:** Executive performance overview, KPI cards, charts, and operational queues.
-- **Store Edit:** Public storefront profile, banner upload, store hours, social links, and [KYC verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Store Edit:** Public storefront profile, banner upload, store hours, social links, and KYC verification.
 - **Catalog:**
   - *List Your Product:* Quick access to product creation.
   - *Products:* Catalog management grid, 12-criteria filter drawer, and barcode actions.

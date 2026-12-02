@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-cu
 
 # Customer List
 
-In **WooCommerce Multi-Vendor Marketplace**, building strong relationships with your buyers is key to growing your online business. The **Customer List** provides vendors with a dedicated directory of every customer who has purchased products from their store.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, building strong relationships with your buyers is key to growing your online business. The **Customer List** provides vendors with a dedicated directory of every customer who has purchased products from their store.
 
 Instead of navigating through individual order invoices, vendors can view all buyers in one organized table. The interface displays buyer names, email addresses, total store revenue generated, completed order counts, account types (registered or guest), and the date of their most recent purchase.
 

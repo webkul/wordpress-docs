@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-se
 
 # Seller Review
 
-In **WooCommerce Multi-Vendor Marketplace**, **Seller Reviews** allow vendors to track customer feedback submitted specifically for their store profile. While product reviews focus on individual catalog items, seller reviews reflect overall store performance—including customer service, order fulfillment speed, packaging care, and communication.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, **Seller Reviews** allow vendors to track customer feedback submitted specifically for their store profile. While product reviews focus on individual catalog items, seller reviews reflect overall store performance—including customer service, order fulfillment speed, packaging care, and communication.
 
 Monitoring your store reviews helps you understand buyer satisfaction, build a trusted brand reputation, and maintain a high rating in your [Vendor Account Health](https://wpdoc.webkul.com/documentation/vendor-account-health.html) score.
 

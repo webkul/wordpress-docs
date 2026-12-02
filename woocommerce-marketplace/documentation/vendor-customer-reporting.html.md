@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-cu
 
 # Customer Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Customer Reporting** dashboard provides sellers with clear insights into their customer base, purchasing habits, and buyer engagement. Instead of looking only at general sales numbers, this dashboard helps you see *who* is buying your products, how often they return, and how much they spend in your store.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Customer Reporting** dashboard provides sellers with clear insights into their customer base, purchasing habits, and buyer engagement. Instead of looking only at general sales numbers, this dashboard helps you see *who* is buying your products, how often they return, and how much they spend in your store.
 
 <a class="doc-image-link" href="./assets/vendor-customer-reporting-dashboard.webp"><img src="./assets/vendor-customer-reporting-dashboard.webp" alt="Vendor Customer Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 

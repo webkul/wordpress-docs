@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-lic
 
 # License Management & Activation
 
-Activating the **WooCommerce Multi-Vendor Marketplace** license verifies your software purchase, unlocks all marketplace features, enables seamless plugin updates, and ensures access to official Webkul technical support and security patches.
+Activating the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** license verifies your software purchase, unlocks all marketplace features, enables seamless plugin updates, and ensures access to official Webkul technical support and security patches.
 
 Webkul provides a dedicated self-service **License Validator Portal** where you can register your purchase, manage your domains, and generate cryptographic license keys on demand.
 

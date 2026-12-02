@@ -38,4 +38,4 @@ Immediately following activation, configure WordPress permalinks to ensure selle
 If your key does not validate or you encounter an error, consult our [License activation failed guide](../troubleshooting/license-activation-failed.html) or review the comprehensive [License Management & Activation Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html).
 :::
 
-**Related:** [Requirements](./requirements.html) · [Update permalinks](./update-permalinks.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+**Related:** [Requirements](./requirements.html) · [Find your purchase code](./find-your-purchase-code.html) · [Update permalinks](./update-permalinks.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)

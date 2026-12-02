@@ -99,7 +99,7 @@ Building a recognizable brand identity is essential for converting store visitor
 
 <div class="qs-guide-footer">
 
-- **Detailed Guides**: See [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html) and [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Detailed Guide**: See [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html).
 
 </div>
 

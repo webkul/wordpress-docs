@@ -33,8 +33,11 @@ An ideal prompt covers four core elements:
 ## High-Converting Copy Templates
 
 ### 1. Electronics & Gadgets
-> **Prompt Example:**  
-> *"Wireless over-ear noise-cancelling headphones, 40mm titanium drivers, Bluetooth 5.4, 45-hour battery life with USB-C fast charging (5 mins = 4 hours). Memory foam ear cushions, foldable travel design, built-in dual beamforming microphones for calls. Target audience: remote professionals and commuters. Target price: $149."*
+**Prompt Example:**
+
+```prompt
+Wireless over-ear noise-cancelling headphones, 40mm titanium drivers, Bluetooth 5.4, 45-hour battery life with USB-C fast charging (5 mins = 4 hours). Memory foam ear cushions, foldable travel design, built-in dual beamforming microphones for calls. Target audience: remote professionals and commuters. Target price: $149.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *AeroTune Pro Wireless Noise-Cancelling Over-Ear Headphones (45H Battery, Bluetooth 5.4)*
@@ -46,8 +49,11 @@ An ideal prompt covers four core elements:
 ---
 
 ### 2. Apparel, Fashion & Accessories
-> **Prompt Example:**  
-> *"Women's oversized cable-knit turtleneck sweater, 100% organic merino wool, heavyweight 7-gauge knit, ribbed cuffs and hem, drop shoulders. Available in Oat Milk and Charcoal. Gentle hand wash only. Designed for cozy autumn and winter layering. Target price: $88."*
+**Prompt Example:**
+
+```prompt
+Women's oversized cable-knit turtleneck sweater, 100% organic merino wool, heavyweight 7-gauge knit, ribbed cuffs and hem, drop shoulders. Available in Oat Milk and Charcoal. Gentle hand wash only. Designed for cozy autumn and winter layering. Target price: $88.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *Merino Wool Oversized Cable-Knit Turtleneck Sweater*
@@ -57,8 +63,11 @@ An ideal prompt covers four core elements:
 ---
 
 ### 3. Home, Furniture & Kitchenware
-> **Prompt Example:**  
-> *"Handcrafted ceramic pour-over coffee dripper with matching 500ml glass carafe. Matte speckled ivory glaze on stoneware, heat-resistant borosilicate glass, silicone base ring. Fits standard V-shaped size 02 paper filters. Dishwasher safe. Target price: $42."*
+**Prompt Example:**
+
+```prompt
+Handcrafted ceramic pour-over coffee dripper with matching 500ml glass carafe. Matte speckled ivory glaze on stoneware, heat-resistant borosilicate glass, silicone base ring. Fits standard V-shaped size 02 paper filters. Dishwasher safe. Target price: $42.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *Artisan Stoneware Pour-Over Coffee Maker Set with 500ml Borosilicate Carafe*
@@ -71,8 +80,17 @@ An ideal prompt covers four core elements:
 
 When uploading reference photos of physical items, combine your image with a focused prompt:
 
-- **State What the Photo Shows:** *"See attached 2 photos of our handcrafted leather messenger bag. Highlight the antique brass hardware, double-stitched corners, and laptop compartment shown in photo 2."*
-- **Clarify Hidden Features:** *"The photo shows the exterior matte black finish; please note that the interior features waterproof nylon lining with 3 slip pockets."*
+**State What the Photo Shows:**
+
+```prompt
+See attached 2 photos of our handcrafted leather messenger bag. Highlight the antique brass hardware, double-stitched corners, and laptop compartment shown in photo 2.
+```
+
+**Clarify Hidden Features:**
+
+```prompt
+The photo shows the exterior matte black finish; please note that the interior features waterproof nylon lining with 3 slip pockets.
+```
 
 <a class="doc-image-link" href="./assets/marketplace-magic-ai-multimodal-vision-prompt.webp"><img src="./assets/marketplace-magic-ai-multimodal-vision-prompt.webp" alt="Multimodal Vision AI Prompt with Reference Photo Attachments" /></a>
 
@@ -83,16 +101,24 @@ When uploading reference photos of physical items, combine your image with a foc
 When using the **Vendor Image Enhancer** below the product thumbnail, use these proven styling prompts:
 
 ### 1. Clean Studio & Pure White (Amazon & Marketplace Standard)
-> *"Remove the cluttered room background. Place the athletic training shirt on a seamless pure white studio surface with soft, diffused commercial lighting, smooth fabric drape, and subtle contact shadows underneath."*
+```prompt
+Remove the cluttered room background. Place the athletic training shirt on a seamless pure white studio surface with soft, diffused commercial lighting, smooth fabric drape, and subtle contact shadows underneath.
+```
 
 ### 2. Modern Lifestyle & Warm Interior
-> *"Keep the product completely unchanged, but place it naturally on a natural oak dining table in a sunlit Scandinavian apartment with gentle ambient daylight and blurred background greenery."*
+```prompt
+Keep the product completely unchanged, but place it naturally on a natural oak dining table in a sunlit Scandinavian apartment with gentle ambient daylight and blurred background greenery.
+```
 
 ### 3. Luxury / Moody Boutique
-> *"Place the item on a dark reflective black granite surface with dramatic rim lighting, soft reflections, and subtle golden bokeh in the deep background."*
+```prompt
+Place the item on a dark reflective black granite surface with dramatic rim lighting, soft reflections, and subtle golden bokeh in the deep background.
+```
 
 ### 4. Outdoor / Adventure
-> *"Place the hiking boot on a rugged granite mountain ledge with warm sunrise sunlight casting long soft shadows."*
+```prompt
+Place the hiking boot on a rugged granite mountain ledge with warm sunrise sunlight casting long soft shadows.
+```
 
 <a class="doc-image-link" href="./assets/marketplace-magic-ai-image-enhancer-prompt.webp"><img src="./assets/marketplace-magic-ai-image-enhancer-prompt.webp" alt="Vendor Product Image Enhancer Interface with Clean Studio Styling Prompt" /></a>
 

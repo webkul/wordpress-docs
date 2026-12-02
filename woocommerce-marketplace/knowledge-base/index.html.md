@@ -16,13 +16,14 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
         </span>
-        <span class="hc-card__count">4 articles</span>
+        <span class="hc-card__count">5 articles</span>
       </div>
       <h3 class="hc-card__title">Getting Started</h3>
       <p class="hc-card__desc">Install, activate, and launch.</p>
       <nav class="hc-card__links" aria-label="Getting Started articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/requirements.html">Requirements</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/install-and-activate.html">Install &amp; activate</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/find-your-purchase-code.html">Find your purchase code</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/update-permalinks.html">Update permalinks</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/pre-sale-faqs.html">Pre-sale FAQs</a>
       </nav>
@@ -66,13 +67,14 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
         </span>
-        <span class="hc-card__count">4 articles</span>
+        <span class="hc-card__count">5 articles</span>
       </div>
       <h3 class="hc-card__title">Billing &amp; Support</h3>
       <p class="hc-card__desc">Licensing, payouts, and help.</p>
       <nav class="hc-card__links" aria-label="Billing and support articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/before-you-open-a-ticket.html">Before you open a ticket</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/pricing-refunds-support.html">Pricing, refunds &amp; support</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/when-support-expires.html">What happens when support expires</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/vendor-withdrawal-issues.html">Why is a vendor unable to request payout?</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/supported-payout-gateways.html">Supported seller payout gateways</a>
       </nav>
@@ -88,13 +90,14 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
         </span>
-        <span class="hc-card__count">2 articles</span>
+        <span class="hc-card__count">3 articles</span>
       </div>
       <h3 class="hc-card__title">AI &amp; Automation</h3>
-      <p class="hc-card__desc">Magic AI setup and quota management.</p>
+      <p class="hc-card__desc">Magic AI setup, vendor prompts, and quota management.</p>
       <nav class="hc-card__links" aria-label="AI and automation articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-api-keys.html">How to configure Magic AI API keys</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-quota-limits.html">Vendor AI usage quotas &amp; limits</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-vendor-prompts.html">Vendor AI prompt best practices &amp; examples</a>
       </nav>
     </div>
     <div class="hc-card">
@@ -128,6 +131,35 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
   </div>
 </section>
 
+<section class="hc-section" aria-label="Industry-specific marketplaces">
+  <h2 class="hc-section__title">Industry</h2>
+  <div class="hc-grid hc-grid--roles">
+    <div class="hc-card">
+      <div class="hc-card__intro">
+        <div class="hc-card__head">
+          <span class="hc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg>
+          </span>
+          <span class="hc-card__count">9 articles</span>
+        </div>
+        <h3 class="hc-card__title">Industry Marketplaces</h3>
+        <p class="hc-card__desc">Targeted marketplace setups for specific business models.</p>
+      </div>
+      <nav class="hc-card__links" aria-label="Industry articles">
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/">Industry-specific marketplaces overview</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/fashion.html">Fashion — Multi-brand marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/automobile.html">Automobile — Spare parts marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/electronics.html">Electronics — Multi-seller marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/digital-products.html">Digital products — Creator &amp; asset stores</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/music.html">Music — Contributor revenue sharing</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/wholesale.html">Wholesale — B2B multi-vendor marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/grocery.html">Grocery — Local multi-vendor marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/handmade-products.html">Handmade — Etsy-style marketplaces</a>
+      </nav>
+    </div>
+  </div>
+</section>
+
 <section class="hc-help" aria-label="Still need help">
   <div class="hc-help__body">
     <h2 class="hc-help__title">Can't find your answer?</h2>
@@ -146,11 +178,12 @@ Every article declares a `source:` in its frontmatter. **Nothing is published as
 
 | Article | Source | Status |
 |---|---|---|
-| Getting Started → all four | `docs` | ✅ Complete |
+| Getting Started → all five | `docs` | ✅ Complete |
+| Industry → overview + all eight industries | `docs` | ✅ Complete |
 | Troubleshooting → all five | `docs` | ✅ Complete |
 | Vendors → all five | `docs` | ✅ Complete |
-| AI & Automation → both articles | `docs` | ✅ Complete |
+| AI & Automation → all three articles | `docs` | ✅ Complete |
 | Orders & Fulfilment → both articles | `docs` | ✅ Complete |
-| Billing & Support → all four | `docs` | ✅ Complete |
+| Billing & Support → all five | `docs` | ✅ Complete |
 | Customer & Buyer FAQs → both articles | `docs` | ✅ Complete |
 :::

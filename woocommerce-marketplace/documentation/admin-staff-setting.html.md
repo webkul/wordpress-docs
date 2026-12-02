@@ -137,7 +137,7 @@ The matrix is organized into clean functional cards matching the marketplace arc
 | **My Profile** | View profile | Standard (Checked) | Displays public shop details and seller configuration. See [Vendor Profile Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html). |
 | | Edit profile | Standard (Checked) | Allows updating banner images, shop descriptions, and contact addresses. |
 | | Edit payment information | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows modifying bank accounts, PayPal emails, or payout destination credentials. See [Vendor Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html). |
-| | Manage KYC documents | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows uploading, replacing, or viewing confidential merchant identity verifications. See [Vendor KYC Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html). |
+| | Manage KYC documents | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows uploading, replacing, or viewing confidential merchant identity verifications. |
 | **Ask Admin** | View query list | Standard (Checked) | Displays existing support query threads between vendor and marketplace admin. See [Ask to Admin Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/ask-to-admin.html). |
 | | View query thread | Standard (Checked) | Opens detailed back-and-forth query conversations. |
 | | Create new query | Standard (Checked) | Allows initiating a new support inquiry with marketplace administrators. |

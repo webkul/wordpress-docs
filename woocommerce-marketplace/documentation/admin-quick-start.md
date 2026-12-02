@@ -144,7 +144,7 @@ Set up built-in capabilities tailored to your marketplace business model:
 
 - **Withdrawal & Payout Rules**: Define minimum withdrawal balances, payment request thresholds, and payout schedules. See [Configuration Withdrawal](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html).
 - **Vendor Shipping Zones**: Allow sellers to configure custom table rates, flat rates, shipping classes, or store pickup with OTP verification. See [Vendor Shipping Zone Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-shipping-zone-management.html).
-- **Vendor KYC Verification**: Require merchants to submit business registration, photo ID, or tax certificates before listing items or requesting payouts. See [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Vendor KYC Verification**: Require merchants to submit business registration, photo ID, or tax certificates before listing items or requesting payouts. See [Vendor Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html).
 - **Generative AI (Magic AI)**: Connect AI providers to give sellers one-click AI product title, description, and image generation directly in their dashboard. See [Generative AI Overview](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/generative-ai-overview.html).
 - **Vendor Invoice Settings**: Enable invoice access for vendors, attach invoices to emails, and configure the allowed file types and maximum file size for invoice attachments. See [Configuration Vendor Invoice](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-vendor-invoice.html).
 

@@ -50,7 +50,7 @@ Under **Marketplace → Vendors** (`admin.php?page=wk-marketplace`), administrat
 | **Flag Count** | Total customer grievance flags submitted against this vendor's catalog (sortable). |
 | **Badge Count** | Number of trust and achievement badges awarded to this seller (sortable). Learn more in [Vendor Badge Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-mangement.html). |
 | **Vendor Staffs** | Active staff sub-accounts configured under this vendor (sortable). Learn more in [Configuration – Staff Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-staff-setting.html). |
-| **KYC** | Verification document status (e.g., *Not uploaded*, *Pending*, *Approved*). Refer to [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html). |
+| **KYC** | Verification document status (e.g., *Not uploaded*, *Pending*, *Approved*). |
 | **Action** | Instant one-click toggle button to **Approve** or **Disapprove** the vendor without entering their profile. |
 | **Date Created** | Date and time stamp when the vendor account was created (sortable). |
 

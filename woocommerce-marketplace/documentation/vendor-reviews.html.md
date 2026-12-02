@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-re
 
 # Vendor Reviews & Ratings
 
-In **WooCommerce Multi-Vendor Marketplace**, customer feedback plays a vital role in building buyer trust, increasing conversions, and growing your store reputation. The seller dashboard gives vendors dedicated consoles to track customer feedback across two distinct areas: **Seller Reviews** (overall store performance and service ratings) and **Product Reviews** (item-specific ratings and reviews).
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer feedback plays a vital role in building buyer trust, increasing conversions, and growing your store reputation. The seller dashboard gives vendors dedicated consoles to track customer feedback across two distinct areas: **Seller Reviews** (overall store performance and service ratings) and **Product Reviews** (item-specific ratings and reviews).
 
 Vendors can quickly search feedback by review title, customize list displays (5, 10, 20, 30, 40, or 50 items per page), sort records by newest or oldest, and use a slide-out filter drawer to inspect customer opinions by rating, moderation status, or date ranges.
 

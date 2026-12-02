@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-
 
 # Report / Flag a Vendor
 
-In an open multi-vendor marketplace, shoppers buy goods directly from independent merchants. To guarantee a trustworthy, safe, and transparent shopping environment, the **WooCommerce Multi-Vendor Marketplace** provides a built-in **Customer Flag & Report** system.
+In an open multi-vendor marketplace, shoppers buy goods directly from independent merchants. To guarantee a trustworthy, safe, and transparent shopping environment, the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** provides a built-in **Customer Flag & Report** system.
 
 As a customer or guest visitor, you can report suspicious stores or problematic product listings with a few clicks. Your reports go directly to marketplace administrators, helping maintain top-tier catalog standards, protect buyers against counterfeit goods, and hold sellers accountable to marketplace policies.
 

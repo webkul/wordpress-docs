@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-
 
 # Customer Reviews & Ratings
 
-In **WooCommerce Multi-Vendor Marketplace**, customer reviews and star ratings empower buyers to share authentic shopping experiences, evaluate seller reliability, and make well-informed purchasing decisions. 
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer reviews and star ratings empower buyers to share authentic shopping experiences, evaluate seller reliability, and make well-informed purchasing decisions. 
 
 <a class="doc-image-link" href="./assets/customer-review-rating-overview.webp"><img src="./assets/customer-review-rating-overview.webp" alt="WooCommerce Multi-Vendor Marketplace Customer Reviews and Ratings Overview" /></a>
 

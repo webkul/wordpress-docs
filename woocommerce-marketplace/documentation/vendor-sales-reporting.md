@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-sa
 
 # Sales Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Sales Reporting** console gives vendors a powerful, real-time analytics hub to evaluate store performance, revenue growth, and customer purchasing patterns. Instead of guessing how your shop is performing, you can view clear metrics, interactive trend graphs, and detailed breakdown tables for every transaction.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Sales Reporting** console gives vendors a powerful, real-time analytics hub to evaluate store performance, revenue growth, and customer purchasing patterns. Instead of guessing how your shop is performing, you can view clear metrics, interactive trend graphs, and detailed breakdown tables for every transaction.
 
 <a class="doc-image-link" href="./assets/vendor-sales-reporting-dashboard.webp"><img src="./assets/vendor-sales-reporting-dashboard.webp" alt="Vendor Sales Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 

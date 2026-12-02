@@ -43,7 +43,7 @@ Yes. Webkul offers a comprehensive ecosystem of over 50 compatible add-ons for c
 
 ## Is support and updates included?
 
-Yes. Webkul Store purchases come with **1 year of free updates and support** (6 months on Envato / CodeCanyon). Support requests and assistance are handled directly through Webkul's [UVdesk Ticket System](https://webkul.uvdesk.com/) and email ([support@webkul.com](mailto:support@webkul.com)).
+Yes. Webkul Store purchases include **3 months of free technical support** (with optional paid extensions for **6 months** or **1 year** at purchase), and Envato / CodeCanyon purchases include **6 months** of standard support. Support requests and assistance are handled directly through Webkul's [UVdesk Ticket System](https://webkul.uvdesk.com/) and email ([support@webkul.com](mailto:support@webkul.com)).
 
 Even after your support period ends, your plugin remains fully functional indefinitely. For full terms, see our [Pricing, refunds & support guide](../billing-support/pricing-refunds-support.html).
 

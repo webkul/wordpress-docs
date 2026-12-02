@@ -242,6 +242,5 @@ Learn more about customer-facing seller storefronts and layout configurations in
 
 - [Vendor Management and Product Assignment](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html) – Comprehensive seller list management, order oversight, commissions, and product assignments.
 - [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html) – Configure public storefront details, banners, social profiles, and store policies.
-- [Vendor KYC Verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html) – Verify identity documents before awarding trust credentials.
 - [Configuration – Vendor Flags](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-vendor-flags.html) – Monitor customer feedback and product flags to maintain marketplace quality.
 - [Vendor Staff Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-staff.html) – Grant staff sub-accounts for delegated store management.

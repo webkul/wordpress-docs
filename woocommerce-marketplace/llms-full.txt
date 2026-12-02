@@ -295,7 +295,7 @@ If you have any questions, raise a support ticket:
 
 # License Management & Activation
 
-Activating the **WooCommerce Multi-Vendor Marketplace** license verifies your software purchase, unlocks all marketplace features, enables seamless plugin updates, and ensures access to official Webkul technical support and security patches.
+Activating the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** license verifies your software purchase, unlocks all marketplace features, enables seamless plugin updates, and ensures access to official Webkul technical support and security patches.
 
 Webkul provides a dedicated self-service **License Validator Portal** where you can register your purchase, manage your domains, and generate cryptographic license keys on demand.
 
@@ -1506,7 +1506,7 @@ Set up built-in capabilities tailored to your marketplace business model:
 
 - **Withdrawal & Payout Rules**: Define minimum withdrawal balances, payment request thresholds, and payout schedules. See [Configuration Withdrawal](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html).
 - **Vendor Shipping Zones**: Allow sellers to configure custom table rates, flat rates, shipping classes, or store pickup with OTP verification. See [Vendor Shipping Zone Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-shipping-zone-management.html).
-- **Vendor KYC Verification**: Require merchants to submit business registration, photo ID, or tax certificates before listing items or requesting payouts. See [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Vendor KYC Verification**: Require merchants to submit business registration, photo ID, or tax certificates before listing items or requesting payouts. See [Vendor Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html).
 - **Generative AI (Magic AI)**: Connect AI providers to give sellers one-click AI product title, description, and image generation directly in their dashboard. See [Generative AI Overview](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/generative-ai-overview.html).
 - **Vendor Invoice Settings**: Enable invoice access for vendors, attach invoices to emails, and configure the allowed file types and maximum file size for invoice attachments. See [Configuration Vendor Invoice](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-vendor-invoice.html).
 
@@ -2113,7 +2113,7 @@ The matrix is organized into clean functional cards matching the marketplace arc
 | **My Profile** | View profile | Standard (Checked) | Displays public shop details and seller configuration. See [Vendor Profile Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html). |
 | | Edit profile | Standard (Checked) | Allows updating banner images, shop descriptions, and contact addresses. |
 | | Edit payment information | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows modifying bank accounts, PayPal emails, or payout destination credentials. See [Vendor Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html). |
-| | Manage KYC documents | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows uploading, replacing, or viewing confidential merchant identity verifications. See [Vendor KYC Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html). |
+| | Manage KYC documents | <span style="color:#d63638;font-weight:600;">Sensitive (Unchecked)</span> | Allows uploading, replacing, or viewing confidential merchant identity verifications. |
 | **Ask Admin** | View query list | Standard (Checked) | Displays existing support query threads between vendor and marketplace admin. See [Ask to Admin Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/ask-to-admin.html). |
 | | View query thread | Standard (Checked) | Opens detailed back-and-forth query conversations. |
 | | Create new query | Standard (Checked) | Allows initiating a new support inquiry with marketplace administrators. |
@@ -2720,8 +2720,11 @@ An ideal prompt covers four core elements:
 ## High-Converting Copy Templates
 
 ### 1. Electronics & Gadgets
-> **Prompt Example:**  
-> *"Wireless over-ear noise-cancelling headphones, 40mm titanium drivers, Bluetooth 5.4, 45-hour battery life with USB-C fast charging (5 mins = 4 hours). Memory foam ear cushions, foldable travel design, built-in dual beamforming microphones for calls. Target audience: remote professionals and commuters. Target price: $149."*
+**Prompt Example:**
+
+```prompt
+Wireless over-ear noise-cancelling headphones, 40mm titanium drivers, Bluetooth 5.4, 45-hour battery life with USB-C fast charging (5 mins = 4 hours). Memory foam ear cushions, foldable travel design, built-in dual beamforming microphones for calls. Target audience: remote professionals and commuters. Target price: $149.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *AeroTune Pro Wireless Noise-Cancelling Over-Ear Headphones (45H Battery, Bluetooth 5.4)*
@@ -2733,8 +2736,11 @@ An ideal prompt covers four core elements:
 ---
 
 ### 2. Apparel, Fashion & Accessories
-> **Prompt Example:**  
-> *"Women's oversized cable-knit turtleneck sweater, 100% organic merino wool, heavyweight 7-gauge knit, ribbed cuffs and hem, drop shoulders. Available in Oat Milk and Charcoal. Gentle hand wash only. Designed for cozy autumn and winter layering. Target price: $88."*
+**Prompt Example:**
+
+```prompt
+Women's oversized cable-knit turtleneck sweater, 100% organic merino wool, heavyweight 7-gauge knit, ribbed cuffs and hem, drop shoulders. Available in Oat Milk and Charcoal. Gentle hand wash only. Designed for cozy autumn and winter layering. Target price: $88.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *Merino Wool Oversized Cable-Knit Turtleneck Sweater*
@@ -2744,8 +2750,11 @@ An ideal prompt covers four core elements:
 ---
 
 ### 3. Home, Furniture & Kitchenware
-> **Prompt Example:**  
-> *"Handcrafted ceramic pour-over coffee dripper with matching 500ml glass carafe. Matte speckled ivory glaze on stoneware, heat-resistant borosilicate glass, silicone base ring. Fits standard V-shaped size 02 paper filters. Dishwasher safe. Target price: $42."*
+**Prompt Example:**
+
+```prompt
+Handcrafted ceramic pour-over coffee dripper with matching 500ml glass carafe. Matte speckled ivory glaze on stoneware, heat-resistant borosilicate glass, silicone base ring. Fits standard V-shaped size 02 paper filters. Dishwasher safe. Target price: $42.
+```
 
 **What Magic AI Produces:**
 - **Product Name:** *Artisan Stoneware Pour-Over Coffee Maker Set with 500ml Borosilicate Carafe*
@@ -2758,8 +2767,17 @@ An ideal prompt covers four core elements:
 
 When uploading reference photos of physical items, combine your image with a focused prompt:
 
-- **State What the Photo Shows:** *"See attached 2 photos of our handcrafted leather messenger bag. Highlight the antique brass hardware, double-stitched corners, and laptop compartment shown in photo 2."*
-- **Clarify Hidden Features:** *"The photo shows the exterior matte black finish; please note that the interior features waterproof nylon lining with 3 slip pockets."*
+**State What the Photo Shows:**
+
+```prompt
+See attached 2 photos of our handcrafted leather messenger bag. Highlight the antique brass hardware, double-stitched corners, and laptop compartment shown in photo 2.
+```
+
+**Clarify Hidden Features:**
+
+```prompt
+The photo shows the exterior matte black finish; please note that the interior features waterproof nylon lining with 3 slip pockets.
+```
 
 <a class="doc-image-link" href="./assets/marketplace-magic-ai-multimodal-vision-prompt.webp"><img src="./assets/marketplace-magic-ai-multimodal-vision-prompt.webp" alt="Multimodal Vision AI Prompt with Reference Photo Attachments" /></a>
 
@@ -2770,16 +2788,24 @@ When uploading reference photos of physical items, combine your image with a foc
 When using the **Vendor Image Enhancer** below the product thumbnail, use these proven styling prompts:
 
 ### 1. Clean Studio & Pure White (Amazon & Marketplace Standard)
-> *"Remove the cluttered room background. Place the athletic training shirt on a seamless pure white studio surface with soft, diffused commercial lighting, smooth fabric drape, and subtle contact shadows underneath."*
+```prompt
+Remove the cluttered room background. Place the athletic training shirt on a seamless pure white studio surface with soft, diffused commercial lighting, smooth fabric drape, and subtle contact shadows underneath.
+```
 
 ### 2. Modern Lifestyle & Warm Interior
-> *"Keep the product completely unchanged, but place it naturally on a natural oak dining table in a sunlit Scandinavian apartment with gentle ambient daylight and blurred background greenery."*
+```prompt
+Keep the product completely unchanged, but place it naturally on a natural oak dining table in a sunlit Scandinavian apartment with gentle ambient daylight and blurred background greenery.
+```
 
 ### 3. Luxury / Moody Boutique
-> *"Place the item on a dark reflective black granite surface with dramatic rim lighting, soft reflections, and subtle golden bokeh in the deep background."*
+```prompt
+Place the item on a dark reflective black granite surface with dramatic rim lighting, soft reflections, and subtle golden bokeh in the deep background.
+```
 
 ### 4. Outdoor / Adventure
-> *"Place the hiking boot on a rugged granite mountain ledge with warm sunrise sunlight casting long soft shadows."*
+```prompt
+Place the hiking boot on a rugged granite mountain ledge with warm sunrise sunlight casting long soft shadows.
+```
 
 <a class="doc-image-link" href="./assets/marketplace-magic-ai-image-enhancer-prompt.webp"><img src="./assets/marketplace-magic-ai-image-enhancer-prompt.webp" alt="Vendor Product Image Enhancer Interface with Clean Studio Styling Prompt" /></a>
 
@@ -3450,7 +3476,6 @@ Vendors can set a weekly schedule from the **Store Hours** tab with per-day Open
 ## 6. KYC Tab
 
 The **KYC** (Know Your Customer) tab allows vendors to upload their identity documents for admin verification.
-- For detailed information, see the full [Vendor KYC Verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html) documentation.
 
 <a class="doc-image-link" href="./assets/seller-kyc-page.webp"><img src="./assets/seller-kyc-page.webp" alt="Seller Profile KYC Tab" /></a>
 
@@ -5588,7 +5613,7 @@ Once vendors submit withdrawal requests (or when automatic monthly requests gene
 
 # Report / Flag a Vendor
 
-In an open multi-vendor marketplace, shoppers buy goods directly from independent merchants. To guarantee a trustworthy, safe, and transparent shopping environment, the **WooCommerce Multi-Vendor Marketplace** provides a built-in **Customer Flag & Report** system.
+In an open multi-vendor marketplace, shoppers buy goods directly from independent merchants. To guarantee a trustworthy, safe, and transparent shopping environment, the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** provides a built-in **Customer Flag & Report** system.
 
 As a customer or guest visitor, you can report suspicious stores or problematic product listings with a few clicks. Your reports go directly to marketplace administrators, helping maintain top-tier catalog standards, protect buyers against counterfeit goods, and hold sellers accountable to marketplace policies.
 
@@ -6125,7 +6150,7 @@ No. Following shops is completely free for all registered customers on the marke
 
 # Multi-Vendor Cart
 
-The **Multi-Vendor Cart** is a central shopping feature of the **WooCommerce Multi-Vendor Marketplace**. It allows buyers to add items from multiple independent sellers into a single shopping cart and complete their order in one smooth, unified checkout.
+The **Multi-Vendor Cart** is a central shopping feature of the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**. It allows buyers to add items from multiple independent sellers into a single shopping cart and complete their order in one smooth, unified checkout.
 
 In a traditional online store, all products belong to one merchant. In a multi-vendor marketplace, items come from different shops, each with its own inventory, fulfillment timeline, and store policies. The Multi-Vendor Cart brings total transparency to this process by clearly showing **who sells each item**, providing **direct vendor store links**, and calculating totals accurately before the buyer proceeds to payment.
 
@@ -6475,7 +6500,7 @@ In a multi-vendor marketplace, a single customer order frequently contains produ
 
 <a class="doc-image-link" href="./assets/customer-order-tracking-overview.webp"><img src="./assets/customer-order-tracking-overview.webp" alt="WooCommerce Multi-Vendor Marketplace Order Details and Seller Visibility Overview" /></a>
 
-The **WooCommerce Multi-Vendor Marketplace** provides end-to-end transparency:
+The **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** provides end-to-end transparency:
 - **For Customers**: Every order clearly identifies **who sells each item**, provides direct links to the merchant's storefront, and displays real-time carrier tracking information and store pickup updates.
 - **For Vendors**: Each seller receives a private, secure view of **only their portion of the order**, showing their sold items, calculated marketplace commission, net earnings, and tools to update statuses, add shipments, issue refunds, and print invoices.
 
@@ -6746,7 +6771,7 @@ Vendors can open the order from **Vendor Dashboard → Order History**, click on
 
 # Product Detail Page (PDP)
 
-The **Product Detail Page (PDP)** is the main page where buyers explore individual items, review vendor information, select product options, and make a purchase in the **WooCommerce Multi-Vendor Marketplace**.
+The **Product Detail Page (PDP)** is the main page where buyers explore individual items, review vendor information, select product options, and make a purchase in the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**.
 
 Unlike a standard single-store shop, a multi-vendor marketplace connects customers with multiple independent sellers. The PDP gives customers full transparency by showing **who sells the product**, **how other buyers rate it**, and **how to report a listing** if there is an issue.
 
@@ -7118,7 +7143,7 @@ Every product card displayed in the catalog grid is tailored to provide clear ma
 | **Product Title** | Clean, bold item title linking directly to the full Product Detail Page | Clear identification of item specifications |
 | **Transparent Pricing** | Displays regular price struck-through alongside the current discounted price | Accurate price comparison across different marketplace sellers |
 | **Add to Cart Quick Action** | Circular action button with cart icon and `Sold By: [Vendor Name]` tooltip | Adds the item to the multi-vendor cart with seller metadata attached |
-| **Compare / Wishlist Action** | Quick comparison icon for side-by-side evaluation | Allows buyers to compare similar items across different marketplace vendors |
+| **Compare / Wishlist / Quick View Actions** | Quick comparison, wishlist, and eye quick-view icons | Allows buyers to compare similar items, save favorites, or preview options without leaving the catalog grid |
 
 ---
 
@@ -7196,7 +7221,7 @@ The Product Listing Page is fully responsive, delivering a smooth shopping exper
 
 # Customer Reviews & Ratings
 
-In **WooCommerce Multi-Vendor Marketplace**, customer reviews and star ratings empower buyers to share authentic shopping experiences, evaluate seller reliability, and make well-informed purchasing decisions. 
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer reviews and star ratings empower buyers to share authentic shopping experiences, evaluate seller reliability, and make well-informed purchasing decisions. 
 
 <a class="doc-image-link" href="./assets/customer-review-rating-overview.webp"><img src="./assets/customer-review-rating-overview.webp" alt="WooCommerce Multi-Vendor Marketplace Customer Reviews and Ratings Overview" /></a>
 
@@ -7469,6 +7494,157 @@ Visit the vendor's storefront profile and click **View All Reviews** to open the
 - [Multi-Vendor Cart Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-multi-vendor-cart.html) – Understand order splitting across multiple merchants.
 - [Vendor Seller Reviews (Merchant Guide)](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-seller-review.html) – Learn how sellers view, filter, and track store-level feedback.
 - [Vendor Product Reviews (Merchant Guide)](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-product-review.html) – Learn how sellers monitor item ratings and verified owner badges.
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-vendor-profile.html -->
+
+# Vendor Profile Page (Storefront)
+
+The **Frontend Vendor Profile Page** (accessible at `/vendor/[store-slug]/`) serves as each seller's dedicated public storefront inside **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**. It brings together the merchant's branding, contact details, full product catalog, store story, policies, physical location map, earned trust badges, and verified buyer reviews in one unified shopping experience.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-overview.webp"><img src="./assets/customer-vendor-profile-overview.webp" alt="Frontend Vendor Profile Page Overview" /></a>
+
+---
+
+## How Customers Reach a Vendor Profile Page
+
+Shoppers can navigate to any merchant's storefront from several discovery touchpoints across the marketplace:
+
+- **Header Vendor Lists Menu**: Open the top **Vendor Lists** dropdown in the storefront navigation and click any merchant name.
+- **Shop & Category Pages ([PLP](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-plp.html))**: Click the `Vendor: [Vendor Name]` attribution link on any product card.
+- **Product Detail Page ([PDP](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-pdp.html))**: Click the seller link directly below the product title.
+- **Favorite Vendors**: Open a saved merchant directly from **My Account → Favorite Vendors**.
+
+---
+
+## 1. Vendor Header Bar & Storefront Banner
+
+At the top of the storefront, a dedicated header bar and full-width banner establish the merchant's brand identity and give buyers instant access to ratings and contact channels.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-header-banner.webp"><img src="./assets/customer-vendor-profile-header-banner.webp" alt="Vendor Profile Header Bar, Store Banner, and Breadcrumb" /></a>
+
+- **Shop Logo & Store Name**: Displays the vendor's uploaded square brand logo alongside their public store title (for example, *Lumen Beauty*).
+- **Aggregate Star Rating & Quick Review Link**: Shows the seller's average star score (e.g., `4.78 Stars`) next to a direct **Write a Review** link for logged-in buyers.
+- **Direct Contact Details**: Displays the merchant's customer service telephone number and contact email address inside clean icon cards on the right.
+- **Wide Storefront Banner**: Renders the vendor's custom widescreen store banner directly beneath the header bar (when enabled by the vendor in **Store Edit**).
+- **Breadcrumb Trail**: Sits below the banner (`Home > Vendor`) for one-click navigation back to the main marketplace homepage.
+
+---
+
+## 2. All Products Catalog, Sorting & Grid Controls
+
+The left main column presents the vendor's active catalog under the **All Products** heading, giving shoppers dedicated tools to browse, sort, and add items from that specific merchant.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-catalog-grid.webp"><img src="./assets/customer-vendor-profile-catalog-grid.webp" alt="Vendor Profile All Products Catalog Grid" /></a>
+
+- **Product Cards & Badges**: Each card displays the product thumbnail, discount percentage pill (such as `-21%` or `-24%`), out-of-stock label when applicable, product title, regular/sale price or variable price range, and quick-action compare, wishlist, quick view, and cart buttons.
+- **Direct Cart & Option Selection**: Simple in-stock products can be added directly to the cart via the circular cart icon, while variable products link shoppers to select options on the Product Detail Page.
+- **Catalog Pagination**: Multi-page vendor catalogs display numbered pagination controls (`1`, `2`, `>`) below the grid.
+
+### Sorting & Column Layout Switcher
+
+Shoppers can reorder the vendor's catalog or switch between a **3-column** and **4-column** product grid using the controls in the top-right corner of the **All Products** header.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-catalog-sort.webp"><img src="./assets/customer-vendor-profile-catalog-sort.webp" alt="Vendor Profile Product Sorting Dropdown and 4-Column Grid View" /></a>
+
+Available **Sort By** options include:
+- **Default sorting**
+- **Sort by popularity**
+- **Sort by average rating**
+- **Sort by latest**
+- **Sort by price: low to high**
+- **Sort by price: high to low**
+
+---
+
+## 3. About This Vendor Sidebar Card
+
+In the right-hand sidebar, the collapsible **About this Vendor** card gives shoppers transparency into the seller's background, product categories, social presence, tax compliance, and store policies.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-about-card.webp"><img src="./assets/customer-vendor-profile-about-card.webp" alt="About this Vendor Sidebar Card" /></a>
+
+- **Store Story & Bio (`View More` / `View Less`)**: Displays the seller's **About Shop** summary. Long descriptions truncate cleanly with an interactive **View More** toggle that expands the full brand story inline.
+- **Deals in Categories**: Clickable category pills (such as *Beauty & Wellness*, *Accessories*, or *Electronics*) showing every catalog department the vendor sells in.
+- **View Store Policies Link**: Opens the interactive **Store Policies** modal containing the vendor's official return, shipping, and privacy policies.
+- **Social Media Links**: Displays linked icons for the vendor's social channels (Facebook, Instagram, X, LinkedIn, and YouTube) when configured.
+- **Tax Identification (`GSTIN` / `EIN` / `VAT`)**: Displays the seller's registered tax ID for commercial transparency and buyer confidence.
+- **Report Vendor Trigger**: Provides a `Report Vendor` flag link at the bottom of the card so shoppers can alert marketplace administrators to store-level issues.
+
+---
+
+## 4. Store Policies Modal
+
+Clicking **View Store Policies** inside the *About this Vendor* card opens a centered modal dialog organizing the seller's legal and fulfillment terms into clean, expandable accordions.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-store-policies-modal.webp"><img src="./assets/customer-vendor-profile-store-policies-modal.webp" alt="Vendor Store Policies Modal with Return, Shipping, and Privacy Accordions" /></a>
+
+- **Return Policy**: Outlines return windows, item condition requirements, and refund procedures.
+- **Shipping Policy**: Details handling times, carrier methods, shipping fees, and free-shipping thresholds.
+- **Privacy Policy**: Explains how the vendor handles customer order and contact information.
+
+---
+
+## 5. Store Location Map & Trust Badges
+
+Directly below *About this Vendor*, two dedicated sidebar cards highlight where the merchant operates and which marketplace trust credentials they have earned.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-location-badges.webp"><img src="./assets/customer-vendor-profile-location-badges.webp" alt="Store Location Google Map Card and Vendor Trust Badges Card" /></a>
+
+### Store Location Card
+- **Interactive Embedded Map**: Renders a Google Maps pin based on the store's configured latitude and longitude coordinates.
+- **Physical Address**: Displays the vendor's full street address, city, state, and postal code underneath the map.
+- **Show in Google Maps**: Opens the store location directly in Google Maps for directions or distance checks.
+
+### Badges Card
+- **Earned Marketplace Credentials**: Showcases visual trust badges assigned by the marketplace administrator (such as *Verified Maker*, *On-Time Delivery*, or *Top Rated Vendor*), helping buyers verify seller reliability at a glance.
+
+---
+
+## 6. Report Vendor Modal
+
+If a buyer encounters policy violations, unresponsive communication, repeated late dispatches, or misleading store information, they can click **Report Vendor** to open the confidential flag modal.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-report-modal.webp"><img src="./assets/customer-vendor-profile-report-modal.webp" alt="Report Vendor Flag Reason Modal" /></a>
+
+- **Predefined & Custom Reasons**: Shoppers choose from admin-configured flag reasons (such as *Poor communication or unanswered messages*, *Repeated late dispatch*, *Item not as described*, *Unclear return or refund policy*, *Repeated order cancellations*, *Suspected counterfeit or resold goods*, or *Other*) and click **Report** to send the complaint directly to the marketplace moderation queue.
+- For the full moderation workflow, see [Report / Flag a Vendor](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-flag-report.html).
+
+---
+
+## 7. Customer Reviews & Ratings Section
+
+At the bottom of the storefront, the **Reviews** section summarizes verified buyer feedback and separates store-level satisfaction across three distinct criteria: **Price**, **Value**, and **Quality**.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-reviews-section.webp"><img src="./assets/customer-vendor-profile-reviews-section.webp" alt="Vendor Profile Customer Reviews and Rating Breakdown Section" /></a>
+
+- **Rating Summary Box**: Displays the overall numeric rating (e.g., `5.0`), visual stars, total review count (`Based on 3 Reviews`), a **Write a Review** button, and a 5-star to 1-star percentage progress breakdown.
+- **Individual Store Reviews**: Each review card displays the reviewer's headline, separate star scores for **Price**, **Value**, and **Quality**, written comments, reviewer name, and review date.
+- **View All Reviews**: Expands or navigates to the complete archive of seller reviews when a store has more entries than the initial preview.
+
+### Writing a Vendor Store Review
+
+Clicking **Write a Review** (either in the top vendor header or inside the **Reviews** summary box) opens the store review modal.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-write-review-modal.webp"><img src="./assets/customer-vendor-profile-write-review-modal.webp" alt="Write a Review Modal with Price, Value, and Quality Ratings" /></a>
+
+1. Select 1 to 5 stars for **Price**, **Value**, and **Quality**.
+2. Enter a short review **Title**.
+3. Write your feedback in the **Review** text area and click **Submit Review**.
+
+For detailed instructions on both store-level and product-level feedback, see [Customer Reviews & Ratings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-review-rating.html).
+
+---
+
+## 8. Responsive Mobile View
+
+On smartphones, the Vendor Profile Page adapts automatically into a single-column layout so shoppers can verify seller info, contact the store, and browse products comfortably.
+
+<a class="doc-image-link" href="./assets/customer-vendor-profile-mobile.webp"><img src="./assets/customer-vendor-profile-mobile.webp" alt="Frontend Vendor Profile Page Mobile View" /></a>
+
+- **Compact Mobile Header & Vendor Card**: Features a top back navigation bar (`Vendor`, Search, Cart, Account), followed by a compact vendor card with the store logo, phone/email icon buttons, star rating, and banner.
+- **Accordion Sidebar Sections**: *About this Vendor*, *Store Location*, and *Badges* convert into full-width expandable accordions above the product grid so key store details remain easy to access without cluttering the screen.
+- **Persistent Mobile Navigation**: Keeps quick access to **Home**, **Menu**, **Wishlist**, and **Profile** anchored at the bottom of the screen.
 
 ---
 
@@ -9147,6 +9323,220 @@ You can add the Google Analytics Measurement ID at a later stage as well, after 
 
 ---
 
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-configure-fees-and-payouts.html -->
+
+# How to Configure Marketplace Commissions & Vendor Payouts
+
+Set up how the marketplace collects its commission share on vendor sales and how sellers withdraw their earnings.
+
+<a class="doc-image-link" href="./assets/seller-commission.webp"><img src="./assets/seller-commission.webp" alt="Marketplace Commission and Payout Settings" /></a>
+
+## 1. Set Default Commission Rules
+
+1. Go to **Marketplace → Settings → General** in WordPress Admin.
+2. Under **Default Commission**, enter your global rate using a fixed amount (`$`), a percentage (`%`), or both (`$ + %`).
+3. Under **Deduct Discount From**, choose whether customer coupons deduct from **Both Vendor Total Amount and Admin Commission Amount**, **Vendor Total Amount**, or **Admin Commission Amount**.
+4. Save your changes. To override the rate for an individual seller, see [Vendor Management & Product Assignment](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html).
+
+## 2. Configure Vendor Withdrawal Rules
+
+1. Go to **Marketplace → Settings → Withdrawal**.
+2. Turn on **Enable Withdrawal** and set the **Withdrawal Limit (Minimum In $)** (for example, `50`).
+3. Select the **Withdrawal Type** (`Manual` or automatic) and enable the **Withdrawal Methods** sellers can use (Bank Transfer, PayPal, UPI).
+4. Optionally configure fixed or percentage **Withdrawal Charges** per method and save.
+
+## 3. Process Vendor Payouts
+
+1. Open **Marketplace → Vendors Payout** in WordPress Admin to view payable withdrawals, unpaid balances, and **Total Commission Earned**.
+2. Filter pending requests by vendor, status, or withdrawal ID.
+3. Select one or more pending requests and run **Mark as Paid** (or export records to CSV).
+
+**Full Reference Guides:** [General Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html) · [Withdrawal Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html) · [Vendors Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-generate-products-with-magic-ai.html -->
+
+# How to Generate Products with Magic AI
+
+Draft complete product listings from a short brief or reference photos, or polish individual fields inside the seller product form.
+
+<a class="doc-image-link" href="./assets/marketplace-vendor-create-product-with-ai.webp"><img src="./assets/marketplace-vendor-create-product-with-ai.webp" alt="Create Product with AI Button in Seller Dashboard" /></a>
+
+## 1. Choose a Generation Entry Point
+
+In the **Seller Dashboard**, you can launch Magic AI in three places:
+
+- **Create Product with AI:** Click the blue **Create Product with AI** button on **Products** to build a new listing in one guided modal.
+- **Generate content:** Click **Generate content** at the top of the **Add Product** or **Edit Product** form to populate multiple fields at once.
+- **Inline field buttons:** Click the Magic AI button beside **Product Name**, **Short Description**, or **Long Description** to draft or refine a single field.
+
+## 2. Enter Your Brief and Generate
+
+1. Select your **Categories** and **Product Type** (Simple, Variable, Virtual, or Downloadable) when using the guided wizard.
+2. Write a clear product brief (up to 2,000 characters) including materials, key specs, target buyer, and target price.
+3. Optionally attach up to 3 reference photos so vision AI can read colors, finishes, and visible features.
+4. Select the fields you want drafted and click **Generate**.
+
+## 3. Review and Apply
+
+1. Review each generated field marked with a **new** badge and click **Regenerate** on any field you want another draft for.
+2. Click **Create Product** (or **Apply fields** in the product form). Existing fields are never overwritten until you confirm.
+
+**Full Reference Guides:** [Generate Product Content](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/generate-product-content.html) · [Prompt Customization & Best Practices](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/ai-prompt-engineering.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-manual-payouts-vs-stripe-split.html -->
+
+# Manual Vendor Payouts vs. Automated Stripe Split Payments
+
+Understand when vendor earnings are settled manually by the store admin in the core plugin versus split automatically at checkout using the Stripe add-on—and how commissions, withdrawal charges, and payment gateway fees are handled in each model.
+
+<a class="doc-image-link" href="./assets/vendors-payout-management.webp"><img src="./assets/vendors-payout-management.webp" alt="Vendors Payout Management Ledger in WordPress Admin" /></a>
+
+## Option 1: Core Vendor Payouts (Included in Core Plugin)
+
+Out of the box, customer payments at checkout are captured in the **store admin's WooCommerce payment gateway** (such as Bank Transfer, Stripe, PayPal, or Cash on Delivery). Once an order is **Completed**, the vendor's net earnings (`(Product Total + Eligible Shipping + Eligible Tax) − Admin Commission`) move into their withdrawable balance.
+
+1. Under **Marketplace → Settings → Withdrawal**, turn on **Enable Withdrawal**, set a minimum **Withdrawal Limit**, choose **Withdrawal Type** (`Manual` or `Automatic`), and enable **Bank Transfer**, **PayPal**, or **UPI**.
+2. Vendors add their payout credentials in the seller dashboard and submit withdrawal requests (or automatic payouts queue on the last day of each month).
+3. Under **Marketplace → Vendors Payout**, the admin sends the actual transfer externally via bank, PayPal, or UPI, then clicks **Pay Now** or bulk **Mark as Paid** to mark the request **Paid** in the marketplace ledger.
+
+### How Fees Are Handled in Core Payouts
+
+- **Marketplace Commission:** Set globally under **Marketplace → Settings → General → Default Commission** using a fixed amount (`$`), percentage (`%`), or combined (`$ + %`) rule (with optional per-vendor overrides under **Marketplace → Vendors**).
+- **Withdrawal Charges (Optional Payout Fees):** Under **Marketplace → Settings → Withdrawal → Withdrawal Charges**, you can configure a **Fixed (`$`) + Percentage (`%`)** fee per payout method (for example, `$0.30 + 2.9%` on PayPal, `$0 + 2%` on Bank Transfer, or `$0 + 1%` on UPI) to offset transfer costs. When set, the fee is deducted from the vendor's payout and logged as a `wd-charge-` debit transaction; leave it at `$0 + 0%` if the admin absorbs payout costs.
+- **Checkout Gateway Fees:** Standard payment processing fees for capturing the customer's order are charged by your WooCommerce checkout gateway to the **store admin's merchant account**.
+
+## Option 2: Automated Stripe Split Payments (Paid Add-on Required)
+
+Real-time split payments at checkout are **not** included in the core plugin alone—they require Webkul's **[Multi Vendor Stripe Plugin for WooCommerce](https://store.webkul.com/woocommerce-multi-vendor-stripe-payment.html)** add-on (**Stripe Connect**, supporting Standard Connect accounts, WooCommerce HPOS, and Cart/Checkout blocks).
+
+### How the Stripe Connect Workflow Works
+
+1. **Admin Configuration (`WooCommerce → Settings → Payments`):**
+   - Enable **Credit Card (Stripe Connect)** and select **Test** or **Live** mode.
+   - Enter your Stripe **Publishable Key**, **Secret Key**, and Stripe Connect **Client ID** (`Test client_id` or `Live client_id`) with your Stripe Connect redirect URL registered in the Stripe Dashboard.
+   - Choose your **Sale Method** (*Authorize Only* or *Authorize & Capture*) and **Stripe Charge Type** (**Separate Transfer**, **Direct Charge**, or **Destination Charge**).
+2. **Seller Onboarding (`Seller Profile → Payment Information`):**
+   - Each vendor clicks **Connect With Stripe**, signs in, and clicks **Authorize Access To This Account** via Stripe OAuth.
+   - Once authorized, the seller sees **Connected successfully** and can monitor real-time transactions, payout status, and refunds under **My Account → Stripe Dashboard**.
+3. **Automatic Split at Checkout:**
+   - Shoppers pay securely by card (Visa, Mastercard, American Express, Discover) using tokenized card details and 3D Secure support—no raw card data is stored on the server.
+   - Stripe automatically splits the payment between the marketplace admin's commission and each seller's connected Stripe account, eliminating manual withdrawal queues.
+4. **Auto Refunds & Transfer Reversals:**
+   - Admins can issue automated refunds via **WooCommerce → Orders → Refund via Stripe Connect** or reverse transfers under **Marketplace → Sellers → Transaction → Reverse Stripe Transfer**, and sellers can trigger refunds from **Order History**.
+
+### How Fees Are Handled in Stripe Split Payments
+
+- **Marketplace Commission (Platform / Application Fee):** Uses your configured marketplace commission rules (global **Default Commission** or per-vendor overrides). At checkout, Stripe Connect automatically deducts the admin's commission as the platform/application fee before or when routing funds to the seller.
+- **No Core Withdrawal Charges:** Because seller earnings are disbursed automatically through Stripe Connect rather than queued through **Marketplace → Vendors Payout**, core **Withdrawal Charges** (`wd-charge-` fees for Bank, PayPal, or UPI) do **not** apply.
+- **Stripe Processing Fees (Depends on Charge Type):** Standard Stripe card processing fees apply per Stripe's regional pricing, and which account pays them depends on your selected **Stripe Charge Type**:
+  - **Separate Transfer:** The customer payment is captured on the **platform (admin) Stripe account** first (supporting multi-vendor carts), so Stripe processing fees are charged to the platform account before transfers are sent to connected sellers.
+  - **Destination Charge:** The charge is created on the **platform Stripe account**, and Stripe automatically transfers the seller's share minus the admin's application fee (commission); Stripe processing fees are borne by the platform account.
+  - **Direct Charge:** The charge is created directly on the **connected seller's Stripe account** (the seller acts as the merchant of record and bears Stripe processing fees), while Stripe collects the marketplace admin's commission as an application fee.
+
+::: tip Regional Requirement for Separate Charges & Transfers
+When using **Separate Transfer** (which supports 3D Secure), Stripe requires the platform account and connected seller accounts to follow Stripe's same-region rules (supported regions include the US, Europe, Australia, Brazil, Canada, Japan, Malaysia, New Zealand, and Singapore).
+:::
+
+## Quick Comparison
+
+| Feature | Core Vendor Payouts (`Vendors Payout`) | Automated Stripe Split Payments |
+| :--- | :--- | :--- |
+| **Plugin Requirement** | Included in core **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** | Requires **[Multi Vendor Stripe Plugin](https://store.webkul.com/woocommerce-multi-vendor-stripe-payment.html)** add-on |
+| **Checkout Payment Capture** | Full order total goes to Admin's WooCommerce gateway | Split automatically at checkout via Stripe Connect (Standard Connect) |
+| **Marketplace Commission** | Calculated on order completion (`Default Commission` / vendor override) | Deducted automatically at checkout as Stripe platform/application fee |
+| **Withdrawal / Payout Charges** | Optional fixed (`$`) + percentage (`%`) fee per method (`wd-charge-`), or `$0` if admin absorbs | Not applicable (no manual/scheduled withdrawal queue) |
+| **Gateway Processing Fees** | Charged by checkout gateway to Admin's merchant account | Charged by Stripe per regional rates (platform bears fees on **Separate Transfer** / **Destination Charge**; seller bears fees on **Direct Charge**) |
+| **Supported Disbursement Channels** | Bank Transfer, PayPal, UPI (executed externally, settled in ledger) | Connected Vendor Stripe accounts |
+| **Refunds & Reversals** | Manual ledger tracking and refunds | Automated **Refund via Stripe Connect** and **Reverse Stripe Transfer** |
+| **Admin Action Required** | Review withdrawal requests and click **Pay Now** / **Mark as Paid** | Configure Stripe API/Connect keys and charge type; payouts split automatically |
+
+**Full Reference Guides:** [How to Configure Marketplace Commissions & Payouts](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-configure-fees-and-payouts.html) · [Withdrawal Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-withdrawal.html) · [Vendors Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html) · [Supported Payout Gateways](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/supported-payout-gateways.html) · [WooCommerce Marketplace Stripe Connect Guide](https://webkul.com/blog/wordpress-woocommerce-marketplace-stripe-connect/)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-mixed-vendor-cart-shipping.html -->
+
+# How Mixed-Vendor Cart Shipping Works
+
+When a customer adds products from multiple sellers into a single cart, WooCommerce groups items into **separate shipping packages per vendor**, calculates each seller's eligible shipping options for the customer's address, and sums the selected rates in **Order summary → Delivery**.
+
+<a class="doc-image-link" href="./assets/mixed-vendor-checkout-shipping.webp"><img src="./assets/mixed-vendor-checkout-shipping.webp" alt="Mixed-Vendor Checkout Displaying Per-Vendor Shipping Options and Combined Delivery Total" /></a>
+
+## Are Additional Add-ons Required?
+
+**No.** Per-vendor shipping calculations and mixed-vendor cart totals work out of the box in core **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** using native WooCommerce shipping zones and **Marketplace → Settings → General → Applicable Shipping Methods**:
+
+- **Vendor Shipping Method:** Each vendor's own shipping zones and rates apply to their items at checkout. (If the cart mixes **Admin + Vendor** products, WooCommerce combines the Admin shipping rate and Vendor shipping rates automatically.)
+- **Admin Shipping Method:** Global WooCommerce shipping rates configured by the store admin apply across all products.
+
+## Can Vendors Offer Multiple Flat-Rate Shipping Options?
+
+**Yes.** Inside any shipping zone under **Shippings → Edit Zone** (`/seller/vendor-shippings/{zone_id}/`), a vendor can click **Add shipping method** multiple times to add more than one **Flat rate** method alongside **Free shipping** and **Store Pickup** (for example, *Standard Flat Rate* at `$8.00` and *Express Flat Rate* at `$15.00`), as well as formula-based rates (`[qty]`, `[cost]`, `[fee]`) and shipping-class costs.
+
+<a class="doc-image-link" href="./assets/vendor-multiple-flat-rate-shipping.webp"><img src="./assets/vendor-multiple-flat-rate-shipping.webp" alt="Vendor Shipping Zone Configured with Multiple Flat Rate Methods" /></a>
+
+## Practical Checkout Calculation Examples
+
+### Example 1: Two Vendors with Different Shipping Methods (Verified on Checkout)
+Suppose a shopper in New York (`10001`, US) buys from two sellers in one cart:
+- **Copperleaf Kitchen** (*Acacia Serving Board × 2* — `$88.00`): Offers **Free shipping** (`$0.00`).
+- **Lumen Beauty** (*Jade Facial Roller × 1* — `$22.00`): Offers **Standard Flat Rate** (`$8.00`) and **Express Flat Rate** (`$15.00`).
+
+If the customer selects **Free shipping** for *Copperleaf Kitchen* and **Express Flat Rate** for *Lumen Beauty*:
+- **Subtotal:** `$88.00 + $22.00 = $110.00`
+- **Combined Delivery:** `$0.00 + $15.00 = $15.00`
+- **Order Total:** `$125.00`
+
+### Example 2: Two Vendors Both Charging Flat Rates
+If **Vendor A** charges `$8.00` flat rate and **Vendor B** charges `$12.00` flat rate for the buyer's zone:
+- Checkout displays two shipping sections (**Shipping: Vendor A** at `$8.00` and **Shipping: Vendor B** at `$12.00`).
+- **Combined Delivery:** `$8.00 + $12.00 = $20.00` added to the cart subtotal.
+
+## How Shipping Appears in Vendor Orders & Earnings
+
+After the customer completes the unified payment, WooCommerce splits the parent order into independent **vendor sub-orders**:
+
+- **Vendor Order Details (`/seller/vendor-orders/{order_id}/`):** Each vendor sees only their own purchased items along with their package's **Shipping** line (for example, `Shipping: $15.00 via Express Flat Rate`).
+- **Vendor Payout & Earnings (`Marketplace → Vendors Payout`):** **Shipping** is tracked in its own dedicated column (both in the payout table and CSV export) and factored into the seller's net payout formula:
+  `Net Vendor Payout = (Product Total + Eligible Shipping + Eligible Tax) − Admin Commission`.
+
+**Full Reference Guides:** [Vendor Shipping Zone Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-shipping-zone-management.html) · [Multi-Vendor Cart](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-multi-vendor-cart.html) · [General Settings – Applicable Shipping Methods](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-general-settings.html#applicable-shipping-methods) · [Vendors Payout Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/how-to-verify-store-pickup-otp.html -->
+
+# How to Fulfill Store Pickup with OTP
+
+Allow customers to collect orders at a vendor's physical store and verify handover with a 6-digit one-time password (OTP).
+
+<a class="doc-image-link" href="./assets/vendor-store-pickup-verification-box.webp"><img src="./assets/vendor-store-pickup-verification-box.webp" alt="Vendor Store Pickup OTP Verification Box" /></a>
+
+## 1. Enable Store Pickup (Admin)
+
+1. Go to **Marketplace → Settings → Store Pickup** and enable Store Pickup globally, along with OTP verification and code expiry rules.
+2. Add the **Store Pickup** (`wkmp_store_pickup`) shipping method to your WooCommerce shipping zones.
+3. Ensure vendors have their physical street address saved under **Store Edit** (`/seller/vendor-profile/`), as that address is shown as the collection point.
+
+## 2. Verify Customer OTP at Handover (Vendor / Staff)
+
+1. In the Seller Dashboard, go to **Store Pickup → Store Pickup Orders** (`/seller/store-pickup/`) and click **View** on a **Processing** order.
+2. Scroll to the **Pickup verification** panel under **Order Status** and click **Send code** to email a 6-digit PIN to the buyer's billing email.
+3. Ask the customer for the 6-digit PIN from their email, enter it into the verification box, and click **Verify code**.
+4. Once the pickup status switches to **Picked up**, change the order **Status** to **Completed** and click **Save**.
+
+::: tip Completion Guardrail
+Unverified Store Pickup orders cannot be saved as **Completed** until the customer's OTP code is verified.
+:::
+
+**Full Reference Guides:** [Admin Store Pickup Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/store-pickup-settings.html) · [Vendor Store Pickup Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-store-pickup.html)
+
+---
+
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/installation.html -->
 
 # Installation
@@ -10334,7 +10724,7 @@ Building a recognizable brand identity is essential for converting store visitor
 
 <div class="qs-guide-footer">
 
-- **Detailed Guides**: See [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html) and [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Detailed Guide**: See [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html).
 
 </div>
 
@@ -11056,7 +11446,7 @@ Vendors receive full transparency into their current usage directly inside the M
 
 # Vendor Account Health
 
-In **WooCommerce Multi-Vendor Marketplace**, **Account Health** provides sellers with an immediate, transparent view of their standing and operational quality across the marketplace. Maintaining high account health builds customer confidence, increases sales conversion, and helps sellers maintain good standing with marketplace administrators.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, **Account Health** provides sellers with an immediate, transparent view of their standing and operational quality across the marketplace. Maintaining high account health builds customer confidence, increases sales conversion, and helps sellers maintain good standing with marketplace administrators.
 
 <a class="doc-image-link" href="./assets/vendor-account-health-dashboard.webp"><img src="./assets/vendor-account-health-dashboard.webp" alt="Vendor Account Health Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 
@@ -11328,7 +11718,7 @@ At the bottom of the calculation guide, vendors can use an **interactive simulat
 
 # Customer List
 
-In **WooCommerce Multi-Vendor Marketplace**, building strong relationships with your buyers is key to growing your online business. The **Customer List** provides vendors with a dedicated directory of every customer who has purchased products from their store.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, building strong relationships with your buyers is key to growing your online business. The **Customer List** provides vendors with a dedicated directory of every customer who has purchased products from their store.
 
 Instead of navigating through individual order invoices, vendors can view all buyers in one organized table. The interface displays buyer names, email addresses, total store revenue generated, completed order counts, account types (registered or guest), and the date of their most recent purchase.
 
@@ -11502,7 +11892,7 @@ The revenue total represents the cumulative dollar amount of all purchases the c
 
 # Customer Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Customer Reporting** dashboard provides sellers with clear insights into their customer base, purchasing habits, and buyer engagement. Instead of looking only at general sales numbers, this dashboard helps you see *who* is buying your products, how often they return, and how much they spend in your store.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Customer Reporting** dashboard provides sellers with clear insights into their customer base, purchasing habits, and buyer engagement. Instead of looking only at general sales numbers, this dashboard helps you see *who* is buying your products, how often they return, and how much they spend in your store.
 
 <a class="doc-image-link" href="./assets/vendor-customer-reporting-dashboard.webp"><img src="./assets/vendor-customer-reporting-dashboard.webp" alt="Vendor Customer Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 
@@ -11968,7 +12358,7 @@ The top bar remains pinned across all seller screens for quick navigation:
 The sidebar organizes all marketplace operations into logical functional groups:
 
 - **Dashboard:** Executive performance overview, KPI cards, charts, and operational queues.
-- **Store Edit:** Public storefront profile, banner upload, store hours, social links, and [KYC verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html).
+- **Store Edit:** Public storefront profile, banner upload, store hours, social links, and KYC verification.
 - **Catalog:**
   - *List Your Product:* Quick access to product creation.
   - *Products:* Catalog management grid, 12-criteria filter drawer, and barcode actions.
@@ -12680,7 +13070,7 @@ No. The **Maximum Purchasable Quantity** setting prevents any individual custome
 
 # Vendor Invoice
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors can generate, preview, and print clean invoices for every order they receive. The **Vendor Invoice** acts as an official record of the transaction. It provides sellers with itemized order data, buyer contact details, shipping and billing addresses, and an exact financial breakdown showing platform commissions and net seller earnings.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors can generate, preview, and print clean invoices for every order they receive. The **Vendor Invoice** acts as an official record of the transaction. It provides sellers with itemized order data, buyer contact details, shipping and billing addresses, and an exact financial breakdown showing platform commissions and net seller earnings.
 
 <a class="doc-image-link" href="./assets/vendor-invoice-view-full.webp"><img src="./assets/vendor-invoice-view-full.webp" alt="Vendor Order Invoice View Full Page" /></a>
 
@@ -12920,59 +13310,6 @@ If the marketplace administrator has enabled **Attach in mail** in [Configuratio
 
 ---
 
-<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html -->
-
-# Vendor KYC Verification
-
-The **Vendor KYC (Know Your Customer) Verification** feature allows admins to securely verify the identity of their vendors. It ensures marketplace compliance and builds trust with customers.
-
----
-
-## KYC Verification Workflow
-
-### Admin Configuration
-Admins have full control over the KYC process:
-- A master toggle to enable or disable KYC verification globally.
-- Admin-managed document types (e.g., Passport, ID Card, Driver's License).
-- Configurable allowed file formats and maximum file size limits for document uploads.
-
-
-
-### Vendor Document Upload
-Vendors can easily upload their KYC documents to get verified. This can be done at two stages:
-1. **At Registration**: During the vendor registration process.
-2. **From My Profile**: After registration, from the "My Profile" tab in their Vendor Dashboard.
-
-<a class="doc-image-link" href="./assets/upload-kyc.png"><img src="./assets/upload-kyc.png" alt="Vendor KYC Upload" /></a>
-
-<a class="doc-image-link" href="./assets/seller-kyc-page.webp"><img src="./assets/seller-kyc-page.webp" alt="Vendor KYC Upload from Profile" /></a>
-
-### Admin Review and Action
-Admins can review submitted documents from the admin vendor list. A dedicated KYC column and row action are available to streamline this process.
-
-Clicking to review a vendor's KYC opens a review screen offering three actions:
-- **Approve**: Mark the vendor's KYC as verified.
-- **Reject (with reason)**: Reject the document and provide a reason, allowing the vendor to re-upload.
-- **Hard Reject**: Permanently reject the vendor's KYC application.
-
-<a class="doc-image-link" href="./assets/admin-vendor-list-kyc-pending.png"><img src="./assets/admin-vendor-list-kyc-pending.png" alt="Admin Vendor List - KYC Pending" /></a>
-
-<a class="doc-image-link" href="./assets/admin-verify-vendor-kyc.png"><img src="./assets/admin-verify-vendor-kyc.png" alt="Admin Verify Vendor KYC" /></a>
-
-<a class="doc-image-link" href="./assets/admin-approve-vendor-kyc.png"><img src="./assets/admin-approve-vendor-kyc.png" alt="Admin Approve Vendor KYC" /></a>
-
-<a class="doc-image-link" href="./assets/admin-vendor-list-kyc-approve.png"><img src="./assets/admin-vendor-list-kyc-approve.png" alt="Admin Vendor List - KYC Approved" /></a>
-
-### Email Notifications
-To keep vendors informed, automatic emails are sent out during the process:
-- Vendor email on **KYC Approval**.
-- Vendor email on **KYC Rejection** (including the admin's reason).
-- Vendor email on **KYC Hard Rejection**.
-
-Additionally, a vendor email is sent automatically if the admin completely **deletes their account**.
-
----
-
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html -->
 
 # Vendor Management and Product Assignment
@@ -13022,7 +13359,7 @@ Under **Marketplace → Vendors** (`admin.php?page=wk-marketplace`), administrat
 | **Flag Count** | Total customer grievance flags submitted against this vendor's catalog (sortable). |
 | **Badge Count** | Number of trust and achievement badges awarded to this seller (sortable). Learn more in [Vendor Badge Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-mangement.html). |
 | **Vendor Staffs** | Active staff sub-accounts configured under this vendor (sortable). Learn more in [Configuration – Staff Settings](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-staff-setting.html). |
-| **KYC** | Verification document status (e.g., *Not uploaded*, *Pending*, *Approved*). Refer to [Vendor KYC](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html). |
+| **KYC** | Verification document status (e.g., *Not uploaded*, *Pending*, *Approved*). |
 | **Action** | Instant one-click toggle button to **Approve** or **Disapprove** the vendor without entering their profile. |
 | **Date Created** | Date and time stamp when the vendor account was created (sortable). |
 
@@ -13590,7 +13927,6 @@ Learn more about customer-facing seller storefronts and layout configurations in
 
 - [Vendor Management and Product Assignment](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-management-and-product-assignment.html) – Comprehensive seller list management, order oversight, commissions, and product assignments.
 - [Vendor Profile](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-profile.html) – Configure public storefront details, banners, social profiles, and store policies.
-- [Vendor KYC Verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html) – Verify identity documents before awarding trust credentials.
 - [Configuration – Vendor Flags](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-vendor-flags.html) – Monitor customer feedback and product flags to maintain marketplace quality.
 - [Vendor Staff Management](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-staff.html) – Grant staff sub-accounts for delegated store management.
 
@@ -13642,7 +13978,7 @@ The **Vendor Notification** section keeps vendors informed about important activ
 
 # Vendor Order Management
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors have complete control over their incoming orders. Vendors can track new orders, filter them by fulfillment status, inspect line items and commission breakdowns, upload personalized tax invoices, update order statuses, verify store pickup security codes, and process refunds directly from their seller panel.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors have complete control over their incoming orders. Vendors can track new orders, filter them by fulfillment status, inspect line items and commission breakdowns, upload personalized tax invoices, update order statuses, verify store pickup security codes, and process refunds directly from their seller panel.
 
 <a class="doc-image-link" href="./assets/vendor-orders-list-new.webp"><img src="./assets/vendor-orders-list-new.webp" alt="Vendor Order History List" /></a>
 
@@ -14930,7 +15266,7 @@ Administrators can customize frontend URL slugs under **Marketplace > Settings >
 
 # Vendor Product Reviews
 
-In **WooCommerce Multi-Vendor Marketplace**, customer reviews on individual products provide direct proof of buyer satisfaction and product quality. Positive product reviews help boost your catalog ranking, build shopper confidence, and drive higher sales conversion.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer reviews on individual products provide direct proof of buyer satisfaction and product quality. Positive product reviews help boost your catalog ranking, build shopper confidence, and drive higher sales conversion.
 
 <a class="doc-image-link" href="./assets/vendor-product-reviews-list.webp"><img src="./assets/vendor-product-reviews-list.webp" alt="Vendor Product Reviews Dashboard in WooCommerce Multi-Vendor Marketplace" /></a>
 
@@ -15152,7 +15488,7 @@ In the **Product / Date / Status** column, click the product title link. The sto
 
 # Products Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Products Reporting** console gives vendors a real-time analytics suite to assess catalog performance, product demand, and inventory velocity. Instead of manually tallying sales figures across separate orders, sellers can view top-level volume statistics, interactive trend graphs, and itemized leaderboards highlighting which items generate the highest revenue and transaction volume.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Products Reporting** console gives vendors a real-time analytics suite to assess catalog performance, product demand, and inventory velocity. Instead of manually tallying sales figures across separate orders, sellers can view top-level volume statistics, interactive trend graphs, and itemized leaderboards highlighting which items generate the highest revenue and transaction volume.
 
 <a class="doc-image-link" href="./assets/vendor-products-reporting-dashboard.webp"><img src="./assets/vendor-products-reporting-dashboard.webp" alt="Vendor Products Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 
@@ -16199,7 +16535,7 @@ Once a vendor submits the registration form, the account follows one of two appr
 
 # Vendor Reviews & Ratings
 
-In **WooCommerce Multi-Vendor Marketplace**, customer feedback plays a vital role in building buyer trust, increasing conversions, and growing your store reputation. The seller dashboard gives vendors dedicated consoles to track customer feedback across two distinct areas: **Seller Reviews** (overall store performance and service ratings) and **Product Reviews** (item-specific ratings and reviews).
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer feedback plays a vital role in building buyer trust, increasing conversions, and growing your store reputation. The seller dashboard gives vendors dedicated consoles to track customer feedback across two distinct areas: **Seller Reviews** (overall store performance and service ratings) and **Product Reviews** (item-specific ratings and reviews).
 
 Vendors can quickly search feedback by review title, customize list displays (5, 10, 20, 30, 40, or 50 items per page), sort records by newest or oldest, and use a slide-out filter drawer to inspect customer opinions by rating, moderation status, or date ranges.
 
@@ -16566,7 +16902,7 @@ The table below outlines how each review state operates across public storefront
 
 # Sales Reporting
 
-In **WooCommerce Multi-Vendor Marketplace**, the **Sales Reporting** console gives vendors a powerful, real-time analytics hub to evaluate store performance, revenue growth, and customer purchasing patterns. Instead of guessing how your shop is performing, you can view clear metrics, interactive trend graphs, and detailed breakdown tables for every transaction.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, the **Sales Reporting** console gives vendors a powerful, real-time analytics hub to evaluate store performance, revenue growth, and customer purchasing patterns. Instead of guessing how your shop is performing, you can view clear metrics, interactive trend graphs, and detailed breakdown tables for every transaction.
 
 <a class="doc-image-link" href="./assets/vendor-sales-reporting-dashboard.webp"><img src="./assets/vendor-sales-reporting-dashboard.webp" alt="Vendor Sales Reporting Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 
@@ -16813,7 +17149,7 @@ Yes. Click **Choose period**, select your custom start and end dates, click **Ap
 
 # Seller Review
 
-In **WooCommerce Multi-Vendor Marketplace**, **Seller Reviews** allow vendors to track customer feedback submitted specifically for their store profile. While product reviews focus on individual catalog items, seller reviews reflect overall store performance—including customer service, order fulfillment speed, packaging care, and communication.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, **Seller Reviews** allow vendors to track customer feedback submitted specifically for their store profile. While product reviews focus on individual catalog items, seller reviews reflect overall store performance—including customer service, order fulfillment speed, packaging care, and communication.
 
 Monitoring your store reviews helps you understand buyer satisfaction, build a trusted brand reputation, and maintain a high rating in your [Vendor Account Health](https://wpdoc.webkul.com/documentation/vendor-account-health.html) score.
 
@@ -17249,7 +17585,7 @@ To help new vendors quickly learn how to create and manage their store items, re
 
 # Vendor Shipping Zone Management
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors have complete control over their shipping setup. Each vendor can create custom **Shipping Zones**, define targeted **Shipping Methods** (Flat Rate, Free Shipping, and Store Pickup), organize products with **Shipping Classes**, and configure **Local Pickup Locations** directly from their vendor panel.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors have complete control over their shipping setup. Each vendor can create custom **Shipping Zones**, define targeted **Shipping Methods** (Flat Rate, Free Shipping, and Store Pickup), organize products with **Shipping Classes**, and configure **Local Pickup Locations** directly from their vendor panel.
 
 <a class="doc-image-link" href="./assets/vendor-shipping-zone-management-overview.webp"><img src="./assets/vendor-shipping-zone-management-overview.webp" alt="Vendor Shipping Zone Management Dashboard Overview" /></a>
 
@@ -18163,7 +18499,7 @@ https://example.com/seller/vendor-staff/
 
 # Vendor Store Pickup Management
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors can offer local in-store pickup to customers who prefer collecting their purchases directly from the vendor's physical store or warehouse. Store pickup eliminates shipping fees for buyers, provides faster access to goods, and drives direct foot traffic into the vendor's retail location.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors can offer local in-store pickup to customers who prefer collecting their purchases directly from the vendor's physical store or warehouse. Store pickup eliminates shipping fees for buyers, provides faster access to goods, and drives direct foot traffic into the vendor's retail location.
 
 <a class="doc-image-link" href="./assets/vendor-store-pickup-orders-list.webp"><img src="./assets/vendor-store-pickup-orders-list.webp" alt="Vendor Store Pickup Orders Management Dashboard" /></a>
 
@@ -18756,13 +19092,14 @@ When a vendor initiates a vacation, the marketplace automatically reflects the s
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
         </span>
-        <span class="hc-card__count">4 articles</span>
+        <span class="hc-card__count">5 articles</span>
       </div>
       <h3 class="hc-card__title">Getting Started</h3>
       <p class="hc-card__desc">Install, activate, and launch.</p>
       <nav class="hc-card__links" aria-label="Getting Started articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/requirements.html">Requirements</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/install-and-activate.html">Install &amp; activate</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/find-your-purchase-code.html">Find your purchase code</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/update-permalinks.html">Update permalinks</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/pre-sale-faqs.html">Pre-sale FAQs</a>
       </nav>
@@ -18806,13 +19143,14 @@ When a vendor initiates a vacation, the marketplace automatically reflects the s
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg>
         </span>
-        <span class="hc-card__count">4 articles</span>
+        <span class="hc-card__count">5 articles</span>
       </div>
       <h3 class="hc-card__title">Billing &amp; Support</h3>
       <p class="hc-card__desc">Licensing, payouts, and help.</p>
       <nav class="hc-card__links" aria-label="Billing and support articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/before-you-open-a-ticket.html">Before you open a ticket</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/pricing-refunds-support.html">Pricing, refunds &amp; support</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/when-support-expires.html">What happens when support expires</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/vendor-withdrawal-issues.html">Why is a vendor unable to request payout?</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/supported-payout-gateways.html">Supported seller payout gateways</a>
       </nav>
@@ -18828,13 +19166,14 @@ When a vendor initiates a vacation, the marketplace automatically reflects the s
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
         </span>
-        <span class="hc-card__count">2 articles</span>
+        <span class="hc-card__count">3 articles</span>
       </div>
       <h3 class="hc-card__title">AI &amp; Automation</h3>
-      <p class="hc-card__desc">Magic AI setup and quota management.</p>
+      <p class="hc-card__desc">Magic AI setup, vendor prompts, and quota management.</p>
       <nav class="hc-card__links" aria-label="AI and automation articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-api-keys.html">How to configure Magic AI API keys</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-quota-limits.html">Vendor AI usage quotas &amp; limits</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-vendor-prompts.html">Vendor AI prompt best practices &amp; examples</a>
       </nav>
     </div>
     <div class="hc-card">
@@ -18868,6 +19207,35 @@ When a vendor initiates a vacation, the marketplace automatically reflects the s
   </div>
 </section>
 
+<section class="hc-section" aria-label="Industry-specific marketplaces">
+  <h2 class="hc-section__title">Industry</h2>
+  <div class="hc-grid hc-grid--roles">
+    <div class="hc-card">
+      <div class="hc-card__intro">
+        <div class="hc-card__head">
+          <span class="hc-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/></svg>
+          </span>
+          <span class="hc-card__count">9 articles</span>
+        </div>
+        <h3 class="hc-card__title">Industry Marketplaces</h3>
+        <p class="hc-card__desc">Targeted marketplace setups for specific business models.</p>
+      </div>
+      <nav class="hc-card__links" aria-label="Industry articles">
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/">Industry-specific marketplaces overview</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/fashion.html">Fashion — Multi-brand marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/automobile.html">Automobile — Spare parts marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/electronics.html">Electronics — Multi-seller marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/digital-products.html">Digital products — Creator &amp; asset stores</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/music.html">Music — Contributor revenue sharing</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/wholesale.html">Wholesale — B2B multi-vendor marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/grocery.html">Grocery — Local multi-vendor marketplaces</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/handmade-products.html">Handmade — Etsy-style marketplaces</a>
+      </nav>
+    </div>
+  </div>
+</section>
+
 <section class="hc-help" aria-label="Still need help">
   <div class="hc-help__body">
     <h2 class="hc-help__title">Can't find your answer?</h2>
@@ -18886,12 +19254,13 @@ Every article declares a `source:` in its frontmatter. **Nothing is published as
 
 | Article | Source | Status |
 |---|---|---|
-| Getting Started → all four | `docs` | ✅ Complete |
+| Getting Started → all five | `docs` | ✅ Complete |
+| Industry → overview + all eight industries | `docs` | ✅ Complete |
 | Troubleshooting → all five | `docs` | ✅ Complete |
 | Vendors → all five | `docs` | ✅ Complete |
-| AI & Automation → both articles | `docs` | ✅ Complete |
+| AI & Automation → all three articles | `docs` | ✅ Complete |
 | Orders & Fulfilment → both articles | `docs` | ✅ Complete |
-| Billing & Support → all four | `docs` | ✅ Complete |
+| Billing & Support → all five | `docs` | ✅ Complete |
 | Customer & Buyer FAQs → both articles | `docs` | ✅ Complete |
 :::
 
@@ -19115,6 +19484,122 @@ Previewing generated drafts, unchecking specific fields, or closing the review m
 
 ---
 
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/ai-automation/magic-ai-vendor-prompts.html -->
+
+# How can vendors write effective Magic AI prompts?
+
+Writing clear, specific prompts helps **Magic AI** generate accurate titles, descriptions, dimensions, and polished product images on the first try without extra manual edits.
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompts-overview.webp"><img src="./assets/kb-vendor-prompts-overview.webp" alt="Seller Dashboard Create Product with AI Modal Showing a Structured Vendor Prompt" /></a>
+
+## The 4-Part Vendor Prompt Formula
+
+Include these four details in your product brief (up to 2,000 characters in **Create Product with AI** or **Generate content**):
+
+| Element | What to Include | Example |
+|---|---|---|
+| **1. Core Product** | Product type, model, and form factor | *"Solaris Pro rechargeable LED camping lantern"* |
+| **2. Specs & Materials** | Output, capacity, dimensions, or finish | *"1000 lumens adjustable warm-to-daylight dial, 10,000mAh USB-C power bank, IPX6 aluminum cage"* |
+| **3. Buyer & Use Case** | Who it is for and where it is used | *"Weekend campers, emergency home kits, and van-life travelers"* |
+| **4. Tone & Target Price** | Desired brand voice and target retail price | *"Clean outdoor gear tone. Target price: $58"* |
+
+---
+
+## Copy-Ready Vendor Prompt Examples
+
+### 1. Beauty & Skincare (Variable Product in "Create Product with AI")
+
+When creating a **Variable product** with size or formula options, list active ingredient percentages, packaging specs, skin compatibility, and per-variant pricing upfront:
+
+```prompt
+Botanical Vitamin C Brightening Serum (15% L-Ascorbic Acid + 0.5% Ferulic Acid + Vitamin E). Packaged in UV-protective amber glass dropper bottles available in 30ml and 50ml sizes. Fragrance-free, vegan, dermatologist-tested for dull or uneven skin tones. Morning routine usage before SPF. Target price: $44 (30ml) / $64 (50ml).
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-skincare.webp"><img src="./assets/kb-vendor-prompt-skincare.webp" alt="Create Product with AI Modal Configured for Variable Skincare Serum Prompt" /></a>
+
+- **What this achieves:** Drafts clinical, benefit-led copy covering usage timing, skin suitability, and both size price points without generic filler claims.
+
+---
+
+### 2. Workspace & Furniture (Physical Product in "Generate content")
+
+Inside the Add/Edit Product form, click **Generate content** and select which fields to populate (including **Weight**, **Length**, **Width**, **Height**, **Brand**, and **Tags**) alongside exact physical measurements:
+
+```prompt
+Solid American walnut monitor riser stand, 44 x 9.5 x 4.2 inches, supports dual displays up to 60 lbs. Built-in under-shelf keyboard slot, rear cable routing channel, hand-rubbed matte beeswax finish, non-slip cork feet. Ideal for minimalist home offices and creative studios. Target price: $118.
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-workspace.webp"><img src="./assets/kb-vendor-prompt-workspace.webp" alt="Product Form Generate Content Modal with Solid Walnut Monitor Riser Prompt and Selected Fields" /></a>
+
+- **What this achieves:** Populates both descriptive copy and shipping/dimension fields (`Length`, `Width`, `Height`) in a single pass.
+
+---
+
+### 3. Digital Templates & Creator Assets (Downloadable Listing)
+
+For non-physical products, replace physical dimensions with file inclusions, software compatibility, and license terms:
+
+```prompt
+Freelance Studio Client Portal & Project Tracker template for Notion (digital download). Includes 14 linked databases for proposals, milestone billing, asset handoffs, and meeting notes, plus PDF setup guide and 4 video walkthrough links. Compatible with free and paid Notion plans. Single-seat commercial license. Target price: $39.
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-digital.webp"><img src="./assets/kb-vendor-prompt-digital.webp" alt="Create Product with AI Modal with Digital Notion Template Prompt" /></a>
+
+- **What this achieves:** Clearly answers pre-purchase buyer questions about included files, plan compatibility, and commercial licensing.
+
+---
+
+### 4. Photo-Based Listing (Multimodal Vision Prompt)
+
+When attaching reference photos (JPG, PNG, or WebP up to 2 MB each), tell Magic AI which visual details to emphasize and supply technical facts that are not readable in the photo:
+
+```prompt
+Use the attached 2 photos of our Aurora Post-Workout Eucalyptus Cleanser. Highlight the frosted sage-green pump bottle, minimalist clinical label, and travel-lock pump head shown in photo 1. Note the sulfate-free pH 5.5 formula with cooling menthol and aloe vera (300ml) not readable in the thumbnail. Target price: $22.
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-vision.webp"><img src="./assets/kb-vendor-prompt-vision.webp" alt="Create Product with AI Modal with Uploaded Reference Photos and Multimodal Prompt" /></a>
+
+- **Tip:** Check **Use these images as the product images** if you want the uploaded reference photos automatically attached to the new product listing.
+
+---
+
+### 5. Single-Field Refinement (Inline "Generate Content" Button)
+
+If your listing is mostly complete and you only want to tighten or reformat one field (such as **Product Name**, **About Product**, or **Long Description**), click the inline **Generate Content** button beside that field and give a focused editing instruction:
+
+```prompt
+Rewrite into 3 punchy bullet points emphasizing cooling eucalyptus extract, pH 5.5 gentle cleansing after heavy training, and recyclable aluminum-free pump packaging.
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-inline.webp"><img src="./assets/kb-vendor-prompt-inline.webp" alt="Inline Long Description Generate Content Modal with Formatting Prompt" /></a>
+
+- **What this achieves:** Updates only the targeted field without touching your existing product title, price, or inventory settings.
+
+---
+
+### 6. Product Thumbnail Upgrade ("Enhance image with AI")
+
+Below your product thumbnail on the Edit Product screen, click **Enhance image with AI** to place an existing studio cutout into a realistic lifestyle scene while preserving the product itself:
+
+```prompt
+Keep the cleanser bottle and label completely unchanged. Place it on a warm travertine stone vanity surface beside a folded white waffle gym towel, with soft natural morning window light and crisp shadows.
+```
+
+<a class="doc-image-link" href="./assets/kb-vendor-prompt-image-enhancer.webp"><img src="./assets/kb-vendor-prompt-image-enhancer.webp" alt="Enhance Your Product Image Modal Highlighting Custom Enhancement Instructions" /></a>
+
+- **Tip:** Always start with *"Keep the [product] completely unchanged"* when swapping backgrounds so labels, logos, and product proportions remain faithful to what the buyer receives.
+
+---
+
+## Quick Do's & Don'ts
+
+- **Do** include exact numbers (dimensions, capacity, percentages, weights, target price) and compatibility or care notes.
+- **Do** review generated prices, dimensions, and attributes before clicking **Create Product**, **Apply fields**, or **Insert**.
+- **Don't** submit vague one-word prompts (like *"lantern"* or *"serum"*) or contradictory style instructions (like *"budget luxury"*).
+- **Note on quotas:** Opening a modal or adjusting field pills does not consume your vendor AI quota—usage is counted only when you click **Generate**.
+
+---
+
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/before-you-open-a-ticket.html -->
 
 # Before you open a ticket
@@ -19166,7 +19651,7 @@ License validation and domain assignments are managed through the official self-
 
 ## Support Period & Updates
 
-- **Webkul Store Purchases:** Includes **1 year of free technical support** and official plugin updates.
+- **Webkul Store Purchases:** Includes **3 months of free technical support** (No Extra Cost), with optional paid extensions for **6 months** or **1 year** available at purchase.
 - **Envato / CodeCanyon Purchases:** Includes **6 months of standard support** with an optional extension to 12 months at checkout.
 
 During your active support period, you receive access to all major and minor feature releases, compatibility patches for new WooCommerce and WordPress versions, and direct technical assistance from Webkul support engineers.
@@ -19195,7 +19680,7 @@ Webkul provides dedicated support through two primary channels:
 To accelerate ticket resolution, please review our guide on [Before you open a ticket](./before-you-open-a-ticket.html) to prepare your environment details and error logs.
 :::
 
-**Related:** [Before you open a ticket](./before-you-open-a-ticket.html) · [Install & activate](../getting-started/install-and-activate.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+**Related:** [When support expires](./when-support-expires.html) · [Before you open a ticket](./before-you-open-a-ticket.html) · [Install & activate](../getting-started/install-and-activate.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
 
 ---
 
@@ -19284,6 +19769,35 @@ Administrators can inspect any vendor's real-time financial ledger, pending bala
 :::
 
 **Related:** [Vendor Payout Management Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-payout-management.html) · [Supported Payout Gateways](./supported-payout-gateways.html) · [Commission Basics](https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/vendors/commission-basics.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/when-support-expires.html -->
+
+# What Happens When Support Expires
+
+Every purchase of **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** includes a **lifetime usage license** for up to **2 domains** (1 Production + 1 Staging/Development). When your support window ends, your marketplace keeps running without interruption.
+
+<a class="doc-image-link" href="./assets/license-expired-support-status.webp"><img src="./assets/license-expired-support-status.webp" alt="WordPress License Screen Showing Support Expired Status Badge" /></a>
+
+## Included Support Periods
+
+- **Webkul Store Purchases:** Include **3 months** of free technical support (`No Extra Cost`), with optional paid support extensions (**6 months** or **1 year**) available at purchase.
+- **Envato / CodeCanyon Purchases:** Include **6 months** of standard support (extendable to 12 months at checkout).
+
+## What Stays Working After Support Expires
+
+- **Zero Storefront or Dashboard Downtime:** Checkout, vendor dashboards, orders, and product listings remain **100% active** indefinitely on your registered domains.
+- **Status Indicator Only:** WordPress Admin shows a **Support Expired** or **Expired** badge under license status as a reminder.
+
+## What Requires Support Renewal
+
+Renewing support is **optional** and is only needed if you want to:
+
+- Download newer major or minor feature releases and WordPress/WooCommerce compatibility updates.
+- Open new priority technical support tickets on [webkul.uvdesk.com](https://webkul.uvdesk.com/).
+
+**Related:** [Pricing, refunds & support](./pricing-refunds-support.html) · [Before you open a ticket](./before-you-open-a-ticket.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
 
 ---
 
@@ -19389,6 +19903,41 @@ Depending on marketplace settings configured by the administrator, customers can
 
 ---
 
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/find-your-purchase-code.html -->
+
+# How to Find Your Purchase Code
+
+Locate your **Envato / CodeCanyon Purchase Code** or **Webkul Store Order ID** so you can register your purchase of **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** on the License Validator Portal and activate the plugin.
+
+<a class="doc-image-link" href="./assets/license-account-envato-details.webp"><img src="./assets/license-account-envato-details.webp" alt="License Portal Verification Using Envato Username and Purchase Code" /></a>
+
+## 1. Purchased on Envato / CodeCanyon
+
+1. Sign in to your **CodeCanyon** account and open **Downloads**.
+2. Find **WooCommerce Multi-Vendor Marketplace** and click **Download → License certificate & purchase code** (PDF or `.txt` file).
+3. Copy your **36-character Item Purchase Code** (formatted like `xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx`) along with your **Envato Username**.
+
+## 2. Purchased on the Webkul Store
+
+1. Check your Webkul Store order confirmation email, or sign in at **store.webkul.com → My Account → My Orders**.
+2. Copy your **Order ID** (for example, `#123456`) and note the **email address** used at checkout.
+
+<a class="doc-image-link" href="./assets/license-account-webkul-details.webp"><img src="./assets/license-account-webkul-details.webp" alt="License Portal Verification Using Webkul Store Order ID and Email" /></a>
+
+## 3. Generate Your WordPress License Key
+
+1. Open [license.aureuserp.com/register](https://license.aureuserp.com/register) and choose **Envato** or **Webkul Store**.
+2. Enter your purchase details, verify your email with the OTP, and assign your domain (`Production` or `Development / Staging`).
+3. Copy the generated cryptographic **License Key** and paste it under **Webkul WC Addons → Marketplace** (or **Marketplace → Settings**) in WordPress Admin.
+
+::: warning Do Not Paste the Raw Envato Purchase Code in WordPress
+WordPress Admin requires the **cryptographic License Key** generated on `license.aureuserp.com`. Pasting the raw 36-character Envato purchase code directly in WP Admin triggers an *"Invalid License Key"* error.
+:::
+
+**Related:** [Install & activate](./install-and-activate.html) · [License activation fails](../troubleshooting/license-activation-failed.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+
+---
+
 <!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/install-and-activate.html -->
 
 # How do I install and activate the plugin?
@@ -19426,7 +19975,7 @@ Immediately following activation, configure WordPress permalinks to ensure selle
 If your key does not validate or you encounter an error, consult our [License activation failed guide](../troubleshooting/license-activation-failed.html) or review the comprehensive [License Management & Activation Guide](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html).
 :::
 
-**Related:** [Requirements](./requirements.html) · [Update permalinks](./update-permalinks.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+**Related:** [Requirements](./requirements.html) · [Find your purchase code](./find-your-purchase-code.html) · [Update permalinks](./update-permalinks.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
 
 ---
 
@@ -19472,7 +20021,7 @@ Yes. Webkul offers a comprehensive ecosystem of over 50 compatible add-ons for c
 
 ## Is support and updates included?
 
-Yes. Webkul Store purchases come with **1 year of free updates and support** (6 months on Envato / CodeCanyon). Support requests and assistance are handled directly through Webkul's [UVdesk Ticket System](https://webkul.uvdesk.com/) and email ([support@webkul.com](mailto:support@webkul.com)).
+Yes. Webkul Store purchases include **3 months of free technical support** (with optional paid extensions for **6 months** or **1 year** at purchase), and Envato / CodeCanyon purchases include **6 months** of standard support. Support requests and assistance are handled directly through Webkul's [UVdesk Ticket System](https://webkul.uvdesk.com/) and email ([support@webkul.com](mailto:support@webkul.com)).
 
 Even after your support period ends, your plugin remains fully functional indefinitely. For full terms, see our [Pricing, refunds & support guide](../billing-support/pricing-refunds-support.html).
 
@@ -19525,6 +20074,462 @@ Already seeing 404s? See [Vendor pages return 404](../troubleshooting/vendor-pag
 :::
 
 **Related:** [Install & activate](./install-and-activate.html) · [Vendor pages return 404](../troubleshooting/vendor-pages-404.html)
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/ -->
+
+# Industry-Specific Marketplaces
+
+Instead of running a generic multi-vendor storefront, you can configure **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** around the catalog model, commission structure, shipping workflow, and trust requirements of your specific industry.
+
+<a class="doc-image-link" href="./assets/key-features.webp"><img src="./assets/key-features.webp" alt="Webkul WooCommerce Multi-Vendor Marketplace Industry Solutions Overview" /></a>
+
+Different industries require fundamentally different seller workflows—for example, shared-catalog price comparison for electronics and auto parts, minimum order rules and quote workflows for B2B wholesale, local store pickup with OTP verification for groceries, or downloadable delivery and creator storefronts for digital goods and handmade items.
+
+## Industry Marketplace Blueprints
+
+Use the table below to jump to the configuration blueprint for your target vertical:
+
+| Industry | Marketplace Model | Key Core Plugin Features |
+|---|---|---|
+| [Fashion](./fashion.html) | Multi-brand marketplaces | Variable products (size/color), Product Brands & Tags, Seller Central onboarding, Vendor Shop Profiles, Follow Shop |
+| [Automobile](./automobile.html) | Spare parts marketplaces | MP Select & Sell (shared part catalog), GTIN/UPC/EAN/ISBN & SKU fields, Bulk CSV Upload, Barcode Generation |
+| [Electronics](./electronics.html) | Multi-seller product marketplaces | MP Select & Sell (lowest active offer), Vendor Account Health, Vendor KYC & Badges, Flag/Report Listings |
+| [Digital products](./digital-products.html) | Creator and digital asset marketplaces | Allowed Product Types (Downloadable / Virtual), Variable digital tiers, Magic AI listing assistant |
+| [Music](./music.html) | Revenue sharing between contributors | Flexible Fixed + Percentage Commissions, Vendor-specific overrides, Downloadable tracks, Automated Payout Tracking |
+| [Wholesale](./wholesale.html) | B2B multi-vendor marketplaces | Minimum Order Amount, Product Quantity Limits, Bulk CSV Upload, Vendor Staff & Approval Queues |
+| [Grocery](./grocery.html) | Local multi-vendor marketplaces | Store Pickup with 6-digit OTP verification, Vendor Shipping Zones, Vacation Mode, Vendor Staff for cashiers |
+| [Handmade products](./handmade-products.html) | Etsy-style marketplaces | Dedicated Vendor Storefronts, Follow Shop, Magic AI content & image enhancer, Vendor Badges, Seller Reviews |
+
+## How to Choose Your Marketplace Architecture
+
+When positioning your WooCommerce marketplace for a specific industry, align four core settings before onboarding vendors:
+
+1. **Catalog Structure (Independent vs. Shared Master Catalog)**
+   - **Independent Seller Catalogs** work best when every seller creates unique items or branded collections (Fashion, Handmade, Digital products, Music).
+   - **Shared Master Catalog ([MP Select & Sell](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-select-and-sell.html))** works best when multiple vendors sell identical standardized SKUs, OEM part numbers, or branded electronics.
+2. **Product Types & Restrictions**
+   - Restrict sellers to only relevant product types and categories under **Marketplace → Settings → Product** (`Simple`, `Variable`, `Grouped`, `External/Affiliate`, or `Downloadable / Virtual`).
+3. **Revenue & Commission Model**
+   - Configure global fixed, percentage, or hybrid (`$ + %`) rules under **Marketplace → Settings → General**, or assign per-vendor commission rates from **Marketplace → Vendors**.
+4. **Fulfillment & Local Operations**
+   - Choose between **Vendor Shipping Zones**, **Fulfilment Carriers**, or **Store Pickup with OTP** depending on whether sellers ship nationwide, deliver digital files, or fulfill local pickup orders.
+
+## Theme Suggestions
+
+Each industry guide highlights suggested storefront themes you can use for that vertical's storefront layout:
+
+- **[WooCommerce Multivendor Marketplace Theme](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html):** Used in our live demo showcases—featuring dedicated seller storefronts and vendor directory browsing.
+- **[Shoplix — WooCommerce Marketplace Theme](https://store.webkul.com/woocommerce-marketplace-theme.html):** Conversion-focused multi-vendor design with attribute filtering, quick preview, trust badges, and slide-out mini cart (ideal for Electronics, Automobile, Wholesale, Grocery, and Fashion).
+- **[WooCommerce Fashion Ethereal Theme](https://store.webkul.com/woocommerce-fashion-ethereal-theme.html):** Editorial Gutenberg-ready design with AJAX shop filters, image zoom, wishlist, and PWA readiness (ideal for Fashion, Handmade, and Creator brands).
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/automobile.html -->
+
+# Automobile: Spare Parts Marketplaces
+
+An **automobile spare parts marketplace** connects mechanics, dealerships, and vehicle owners with multiple OEM and aftermarket distributors competing on price, stock availability, and delivery speed for exact part numbers.
+
+<a class="doc-image-link" href="./assets/industry-automobile-storefront.webp"><img src="./assets/industry-automobile-storefront.webp" alt="Automobile Spare Parts Vendor Storefront Showcase (Apex Torque Auto Parts)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Spare parts catalogs often contain tens of thousands of standardized SKUs where exact part numbers, barcodes, and fitment accuracy matter more than duplicate product pages. Multiple parts dealers frequently carry the exact same component.
+
+## How Core Plugin Features Fit Spare Parts
+
+<a class="doc-image-link" href="./assets/industry-automobile-select-and-sell.webp"><img src="./assets/industry-automobile-select-and-sell.webp" alt="MP Select and Sell Master Catalog for Automobile Spare Parts" /></a>
+
+- **Shared Master Part Catalog ([MP Select & Sell](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-select-and-sell.html)):** Maintain one canonical product page per OEM or aftermarket part (with verified fitment specs and images) while letting multiple approved dealers attach their own price, stock quantity, and condition notes.
+- **Exact Part Identification:** Vendors can add **GTIN, UPC, EAN, or ISBN** identifiers alongside **SKU** values on both simple products and variations, plus generate and print **Code 128, EAN-13, or UPC-A barcodes** in PDF format.
+- **Large Catalog Onboarding via CSV ([Bulk Upload](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/bulk-upload.html)):** Parts suppliers can import and update both standalone products and **Select & Sell** offers in bulk using CSV templates matched by SKU.
+- **Warehouse & Logistics Flexibility:** Suppliers can define **Vendor Shipping Zones** for heavy or regional freight, or enable **Store Pickup** with 6-digit OTP verification for same-day local garage counter pickups.
+- **Dealer Verification:** Require trade registration documents during onboarding using **Vendor KYC Verification** before allowing sellers to list automotive components.
+
+## Vehicle Fitment Search with WooCommerce Vehicle Part Finder
+
+Because shoppers rarely browse auto parts by product title alone, combine your marketplace with **[WooCommerce Vehicle Part Finder](https://store.webkul.com/woocommerce-vehicle-part-finder.html)** so buyers can filter compatible spare parts by **Year, Make, Model, Engine, Brand, or Rim Diameter** using cascading dropdowns:
+
+<a class="doc-image-link" href="./assets/addon-vehicle-part-finder.webp"><img src="./assets/addon-vehicle-part-finder.webp" alt="WooCommerce Vehicle Part Finder Cascading Search Results for Compatible Parts" /></a>
+
+- **Cascading Fitment Dropdowns:** Configure dependent dropdown fields (e.g., *Brand → Model → Engine / Year*) and embed the search widget via shortcode anywhere on your marketplace homepage, category pages, or shop sidebar.
+- **Zero-Empty-Result Filtering & CSV Mapping:** Map thousands of spare parts to compatible vehicles in bulk via CSV import/export so mechanics and car owners immediately see only verified, compatible parts from marketplace sellers.
+
+## Theme Suggestions
+
+For an automobile spare parts marketplace with technical SKU specs and multi-vendor catalogs, pair the plugin with a fast, filter-friendly WooCommerce theme:
+
+### 1. Shoplix — WooCommerce Marketplace Theme
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Automobile:** Attribute-based filtering, quick product preview, trust badges for verified dealers, and streamlined checkout for high-SKU parts catalogs.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+### 2. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Automobile:** Dedicated vendor storefronts, store directory listings, and clean category navigation (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/digital-products.html -->
+
+# Digital Products: Creator & Digital Asset Marketplaces
+
+A **digital products marketplace** empowers designers, developers, educators, and content creators to sell downloadable assets—such as UI kits, WordPress themes, eBooks, stock templates, LUTs, or printable planners—without physical inventory or shipping logistics.
+
+<a class="doc-image-link" href="./assets/industry-digital-storefront.webp"><img src="./assets/industry-digital-storefront.webp" alt="Digital Products and Creator Storefront Showcase (Kova Creative Systems)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Digital asset marketplaces eliminate shipping zones and warehouse inventory, focusing instead on secure digital file delivery, license or tier variations, automated commission splits, and creator storefront branding.
+
+## How Core Plugin Features Fit Digital Marketplaces
+
+<a class="doc-image-link" href="./assets/downloadable-product.webp"><img src="./assets/downloadable-product.webp" alt="Downloadable Product Configuration for Digital Asset Marketplaces" /></a>
+
+- **Downloadable & Virtual Product Support:** Under **Marketplace → Settings → Product**, enable **Simple** and **Variable** product types with **Downloadable / Virtual** options so creators can upload deliverable files, set download limits, and offer tiered license variations (e.g., *Personal* vs. *Commercial*).
+- **Restrict Physical Complexity:** Disable unnecessary product types and hide physical shipping steps by keeping shipping optional or disabled for virtual items.
+- **Quality Review Before Listing:** Turn off **Allow Vendor to Publish** (`Marketplace → Settings → Product`) to review uploaded digital assets for quality, licensing compliance, and working files before they go live.
+- **Creator Storefronts & Followers:** Creators get dedicated profile pages to showcase portfolios, bio details, and social links, while buyers can follow creators via **Follow Shop** for new asset releases.
+- **Flexible Creator Revenue Splits:** Configure percentage or hybrid (`$ + %`) commissions globally under **Marketplace → Settings → General**, or reward top creators with lower commission rates using vendor-specific commission overrides.
+- **Magic AI Listing Copy:** Creators can use **Magic AI** to draft SEO-friendly product titles, descriptions, and feature summaries quickly.
+
+## Theme Suggestions
+
+Creator and digital asset marketplaces work best with clean product previews, fast digital checkout, and prominent creator storefronts:
+
+### 1. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Digital Products:** Highlights creator portfolios, vendor lists, and clean storefront grids (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+### 2. Shoplix — WooCommerce Marketplace Theme
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Digital Products:** Product quick preview, distraction-free checkout for instant downloads, and category/attribute filtering across themes, templates, and eBooks.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/electronics.html -->
+
+# Electronics: Multi-Seller Product Marketplaces
+
+An **electronics multi-seller marketplace** lets authorized distributors, regional retailers, and refurbishers compete on identical consumer tech SKUs—giving buyers transparent price competition, warranty clarity, and verified seller trust signals.
+
+<a class="doc-image-link" href="./assets/industry-electronics-storefront.webp"><img src="./assets/industry-electronics-storefront.webp" alt="Electronics Vendor Storefront Showcase (Volt & Vine)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Electronics buyers expect clean, duplicate-free product listings with accurate technical specifications, competitive multi-seller pricing on the product page, strict seller reliability tracking, and buyer protection against counterfeit or misrepresented items.
+
+## How Core Plugin Features Fit Electronics
+
+<a class="doc-image-link" href="./assets/customer-pdp-overview.webp"><img src="./assets/customer-pdp-overview.webp" alt="Product Detail Page with Seller Visibility for Electronics Marketplace" /></a>
+
+- **One Master Listing, Multiple Sellers ([MP Select & Sell](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-select-and-sell.html)):** Create canonical listings for laptops, smartphones, or peripherals. The storefront highlights the **lowest active offer** by default while letting shoppers inspect all competing seller offers on the product detail page.
+- **Seller Reliability Monitoring ([Account Health](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-account-health.html)):** Vendors and admins can track a live **Account Health** score (out of 100 across *Healthy*, *At Risk*, and *Unhealthy* bands) covering cancellation rates, refund rates, paid-to-completed fulfilment times, and store flags.
+- **Buyer Trust & Moderation:** Combine **Vendor KYC Verification**, **Vendor Trust Badges**, **Verified Owner Product Reviews**, and **Flag / Report a Vendor** so shoppers can buy high-ticket electronics with confidence.
+- **Multi-Vendor Cart & Order Tracking:** Buyers can purchase accessories from one seller and hardware from another in a single checkout, with per-seller shipment tracking via **Fulfilment Carriers**.
+- **Anti-Fraud Guardrails:** Built-in **Vendor Purchase Restriction** blocks sellers from buying their own products to inflate ratings or order counts.
+
+## Theme Suggestions
+
+Consumer electronics shoppers rely on clear technical specs, trust badges, and fast filtering across brands and price tiers:
+
+### 1. Shoplix — WooCommerce Marketplace Theme
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Electronics:** Conversion-focused product pages, built-in trust badges, attribute-based spec filtering, image gallery zoom, and slide-out mini cart.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+### 2. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Electronics:** Dedicated seller storefront profiles, vendor store lists, and clean multi-seller layout (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/fashion.html -->
+
+# Fashion: Multi-Brand Marketplaces
+
+A **multi-brand fashion marketplace** brings independent apparel labels, footwear makers, boutiques, and accessories brands onto one curated storefront while letting each label preserve its own brand identity, lookbook, and return policy.
+
+<a class="doc-image-link" href="./assets/vendor-storefront-desktop.webp"><img src="./assets/vendor-storefront-desktop.webp" alt="Branded Vendor Storefront for a Multi-Brand Fashion Marketplace" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Fashion shoppers compare styles, sizes, colors, and brand aesthetics across multiple labels in a single shopping session. Your marketplace needs strong variation handling, distinct brand storefronts, visual consistency, and clear return policies.
+
+## How Core Plugin Features Fit Fashion
+
+<a class="doc-image-link" href="./assets/marketplace-vendor-image-enhancer-overview.webp"><img src="./assets/marketplace-vendor-image-enhancer-overview.webp" alt="Magic AI Product Image Enhancer for Multi-Brand Fashion Sellers" /></a>
+
+- **Size, Color & Fit Variations:** Vendors can create **Variable** products using **Global Attributes Access** (admin-defined size, color, fabric, or fit attributes) and manage per-variation pricing, stock, and SKUs in bulk.
+- **Dedicated Brand Storefronts:** Each label receives a customizable **Vendor Profile & Shop** page featuring a shop banner, logo, brand story, social links, SEO meta tags, and dedicated **Return, Shipping & Privacy Policies**.
+- **Product Tags & Brands:** Sellers organize collections using product tags and brand metadata to improve catalog filtering and discovery.
+- **Magic AI Merchandising:** Brands can speed up seasonal catalog launches with **Magic AI** content generation (including reference-photo prompts) and the **Product Image Enhancer** to standardize catalog thumbnails.
+- **Shop Followers & Repeat Drops:** Buyers can follow favorite labels with **Follow Shop** to stay connected for new seasonal drops and collection updates.
+- **Brand Quality Governance:** Use **Vendor Badges** (e.g., *Verified Brand*, *Top Rated*), **Seller Central** onboarding, and **Product Approval** (`Marketplace → Settings → Product`) to curate marketplace aesthetics.
+
+## Theme Suggestions
+
+For a fashion marketplace, pairing your store with a fashion-focused or multi-vendor storefront layout gives shoppers faster attribute filtering, clean lookbook grids, and dedicated vendor storefronts:
+
+### 1. WooCommerce Fashion Ethereal Theme
+Best suited for **multi-brand apparel, footwear, and boutique fashion marketplaces** needing an editorial storefront aesthetic:
+- **Store Link:** [**WooCommerce Fashion Ethereal Theme**](https://store.webkul.com/woocommerce-fashion-ethereal-theme.html)
+- **Why it fits Fashion:** Gutenberg block-builder support, AJAX shop filters (size, color, brand), product image zoom, wishlist, PWA readiness for mobile shoppers, and storefront layouts tailored for multi-brand fashion catalogs.
+
+<a class="doc-image-link" href="./assets/theme-fashion-ethereal.webp"><img src="./assets/theme-fashion-ethereal.webp" alt="WooCommerce Fashion Ethereal Theme Storefront Preview" /></a>
+
+### 2. Shoplix — WooCommerce Marketplace Theme
+Best suited for **high-conversion multi-category fashion & lifestyle marketplaces** with large SKU catalogs:
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Fashion:** Attribute-based catalog filtering, product quick preview, slide-out mini cart, product trust badges, and mobile-first navigation built for multi-vendor stores.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/grocery.html -->
+
+# Grocery: Local Multi-Vendor Marketplaces
+
+A **local grocery marketplace** aggregates neighborhood supermarkets, organic farms, bakeries, butcheries, and specialty food shops onto one online storefront—letting shoppers order fresh goods for scheduled local delivery or verified in-store pickup.
+
+<a class="doc-image-link" href="./assets/industry-grocery-storefront.webp"><img src="./assets/industry-grocery-storefront.webp" alt="Local Organic Grocery Storefront Showcase (Cedar & Sprout Market)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Perishable grocery orders depend on local radius/zone delivery, fast store-counter handoffs, live stock control, and temporary store closures during holidays or peak-hour capacity limits.
+
+## How Core Plugin Features Fit Local Grocery
+
+<a class="doc-image-link" href="./assets/vendor-store-pickup-orders-list.webp"><img src="./assets/vendor-store-pickup-orders-list.webp" alt="Vendor Store Pickup Orders Dashboard for Local Grocery Marketplaces" /></a>
+
+- **Store Pickup with 6-Digit OTP Verification:** Buyers can select **Store Pickup** at checkout to collect groceries directly from a local shop with zero delivery fees. Cashiers send a time-limited **6-digit OTP** to the customer's email and verify it before the system allows the order to be marked **Completed**.
+- **Cashier Access via Vendor Staff:** Store owners can assign the **Orders** and **Store Pickup** permissions to counter staff without sharing full financial or account credentials.
+- **Local Delivery via Vendor Shipping Zones:** Each grocer configures their own **Vendor Shipping Zones** (by postal code/region), shipping methods, and delivery fees under **Marketplace → Settings → General → Vendor Shipping Method**.
+- **Vacation Mode for Store Hours & Holidays:** Grocers can pause storefront ordering during holidays or stock-takes using **Vacation Mode**, automatically hiding or disabling checkout for their items while keeping other neighborhood stores active.
+- **Fast Stock & Price Updates:** Store managers can update prices, sale schedules, and stock levels across items in bulk from **Manage Inventory** and **Pricing Management**, and receive **Low Stock Alerts** automatically.
+
+## Theme Suggestions
+
+Local grocery shoppers frequently reorder staples on mobile devices and need quick add-to-cart and category browsing:
+
+### 1. Shoplix — WooCommerce Marketplace Theme
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Grocery:** Mobile-first responsive design, slide-out mini cart for rapid basket building, category carousels, and frictionless checkout.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+### 2. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Grocery:** Clean neighborhood store profiles with store locations, opening hours, and vendor lists (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/handmade-products.html -->
+
+# Handmade Products: Etsy-Style Marketplaces
+
+An **Etsy-style handmade marketplace** gives independent artisans, crafters, ceramicists, jewelers, and vintage curators a shared discovery platform while preserving each maker's personal shop story, loyal followers, and handmade brand identity.
+
+<a class="doc-image-link" href="./assets/industry-handmade-storefront.webp"><img src="./assets/industry-handmade-storefront.webp" alt="Artisan and Handmade Shop Storefront Showcase (Maison Terra)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Handmade shoppers buy the maker's story as much as the product. Artisan marketplaces need friction-free onboarding for non-technical makers, expressive shop profiles, built-in AI tools for writing descriptions and polishing photos, buyer-to-maker following, and transparent trust signals.
+
+## How Core Plugin Features Fit Handmade Marketplaces
+
+<a class="doc-image-link" href="./assets/sellercentral.webp"><img src="./assets/sellercentral.webp" alt="Seller Central Onboarding for an Etsy-Style Handmade Marketplace" /></a>
+
+- **Dedicated Artisan Storefronts:** Every maker gets a customizable **Vendor Profile & Shop** page with a banner, shop logo, rich **TinyMCE** story/about section, custom shop URL slug, social links, and clear **Return, Shipping & Privacy Policies**.
+- **Guided Seller Onboarding ([Seller Central](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/configuration-seller-central.html)):** Build a welcoming onboarding landing page explaining marketplace fees and benefits, paired with **Convert Customer to Vendor** and a guided 3-step product creation wizard (**Show Stepper** + **Listing Completeness**).
+- **Magic AI for Makers:** Busy artisans can draft warm, SEO-ready product titles and descriptions from a short prompt or reference photos using **Magic AI**, and clean up studio/workbench photos with the **Product Image Enhancer**.
+- **Community & Repeat Collectors ([Follow Shop](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-follow-shop.html)):** Buyers can follow favorite artisans, receive updates on new handmade drops, and leave **Verified Owner** product reviews plus multi-criteria **Seller Reviews** (*Price*, *Value*, and *Quality*).
+- **Artisan Badges & Vacation Mode:** Recognize top makers with **Vendor Badges** (e.g., *Handmade Verified*, *Top Artisan*), and let solo crafters pause incoming orders during craft fairs or production backlogs via **Vacation Mode**.
+
+## Theme Suggestions
+
+Artisan and craft marketplaces thrive on warm, visual storytelling, detailed product photography, and expressive maker storefronts:
+
+### 1. WooCommerce Fashion Ethereal Theme
+- **Store Link:** [**WooCommerce Fashion Ethereal Theme**](https://store.webkul.com/woocommerce-fashion-ethereal-theme.html)
+- **Why it fits Handmade:** Clean editorial product galleries with image zoom, wishlist support for collectors, Gutenberg layout blocks, and mobile PWA readiness.
+
+<a class="doc-image-link" href="./assets/theme-fashion-ethereal.webp"><img src="./assets/theme-fashion-ethereal.webp" alt="WooCommerce Fashion Ethereal Theme Preview" /></a>
+
+### 2. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Handmade:** Story-rich maker profiles, shop banners, trust badges, and seller review showcases (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/music.html -->
+
+# Music: Contributor Revenue-Sharing Marketplaces
+
+A **music and audio marketplace** connects independent artists, beatmakers, sound designers, vocalists, and record labels with buyers purchasing tracks, beat leases, stem packs, or audio licenses—backed by transparent revenue sharing and payout tracking.
+
+<a class="doc-image-link" href="./assets/industry-music-storefront.webp"><img src="./assets/industry-music-storefront.webp" alt="Music and Audio Licensing Storefront Showcase (Soundline Beats & Stems)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Audio creators expect clear royalty/revenue splits, multiple license tiers per release (such as MP3, WAV, or full stems), instant digital delivery after checkout, and auditable transaction statements showing gross sales, platform fees, and net payouts.
+
+## How Core Plugin Features Fit Music Marketplaces
+
+<a class="doc-image-link" href="./assets/seller-commission.webp"><img src="./assets/seller-commission.webp" alt="Flexible Marketplace Commission Settings for Music Revenue Sharing" /></a>
+
+- **Flexible Revenue Splits:** Configure platform-wide **Fixed (`$`)**, **Percentage (`%`)**, or **Hybrid (`$ + %`)** commission rules under **Marketplace → Settings → General**, and assign **vendor-specific commission rates** from **Marketplace → Vendors** for featured artists, labels, or exclusive contributors.
+- **License Tiers via Variable Downloadable Products:** Producers can publish **Variable** + **Downloadable** products offering distinct license formats (e.g., *Basic MP3*, *Trackout Stems*, *Unlimited License*) at different price points under one track listing.
+- **Transparent Transaction & Earnings Ledger:** Every artist or label gets a **Transactions & Earnings** dashboard showing per-order gross amount, commission deducted, net earnings, and downloadable **CSV/PDF sales reports**.
+- **Coupon & Promo Cost Sharing:** Control **Deduct Discount From** rules (`Both Vendor Total & Admin Commission`, `Vendor Total Only`, or `Admin Commission Only`) when running label-wide or seasonal promo codes.
+- **Rights & Catalog Governance:** Disable **Allow Vendor to Publish** to review audio files and licensing terms before going live, and use **Vendor KYC Verification** for verified artists and labels.
+
+::: info Structuring Multi-Contributor Revenue Sharing
+In the core plugin, each product listing is assigned to **one primary vendor account** (such as a solo producer, artist collective, or record label), and commissions split between that vendor and the marketplace admin. To support multi-contributor catalogs:
+- **Separate Contributor Listings or Grouped Releases:** Register each contributor (e.g., beatmaker, mixing engineer, vocalist) as a vendor and combine their individual assets using **Grouped** products, so WooCommerce's multi-vendor checkout splits earnings to each contributor automatically.
+- **Label / Collective Accounts:** Onboard a label or studio account as the vendor and use **Vendor Staff** permissions so bandmates or managers can upload tracks and monitor sales while the primary payout account distributes royalties.
+- **Single-SKU Multi-Payee Splits:** Splitting one track's revenue across multiple separate contributor payout accounts simultaneously requires a custom split-payout customization on top of the plugin's transaction and payout hooks.
+:::
+
+## Virtual & Downloadable Music Product Flow
+
+Music tracks, beat leases, and stem packs do not require physical shipping—artists configure them as **Virtual + Downloadable** products so buyers receive instant file access right after checkout:
+
+<a class="doc-image-link" href="./assets/industry-music-virtual-downloadable.webp"><img src="./assets/industry-music-virtual-downloadable.webp" alt="Virtual and Downloadable Music Product Configuration in Seller Dashboard" /></a>
+
+1. **Enable Virtual + Downloadable (Seller Panel → Catalog → Edit Product → Status):** Checking **Virtual** removes physical shipping rules and shipping address prompts at checkout, while **Downloadable Product** reveals the **Downloadable files** upload section.
+2. **Attach Audio Deliverables & License Rules:** Add one or more downloadable files (for example, a 24-bit WAV master, trackout stems `.zip`, and commercial license PDF), then optionally set a **Download limit** (e.g., `5` downloads) and **Download expiry** (e.g., `30` days). For multi-tier beats, apply **Virtual** and **Downloadable** per variation (*Basic MP3*, *Trackout Stems*, *Unlimited License*).
+3. **Instant Digital Delivery & Royalty Split:** As soon as payment clears and the order reaches **Completed**, WooCommerce unlocks secure download links under **My Account → Downloads** and in the order confirmation email, while net royalties (`Product Price − Admin Commission`) credit directly to the artist's **Transactions & Earnings** balance.
+
+## Theme Suggestions
+
+For an audio, beats, or music licensing marketplace, pair the plugin with a clean storefront theme that showcases releases, creator storefronts, and distraction-free digital checkout:
+
+### 1. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Music:** Clean artist and record-label storefront profiles, vendor directory browsing, and streamlined digital checkout (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
+
+### 2. WooCommerce Fashion Ethereal Theme
+- **Store Link:** [**WooCommerce Fashion Ethereal Theme**](https://store.webkul.com/woocommerce-fashion-ethereal-theme.html)
+- **Why it fits Music:** Minimal editorial product grids, Gutenberg block layouts, AJAX catalog filtering, and PWA mobile readiness for creators and independent labels.
+
+<a class="doc-image-link" href="./assets/theme-fashion-ethereal.webp"><img src="./assets/theme-fashion-ethereal.webp" alt="WooCommerce Fashion Ethereal Theme Preview" /></a>
+
+---
+
+<!-- source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/industry/wholesale.html -->
+
+# Wholesale: B2B Multi-Vendor Marketplaces
+
+A **B2B wholesale marketplace** connects manufacturers, importers, and bulk distributors with retail buyers, hospitality operators, and trade resellers—enforcing order minimums, bulk catalog management, negotiated pricing, and multi-user supplier teams.
+
+<a class="doc-image-link" href="./assets/industry-wholesale-storefront.webp"><img src="./assets/industry-wholesale-storefront.webp" alt="B2B Wholesale Vendor Storefront Showcase (Harborline B2B Supply)" /></a>
+
+::: info Note
+This demo storefront is built using Webkul's [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html). You can use this theme if you want the same storefront layout and design shown above.
+:::
+
+## Key Business Requirements
+
+Unlike B2C retail, wholesale buyers place high-volume replenishment orders, require strict supplier vetting, negotiate bulk quotes (RFQ), place rapid multi-SKU orders, and often must meet minimum order values or unit-quantity rules per vendor before checkout.
+
+## How Core Plugin Features Fit B2B Wholesale
+
+<a class="doc-image-link" href="./assets/marketplace-admin-setting-product-min-order.webp"><img src="./assets/marketplace-admin-setting-product-min-order.webp" alt="Minimum Order Amount Settings for B2B Wholesale Marketplaces" /></a>
+
+- **Minimum Order Amount per Vendor:** Under **Marketplace → Settings → Product**, enable **Minimum Order Amount Settings** to set a global minimum cart subtotal per vendor—and optionally allow individual wholesalers to set their own custom minimum order value from their seller dashboard.
+- **Product Quantity Limits:** Enable **Product Quantity Limit Settings** (`Marketplace → Settings → Product`) to control maximum purchasable quantities per order on high-demand or allocation-limited SKUs, and manage per-product **Sold Individually** and stock rules from **Manage Inventory**.
+- **Supplier Team Delegation ([Vendor Staff](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-staff.html)):** Wholesale suppliers rarely operate as solo users. **Vendor Staff Management** lets distributors create sub-accounts for sales reps, warehouse managers, and billing clerks with granular permissions (Products, Orders, Invoices, Payouts).
+- **Bulk Pricing, Inventory & CSV Operations:** Wholesalers can update prices across dozens of SKUs in bulk (fixed or percentage *Increase By / Decrease By*), upload catalogs via **CSV Bulk Upload**, and generate **Product Barcodes** (`Code 128`, `EAN-13`, `UPC-A`) in PDF format for warehouse operations.
+- **Custom B2B Invoices & KYC Vetting:** Require business registration and tax documents through **Vendor KYC Verification**, and allow suppliers to upload custom branded **Vendor Invoices** attached to order emails.
+
+## Extending Wholesale with B2B Multi Vendor Marketplace for WooCommerce
+
+The core **WooCommerce Multi-Vendor Marketplace** plugin handles vendor onboarding, minimum order thresholds, quantity limits, staff delegation, CSV catalog uploads, and invoicing—but it does **not** include B2B quote negotiation (RFQ), Quick Order CSV cart uploads, Buying Leads, or live buyer–supplier chat out of the box.
+
+For an Alibaba- or IndiaMART-style wholesale portal, Webkul offers the dedicated **[B2B Multi Vendor Marketplace for WooCommerce](https://store.webkul.com/woocommerce-b2b-multi-vendor-marketplace.html)** plugin, which adds end-to-end B2B procurement workflows:
+
+<a class="doc-image-link" href="./assets/b2b-supplier-rfq-quick-order.webp"><img src="./assets/b2b-supplier-rfq-quick-order.webp" alt="B2B Supplier Profile with Quick Order, Request a Quote, and Message Supplier" /></a>
+
+- **Request for Quotation (RFQ) & Buying Leads:** Business buyers can send custom quote requests from product pages or supplier profiles (including product details, quantity, target unit price, contact info, and sample images). Suppliers review leads and issue unique custom quotes that buyers convert directly to checkout via **Add to Cart**.
+- **Quick Order (SKU Search & CSV Cart Upload):** Wholesale buyers can add dozens of SKUs to their cart from a single screen by searching by product name or SKU, adding multiple rows, or uploading a CSV order file—without opening individual product pages.
+- **Live Buyer–Supplier Chat:** Real-time messaging (powered by Socket.IO / Node.js on your server) lets buyers contact suppliers directly from product and supplier pages with Online/Busy/Offline status and chat history filters.
+- **Supplier Controls & Analytics:** Separate supplier registration/login, auto or manual supplier approval, unique per-supplier commissions, allowed product types and categories, supplier performance KPIs, and storefront reviews/queries.
+
+### Core Marketplace vs. B2B Multi Vendor Marketplace Coverage
+
+| Wholesale Requirement | Core WooCommerce Multi-Vendor Marketplace | B2B Multi Vendor Marketplace Plugin |
+| :--- | :--- | :--- |
+| **Supplier Registration, Approval & Commissions** | Included (`Auto Approve`, custom per-vendor commissions) | Included (separate supplier registration, unique commissions) |
+| **Minimum Order Amount & Quantity Limits** | Included (`Marketplace → Settings → Product`) | Managed per product/order workflow |
+| **Supplier Staff Sub-Accounts & Barcodes** | Included (`Vendor Staff`, PDF Barcodes) | — |
+| **Bulk CSV Catalog Upload (Supplier)** | Included (`Catalog → Bulk Upload`) | Supported |
+| **Quick Order by SKU / Bulk CSV Cart (Buyer)** | Not included in core | Included (**Quick Order** tab & CSV upload) |
+| **Request a Quote (RFQ) & Custom Buyer Quotes** | Not included in core | Included (**Request a Quote** & Buying Leads) |
+| **Real-Time Buyer–Supplier Chat** | Not included in core (uses *Ask to Admin* & Queries) | Included (**Message Supplier** live chat via Socket.IO/Node.js) |
+
+## Theme Suggestions
+
+B2B buyers place high-volume orders and compare supplier catalogs quickly, making clean navigation and fast filtering essential:
+
+### 1. Shoplix — WooCommerce Marketplace Theme
+- **Store Link:** [**Shoplix WooCommerce Marketplace Theme**](https://store.webkul.com/woocommerce-marketplace-theme.html)
+- **Why it fits Wholesale:** Attribute-based filtering, direct quick-view and cart controls, and distraction-free checkout for trade and bulk buyers.
+
+<a class="doc-image-link" href="./assets/theme-shoplix-marketplace.webp"><img src="./assets/theme-shoplix-marketplace.webp" alt="Shoplix WooCommerce Marketplace Theme Preview" /></a>
+
+### 2. WooCommerce Multivendor Marketplace Theme
+- **Store Link:** [**WooCommerce Multivendor Marketplace Theme**](https://store.webkul.com/woocommerce-multivendor-marketplace-theme.html)
+- **Why it fits Wholesale:** Dedicated supplier storefronts, Seller Central onboarding pages, and structured multi-vendor layouts (used in our live demo showcase above).
+
+<a class="doc-image-link" href="./assets/theme-multivendor-marketplace.webp"><img src="./assets/theme-multivendor-marketplace.webp" alt="WooCommerce Multivendor Marketplace Theme Preview" /></a>
 
 ---
 

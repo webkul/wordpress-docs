@@ -90,7 +90,6 @@ Vendors can set a weekly schedule from the **Store Hours** tab with per-day Open
 ## 6. KYC Tab
 
 The **KYC** (Know Your Customer) tab allows vendors to upload their identity documents for admin verification.
-- For detailed information, see the full [Vendor KYC Verification](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-kyc.html) documentation.
 
 <a class="doc-image-link" href="./assets/seller-kyc-page.webp"><img src="./assets/seller-kyc-page.webp" alt="Seller Profile KYC Tab" /></a>
 

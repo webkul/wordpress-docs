@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/customer-
 
 # Multi-Vendor Cart
 
-The **Multi-Vendor Cart** is a central shopping feature of the **WooCommerce Multi-Vendor Marketplace**. It allows buyers to add items from multiple independent sellers into a single shopping cart and complete their order in one smooth, unified checkout.
+The **Multi-Vendor Cart** is a central shopping feature of the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**. It allows buyers to add items from multiple independent sellers into a single shopping cart and complete their order in one smooth, unified checkout.
 
 In a traditional online store, all products belong to one merchant. In a multi-vendor marketplace, items come from different shops, each with its own inventory, fulfillment timeline, and store policies. The Multi-Vendor Cart brings total transparency to this process by clearly showing **who sells each item**, providing **direct vendor store links**, and calculating totals accurately before the buyer proceeds to payment.
 

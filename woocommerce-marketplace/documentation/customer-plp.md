@@ -128,7 +128,7 @@ Every product card displayed in the catalog grid is tailored to provide clear ma
 | **Product Title** | Clean, bold item title linking directly to the full Product Detail Page | Clear identification of item specifications |
 | **Transparent Pricing** | Displays regular price struck-through alongside the current discounted price | Accurate price comparison across different marketplace sellers |
 | **Add to Cart Quick Action** | Circular action button with cart icon and `Sold By: [Vendor Name]` tooltip | Adds the item to the multi-vendor cart with seller metadata attached |
-| **Compare / Wishlist Action** | Quick comparison icon for side-by-side evaluation | Allows buyers to compare similar items across different marketplace vendors |
+| **Compare / Wishlist / Quick View Actions** | Quick comparison, wishlist, and eye quick-view icons | Allows buyers to compare similar items, save favorites, or preview options without leaving the catalog grid |
 
 ---
 

@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-ac
 
 # Vendor Account Health
 
-In **WooCommerce Multi-Vendor Marketplace**, **Account Health** provides sellers with an immediate, transparent view of their standing and operational quality across the marketplace. Maintaining high account health builds customer confidence, increases sales conversion, and helps sellers maintain good standing with marketplace administrators.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, **Account Health** provides sellers with an immediate, transparent view of their standing and operational quality across the marketplace. Maintaining high account health builds customer confidence, increases sales conversion, and helps sellers maintain good standing with marketplace administrators.
 
 <a class="doc-image-link" href="./assets/vendor-account-health-dashboard.webp"><img src="./assets/vendor-account-health-dashboard.webp" alt="Vendor Account Health Dashboard Overview in WooCommerce Multi-Vendor Marketplace" /></a>
 

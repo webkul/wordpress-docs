@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-pr
 
 # Vendor Product Reviews
 
-In **WooCommerce Multi-Vendor Marketplace**, customer reviews on individual products provide direct proof of buyer satisfaction and product quality. Positive product reviews help boost your catalog ranking, build shopper confidence, and drive higher sales conversion.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, customer reviews on individual products provide direct proof of buyer satisfaction and product quality. Positive product reviews help boost your catalog ranking, build shopper confidence, and drive higher sales conversion.
 
 <a class="doc-image-link" href="./assets/vendor-product-reviews-list.webp"><img src="./assets/vendor-product-reviews-list.webp" alt="Vendor Product Reviews Dashboard in WooCommerce Multi-Vendor Marketplace" /></a>
 

@@ -20,7 +20,7 @@ License validation and domain assignments are managed through the official self-
 
 ## Support Period & Updates
 
-- **Webkul Store Purchases:** Includes **1 year of free technical support** and official plugin updates.
+- **Webkul Store Purchases:** Includes **3 months of free technical support** (No Extra Cost), with optional paid extensions for **6 months** or **1 year** available at purchase.
 - **Envato / CodeCanyon Purchases:** Includes **6 months of standard support** with an optional extension to 12 months at checkout.
 
 During your active support period, you receive access to all major and minor feature releases, compatibility patches for new WooCommerce and WordPress versions, and direct technical assistance from Webkul support engineers.
@@ -49,4 +49,4 @@ Webkul provides dedicated support through two primary channels:
 To accelerate ticket resolution, please review our guide on [Before you open a ticket](./before-you-open-a-ticket.html) to prepare your environment details and error logs.
 :::
 
-**Related:** [Before you open a ticket](./before-you-open-a-ticket.html) · [Install & activate](../getting-started/install-and-activate.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+**Related:** [When support expires](./when-support-expires.html) · [Before you open a ticket](./before-you-open-a-ticket.html) · [Install & activate](../getting-started/install-and-activate.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)

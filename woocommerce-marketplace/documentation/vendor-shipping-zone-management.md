@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-sh
 
 # Vendor Shipping Zone Management
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors have complete control over their shipping setup. Each vendor can create custom **Shipping Zones**, define targeted **Shipping Methods** (Flat Rate, Free Shipping, and Store Pickup), organize products with **Shipping Classes**, and configure **Local Pickup Locations** directly from their vendor panel.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors have complete control over their shipping setup. Each vendor can create custom **Shipping Zones**, define targeted **Shipping Methods** (Flat Rate, Free Shipping, and Store Pickup), organize products with **Shipping Classes**, and configure **Local Pickup Locations** directly from their vendor panel.
 
 <a class="doc-image-link" href="./assets/vendor-shipping-zone-management-overview.webp"><img src="./assets/vendor-shipping-zone-management-overview.webp" alt="Vendor Shipping Zone Management Dashboard Overview" /></a>
 

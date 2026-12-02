@@ -5,7 +5,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/documentation/vendor-st
 
 # Vendor Store Pickup Management
 
-In **WooCommerce Multi-Vendor Marketplace**, vendors can offer local in-store pickup to customers who prefer collecting their purchases directly from the vendor's physical store or warehouse. Store pickup eliminates shipping fees for buyers, provides faster access to goods, and drives direct foot traffic into the vendor's retail location.
+In **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)**, vendors can offer local in-store pickup to customers who prefer collecting their purchases directly from the vendor's physical store or warehouse. Store pickup eliminates shipping fees for buyers, provides faster access to goods, and drives direct foot traffic into the vendor's retail location.
 
 <a class="doc-image-link" href="./assets/vendor-store-pickup-orders-list.webp"><img src="./assets/vendor-store-pickup-orders-list.webp" alt="Vendor Store Pickup Orders Management Dashboard" /></a>
 
