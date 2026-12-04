@@ -7,7 +7,7 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/my-prescript
 
 The plugin adds customer‑facing areas to **My Account** so shoppers can track everything they've submitted and manage prescriptions after ordering.
 
-<a class="doc-image-link" href="./assets/my-account-login.webp"><img src="./assets/my-account-login.webp" alt="WooCommerce My Account area" /></a>
+<a class="doc-image-link" href="./assets/my-account-prescriptions-vault.webp"><img src="./assets/my-account-prescriptions-vault.webp" alt="My Prescriptions Vault in WooCommerce My Account showing Pending and Rejected prescription cards" /></a>
 
 ---
 
@@ -20,6 +20,8 @@ Depending on which features you've enabled, the plugin adds these tabs to the Wo
 | **My Prescriptions** | `my-prescriptions` | The prescription vault — history and status of every prescription the customer has uploaded. |
 | **Medical Records** | `wkwc-medical-records` | A medical‑records area for the customer's documents. |
 | **My Pill Box** | `my-pill-box` | Family health folders for one‑click re‑ordering *(only when the [Pill Box feature](https://wpdoc.webkul.com/medical-prescription/documentation/my-pill-box.html) is enabled)*. |
+
+<a class="doc-image-link" href="./assets/my-account-medical-records.webp"><img src="./assets/my-account-medical-records.webp" alt="My Health and Medical Records tab in WooCommerce My Account with download and fast re-order actions" /></a>
 
 ---
 

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmedical_prescription_for_woocommerce_docs=self.webpackChunkmedical_prescription_for_woocommerce_docs||[]).push([[2355],{2355(e,c,o){o.d(c,{createEventModelingServices:()=>r.g});var r=o(2688);o(4954)}}]);

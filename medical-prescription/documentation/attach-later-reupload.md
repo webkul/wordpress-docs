@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/attach-later
 
 Two settings make the prescription flow friendlier for customers: letting them **upload after** placing the order, and letting them **try again** if an upload is rejected. Both are enabled on the [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html) tab.
 
+<a class="doc-image-link" href="./assets/checkout-attach-later.webp"><img src="./assets/checkout-attach-later.webp" alt="Checkout Attach Prescription card showing the Attach Later checkbox for logged-in customers" /></a>
+
 ---
 
 ## Attach Later
@@ -19,6 +21,8 @@ Two settings make the prescription flow friendlier for customers: letting them *
 2. The order is placed and held with the **Attachment Pending** status (the order is set to *on‑hold*).
 3. The customer returns to **My Account → My Prescriptions** (or the order's view page) and uploads the file when they have it.
 4. The prescription moves to **Pending**, and your team reviews it as normal.
+
+<a class="doc-image-link" href="./assets/order-attachment-pending-upload.webp"><img src="./assets/order-attachment-pending-upload.webp" alt="Order view page in My Account with Attachment Pending status and prescription upload box" /></a>
 
 ### When to use it
 

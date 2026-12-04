@@ -5,7 +5,9 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/frontend-sea
 
 # Prescription Search
 
-*(Version 1.3.x)* The **frontend prescription search** lets a shopper upload a prescription image on the storefront and instantly **filter the product listing** down to the medicines their prescription mentions — so they can find and buy exactly what the doctor prescribed.
+The **frontend prescription search** lets a shopper upload a prescription image on the storefront and instantly **filter the product listing** down to the medicines their prescription mentions — so they can find and buy exactly what the doctor prescribed.
+
+<a class="doc-image-link" href="./assets/frontend-prescription-search.webp"><img src="./assets/frontend-prescription-search.webp" alt="Frontend prescription search block above the WooCommerce shop product grid" /></a>
 
 Enable it on the [Optional Features](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-features.html) tab (**Enable Frontend Prescription Search Engine**) and choose where it appears.
 

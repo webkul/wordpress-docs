@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/faq.html
 
 Common questions and quick fixes. If you're stuck, [raise a ticket](https://webkul.uvdesk.com/) and our team will help.
 
+<a class="doc-image-link" href="./assets/admin-config-general.webp"><img src="./assets/admin-config-general.webp" alt="WooCommerce Prescription General configuration settings for troubleshooting setup and uploads" /></a>
+
 ---
 
 ## Setup
@@ -87,6 +89,6 @@ It's built for standard WooCommerce themes. If your theme heavily customizes the
 
 ## Still need help?
 
-- 🎟 **Support Portal:** <https://webkul.uvdesk.com/>
-- 📧 **Email:** [support@webkul.com](mailto:support@webkul.com)
-- 🎫 **Ticket:** <https://webkul.com/ticket/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg> **Support Portal:** <https://webkul.uvdesk.com/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> **Email:** [support@webkul.com](mailto:support@webkul.com)
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg> **Ticket:** <https://webkul.com/ticket/>

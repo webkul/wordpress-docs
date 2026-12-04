@@ -7,7 +7,7 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/admin-order-
 
 The admin side of the plugin is a **review desk**: a screen listing every prescription order, and a viewer for reading each upload and deciding **Approve** or **Reject**.
 
-> The screens below live in your **WordPress admin**. This guide describes them in detail; screenshots are storefront‑only in this documentation.
+<a class="doc-image-link" href="./assets/admin-orders-review-desk.webp"><img src="./assets/admin-orders-review-desk.webp" alt="WooCommerce Prescription Orders review desk in WordPress admin" /></a>
 
 ---
 
@@ -50,6 +50,8 @@ You can **filter** the list by order status and by prescription status (e.g. sho
 
 Your decision updates the order's prescription status immediately.
 
+<a class="doc-image-link" href="./assets/admin-prescription-viewer.webp"><img src="./assets/admin-prescription-viewer.webp" alt="Admin Prescription Viewer modal with prescription preview, AI extracted details, and Approve/Reject actions" /></a>
+
 ---
 
 ## Approving &amp; rejecting
@@ -71,11 +73,15 @@ When **Enable Order Notes on Status Change** is on (see [General Settings](https
 
 These notes appear in the order's activity panel, giving you a timestamped record of who changed what — useful for compliance and dispute resolution.
 
+<a class="doc-image-link" href="./assets/admin-order-detail-prescription-panel.webp"><img src="./assets/admin-order-detail-prescription-panel.webp" alt="WooCommerce order edit screen showing Attached Medical Prescription panel and Order notes audit trail" /></a>
+
 ---
 
 ## Product gating from the admin
 
 On the **Prescription Products** tab you can see which products require a prescription and **bulk enable or disable** the requirement, without editing each product one by one. To gate by category instead, use **Allowed Categories** on the [General](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html) tab. Full guidance in [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html).
+
+<a class="doc-image-link" href="./assets/admin-prescription-products-list.webp"><img src="./assets/admin-prescription-products-list.webp" alt="WooCommerce Prescription Products list showing gated products and bulk actions" /></a>
 
 ---
 

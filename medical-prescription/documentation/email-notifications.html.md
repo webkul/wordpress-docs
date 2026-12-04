@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/email-notifi
 
 The plugin ships **three** WooCommerce emails that keep customers and your team in the loop. Turn them on with the toggles on the [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html) tab, and customize their wording under **WooCommerce → Settings → Emails**.
 
+<a class="doc-image-link" href="./assets/admin-wc-emails-list.webp"><img src="./assets/admin-wc-emails-list.webp" alt="WooCommerce Emails settings showing the three prescription email templates" /></a>
+
 ---
 
 ## The three emails
@@ -14,7 +16,7 @@ The plugin ships **three** WooCommerce emails that keep customers and your team 
 ### 1. New Order with Prescription Attached → *Admin*
 Alerts your store that a gated order has been placed, so a reviewer can pick it up.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Store admin address |
 | **Trigger** | A prescription order is placed |
@@ -25,7 +27,7 @@ Alerts your store that a gated order has been placed, so a reviewer can pick it 
 ### 2. Processing Prescription Attached Order → *Customer*
 Confirms to the buyer that their prescription order was received.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Customer (billing email) |
 | **Trigger** | A prescription order is placed |
@@ -36,7 +38,7 @@ Confirms to the buyer that their prescription order was received.
 ### 3. Medical Prescription Attachment Notification → *Customer*
 Tells the customer when their prescription's **status changes** — most importantly, when it's **approved**.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Customer |
 | **Trigger** | Admin changes the prescription status |
@@ -44,13 +46,15 @@ Tells the customer when their prescription's **status changes** — most importa
 | **Default subject** | *Medical Prescription Status* |
 | **Default heading** | *Medical Prescription Attachment Notification* |
 
-> Each email is sent **once** per event (the plugin marks the order to avoid duplicates).
+::: info Duplicate Email Prevention
+Each email is sent **once** per event (the plugin marks the order to avoid duplicates).
+:::
 
 ---
 
 ## Turning them on
 
-1. Go to the plugin's **Configuration → [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html)** tab.
+1. Go to **WooCommerce Prescription → Configuration → [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html)**.
 2. Enable **Admin Email Notifications** and/or **Customer Email Notifications**.
 3. Save.
 
@@ -65,6 +69,8 @@ All three appear under **WooCommerce → Settings → Emails**, alongside WooCom
 - **Additional content**
 
 They use WooCommerce's standard email template, so they automatically match the header, footer, and colors you've set for all store emails.
+
+<a class="doc-image-link" href="./assets/admin-wc-email-template-settings.webp"><img src="./assets/admin-wc-email-template-settings.webp" alt="WooCommerce email template settings for New Order with Prescription Attached" /></a>
 
 ---
 

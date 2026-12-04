@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/installation
 
 Get the plugin installed, activated, and switched on in a few minutes.
 
+<a class="doc-image-link" href="./assets/installation-plugins-list.webp"><img src="./assets/installation-plugins-list.webp" alt="Medical Prescription Attachment for WooCommerce active in WordPress Plugins list" /></a>
+
 ---
 
 ## Requirements
@@ -19,7 +21,9 @@ Before you begin, make sure your store meets these minimums:
 | WooCommerce | 10.0 or newer (installed &amp; active) |
 | PHP | 7.4 or newer (8.x recommended) |
 
+::: warning WooCommerce Dependency
 WooCommerce **must be installed and active** first — the plugin lists it as a required plugin and will not run without it.
+:::
 
 ---
 
@@ -29,6 +33,8 @@ WooCommerce **must be installed and active** first — the plugin lists it as a 
 2. In WordPress, go to **Plugins → Add New → Upload Plugin**.
 3. Choose the `medical-prescription-for-woocommerce.zip` file and click **Install Now**.
 4. Click **Activate Plugin**.
+
+---
 
 ## Install manually (FTP)
 
@@ -42,11 +48,13 @@ WooCommerce **must be installed and active** first — the plugin lists it as a 
 
 After activation:
 
-1. **Open the configuration.** Go to the plugin's **Configuration** screen (under the WooCommerce Prescription menu, at `admin.php?page=wkwc-pa-products&tab=wkwc-pa-configuration`).
+1. **Open the configuration.** Navigate to **WooCommerce Prescription → Configuration** (`admin.php?page=wkwc-pa-products&tab=wkwc-pa-configuration`).
 2. **Enable the module.** Turn on **Enable Medical Prescription Attachment** on the **General** tab. Nothing appears on the storefront until this master switch is on. See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
 3. **Choose what needs a prescription.** Either mark individual products or select **Allowed Categories**. See [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html).
 4. **Pick where the upload box appears.** Set the display positions for the product, cart, checkout, and order pages. See [Labels & Display](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-labels-display.html).
 5. **Turn on emails (optional).** Enable admin and customer notifications on the **Notifications** tab. See [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html).
+
+<a class="doc-image-link" href="./assets/admin-config-general-master-switch.webp"><img src="./assets/admin-config-general-master-switch.webp" alt="Enable Medical Prescription Attachment master switch on the General Configuration tab" /></a>
 
 ---
 
@@ -56,7 +64,9 @@ After activation:
 2. Confirm the **Prescription Required** label shows.
 3. Add it to the cart and go to checkout — the **Attach Prescription** box should appear, and **Place Order** should be blocked until you attach a file.
 
-If the label or box doesn't appear, re‑check that the **master toggle is on**, the product/category is gated, and a **display position** is selected for that page.
+::: tip Label or upload box not appearing?
+Re‑check that the **master toggle is on**, the product/category is gated, and a **display position** is selected for that page.
+:::
 
 ---
 

@@ -5,7 +5,9 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/my-pill-box.
 
 # My Pill Box
 
-*(Version 1.3.x)* **My Pill Box** — also called the *Chronic Disease Pill Organizer* — lets customers save named groups of medicines ("family health folders") and re‑order them in a single click. It's ideal for repeat and long‑term medication.
+**My Pill Box** — also called the *Chronic Disease Pill Organizer* — lets customers save named groups of medicines ("family health folders") and re‑order them in a single click. It's ideal for repeat and long‑term medication.
+
+<a class="doc-image-link" href="./assets/my-account-pill-box.webp"><img src="./assets/my-account-pill-box.webp" alt="My Pill Box in WooCommerce My Account showing folder creation and saved medicine folders with 1-Click Buy" /></a>
 
 Enable it on the [Optional Features](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-features.html) tab (**Enable Chronic Disease Pill Organizer**). Once on, a **My Pill Box** tab appears under **My Account**.
 

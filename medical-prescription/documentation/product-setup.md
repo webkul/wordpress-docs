@@ -23,19 +23,23 @@ Use this when only specific products need a prescription.
 
 The product now shows the **Prescription Required** label on the storefront and triggers the attach box for gated checkout.
 
+<a class="doc-image-link" href="./assets/admin-product-edit-prescription.webp"><img src="./assets/admin-product-edit-prescription.webp" alt="Product edit screen showing Prescription required checkbox and prescription guidance editor" /></a>
+
 ---
 
 ## Option 2 — Gate a whole category
 
 Use this when every product in a category is prescription‑only (e.g. *Prescription Medicines*, *Antibiotics*, *Insulin*).
 
-1. Go to the plugin's **Configuration → General** tab.
+1. Go to **WooCommerce Prescription → Configuration → General**.
 2. In **Allowed Categories**, select one or more categories.
 3. **Save Changes**.
 
+<a class="doc-image-link" href="./assets/admin-config-allowed-categories.webp"><img src="./assets/admin-config-allowed-categories.webp" alt="Allowed Categories setting highlighted on the General configuration tab" /></a>
+
 Every product in those categories is treated as prescription‑required. The rule is applied as each product is saved, so newly added products in a gated category are covered automatically.
 
-➡ See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
+See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
 
 ::: warning Empty ≠ all
 Leaving **Allowed Categories** empty does **not** gate all products. With no categories chosen, only products you've individually marked as *Prescription required* are gated.
@@ -72,4 +76,6 @@ In the demo pharmacy, antibiotics, inhalers, insulin, and blood thinners are gat
 2. Confirm the **Prescription Required** label appears (per your [Labels & Display](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-labels-display.html) positions).
 3. Add it to the cart and go to checkout — the **Attach Prescription** box should appear and block **Place Order** until a file is attached.
 
-If the label doesn't appear, check: the **master toggle** is on, the product is marked or in a gated category, and a **display position** is set for that page.
+::: tip Label not appearing?
+Check that the **master toggle** is on, the product is marked or in a gated category, and a **display position** is set for that page.
+:::

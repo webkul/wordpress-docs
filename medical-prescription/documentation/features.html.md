@@ -42,7 +42,7 @@ See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/d
 
 ---
 
-## OCR &amp; AI reading *(v1.3.x)*
+## OCR &amp; AI reading
 
 - **On‑device OCR** — extracts text from uploaded prescriptions in the browser using Tesseract, with configurable languages and a confidence threshold.
 - **AI fallback (Gemini Vision)** — when OCR is weak (blank, low confidence, or handwriting), the image is escalated to Google Gemini to read it and return structured details.
@@ -52,7 +52,7 @@ See [OCR & AI](https://wpdoc.webkul.com/medical-prescription/documentation/confi
 
 ---
 
-## Optional storefront features *(v1.3.x)*
+## Optional storefront features
 
 - **My Pill Box** — customers create named "family health folders" of medicines and re‑order them in one click.
 - **Prescription search** — shoppers upload a prescription and the product listing is filtered to the medicines it mentions.
@@ -79,8 +79,10 @@ See [Order Management](https://wpdoc.webkul.com/medical-prescription/documentati
 | WordPress | 6.7 – 6.9 |
 | WooCommerce | 10.0 – 10.7 |
 | PHP | 7.4 – 8.3 |
-| HPOS (High‑Performance Order Storage) | ✅ Yes |
-| Cart & Checkout **Blocks** | ✅ Yes |
-| Classic Cart & Checkout | ✅ Yes |
+| HPOS (High‑Performance Order Storage) | Yes |
+| Cart & Checkout **Blocks** | Yes |
+| Classic Cart & Checkout | Yes |
 
-> Compatible with standard WooCommerce themes. The live demo runs on the Voguish theme.
+::: info Theme Compatibility
+Compatible with standard WooCommerce themes. The live demo runs on the Voguish theme.
+:::

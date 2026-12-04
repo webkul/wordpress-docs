@@ -7,6 +7,8 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/prescription
 
 Every gated order carries a **prescription status** that's separate from the WooCommerce order status. It tells you exactly where the order sits in the review process.
 
+<a class="doc-image-link" href="./assets/admin-order-detail-prescription-panel.webp"><img src="./assets/admin-order-detail-prescription-panel.webp" alt="Prescription status selector and audit trail on a WooCommerce order" /></a>
+
 ---
 
 ## The four statuses
@@ -24,9 +26,10 @@ Every gated order carries a **prescription status** that's separate from the Woo
 
 ```mermaid
 stateDiagram-v2
-    [*] --> AttachmentPending: Attach Later
+    state "Attachment Pending" as AttachmentPending
+    [*] --> AttachmentPending: Attach Later (logged-in)
     [*] --> Pending: Uploaded at checkout
-    AttachmentPending --> Pending: Customer uploads later
+    AttachmentPending --> Pending: Customer uploads from My Account
     Pending --> Approved: Admin approves
     Pending --> Rejected: Admin rejects
     Rejected --> Pending: Customer re-uploads (if enabled)
@@ -71,4 +74,6 @@ The **prescription status** is independent of the WooCommerce **order status** (
 | Approved | Processing → Completed |
 | Rejected | On‑hold (awaiting re‑upload) or Cancelled |
 
+::: warning Fulfilment Rule
 Use the prescription status to drive your fulfilment decision: **never ship an order whose prescription isn't Approved.**
+:::

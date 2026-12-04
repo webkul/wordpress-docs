@@ -5,13 +5,17 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/configuratio
 
 # Labels &amp; Display
 
-The **Labels & Display** tab controls the storefront label on gated products and **where** the prescription box appears across the shop, product, cart, checkout, and order pages.
+The **Labels & Display** tab controls the storefront label on gated products and **where** the prescription box appears across the shop, product, cart, checkout, and order pages. Configure it from:
 
-<a class="doc-image-link" href="./assets/product-prescription-required.webp"><img src="./assets/product-prescription-required.webp" alt="Prescription Required label on a single product page" /></a>
+<a class="doc-image-link" href="./assets/admin-config-labels-display.webp"><img src="./assets/admin-config-labels-display.webp" alt="WooCommerce Prescription Labels and Display configuration screen" /></a>
+
+**WooCommerce Prescription → Configuration → Labels & Display**
 
 ---
 
 ## The label
+
+<a class="doc-image-link" href="./assets/product-prescription-required.webp"><img src="./assets/product-prescription-required.webp" alt="Prescription Required label on a single product page" /></a>
 
 ### Product Page Label
 The text shown on prescription‑required products (for example, *"Prescription Required"* or *"Prescription required — please attach a valid doctor's prescription…"*). Leave meaningful and short.

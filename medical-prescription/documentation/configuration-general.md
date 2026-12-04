@@ -5,9 +5,30 @@ source: https://wpdoc.webkul.com/medical-prescription/documentation/configuratio
 
 # General Settings
 
-The **General** tab holds the master switch and the core rules for how prescriptions are collected. Find it on the plugin's **Configuration** screen (**WooCommerce Prescription → Configuration → General**).
+The **General** tab holds the master switch and the core rules for how prescriptions are collected. Configure it from:
 
-> All storefront behaviour depends on the master toggle below. If prescriptions aren't showing anywhere, check this first.
+<a class="doc-image-link" href="./assets/admin-config-general.webp"><img src="./assets/admin-config-general.webp" alt="WooCommerce Prescription General configuration settings screen" /></a>
+
+**WooCommerce Prescription → Configuration → General**
+
+::: info Master Switch
+All storefront behaviour depends on the **Enable Medical Prescription Attachment** toggle below. If prescriptions aren't showing anywhere, check this first.
+:::
+
+---
+
+## General Settings Summary
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| **Enable Medical Prescription Attachment** | Off | Master on/off switch for labels, upload boxes, and enforcement |
+| **Allowed Categories** | Empty | Categories whose products automatically require a prescription |
+| **Enable Multiple Files Upload** | Enabled | Allow more than one file per prescription |
+| **Number of Files Allowed** | `1` | Maximum files per upload (`1–10`) when multiple files are enabled |
+| **Allowed Prescription File Formats** | All selected | Accepted types (`.jpg`/`.jpeg`, `.png`, `.pdf`, `.doc`/`.docx`), max **10 MB** each |
+| **Enable Attach Later (Logged‑in Customers)** | Off | Let logged‑in shoppers order now and upload later from My Account |
+| **Enable Re‑Upload If Rejected** | Off | Let customers submit a new file after an admin rejection |
+| **Enable Order Notes on Status Change** | Off | Log every prescription status change as a WooCommerce order note |
 
 ---
 
@@ -16,7 +37,7 @@ The **General** tab holds the master switch and the core rules for how prescript
 ### Enable Medical Prescription Attachment
 The master on/off switch for the entire module. When off, no labels, upload boxes, or enforcement appear on the storefront.
 
-> **Default:** Off — turn this on after installation.
+- **Default:** Off — turn this on after installation.
 
 ---
 
@@ -32,12 +53,12 @@ Leaving this empty does **not** gate every product. With no categories selected,
 ### Enable Multiple Files Upload
 Allow customers to attach **more than one file** as a single prescription (for example, a multi‑page script).
 
-> **Default:** Enabled.
+- **Default:** Enabled.
 
 ### Number of Files Allowed
 The maximum number of files a customer may upload when *Multiple Files Upload* is on. Accepts **1–10**.
 
-> **Default:** 1. Only applies when *Multiple Files Upload* is enabled.
+- **Default:** `1`. Only applies when *Multiple Files Upload* is enabled.
 
 ---
 
@@ -51,26 +72,30 @@ Choose which file types customers may submit. Only the selected formats appear i
 | PDF | `.pdf` |
 | Document | `.doc`, `.docx` |
 
-> At least one format must stay selected. **Default:** all formats allowed. Maximum file size is **10 MB** per file.
+::: info Format & File Size Rules
+At least one format must stay selected. **Default:** all formats allowed. Maximum file size is **10 MB** per file.
+:::
 
 ---
 
 ### Enable Attach Later (Logged‑in Customers)
 Let **logged‑in** customers place a gated order *without* uploading first, then attach the prescription afterwards from **My Account**. The order is held with an *Attachment Pending* status until they do.
 
-> **Default:** Off. See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html).
+- **Default:** Off. See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html).
 
 ### Enable Re‑Upload If Rejected
 When a prescription is rejected by an admin, allow the customer to submit a **new** file instead of being stuck.
 
-> **Default:** Off.
+- **Default:** Off.
 
 ---
 
 ### Enable Order Notes on Status Change
 Add a WooCommerce **order note** every time a prescription's status changes (uploaded, approved, rejected). This gives you a full audit trail on the order.
 
-> **Default:** Off. Recommended on for compliance/record‑keeping.
+::: tip Recommended for Compliance
+**Default:** Off. Enable this for compliance and record‑keeping so every status transition is timestamped in the order activity panel.
+:::
 
 ---
 

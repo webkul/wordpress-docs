@@ -8,51 +8,60 @@ Canonical site: https://wpdoc.webkul.com/medical-prescription/
 
 <!-- source: https://wpdoc.webkul.com/medical-prescription/ -->
 
-<section class="stats"><div class="stat"><img class="badge-img medium-zoom-image" src="https://wpdoc.webkul.com/medical-prescription/assets/woocommerce-featured-author.webp" alt="CodeCanyon Featured Author"><div class="badge-label">CodeCanyon<br><strong>Featured Author</strong></div></div><a class="stat" href="https://codecanyon.net/user/webkul" target="_blank" rel="noopener"><img class="badge-img" src="https://wpdoc.webkul.com/medical-prescription/assets/author-level-10.webp" alt="CodeCanyon Author Level 10"><div class="badge-label">CodeCanyon<br><strong>Author Level 10</strong></div></a><div class="stat"><img class="badge-img medium-zoom-image" src="https://wpdoc.webkul.com/medical-prescription/assets/github.webp" alt="WooCommerce Core Contributor"><div class="badge-label">WooCommerce<br><strong>Core Contributor</strong></div></div><a class="stat" href="https://www.google.com/search?q=webkul#lrd=0x390ce561c5555555:0xcfb40ae166ce6c21,1" target="_blank" rel="noopener"><svg class="badge-img g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"></path><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"></path><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"></path><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"></path></svg><div class="badge-label"><span class="g-rating">4.5</span> <span class="stars">★★★★★</span><br><strong>Google Review</strong></div></a></section>
+# Medical Prescription Attachment for WooCommerce
 
-<section class="home-learn" aria-label="Get started and learn more">
-  <div class="home-learn-grid">
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">1</span>
-        <h2>Set up</h2>
-      </div>
-      <p>Install the plugin, enable it, and choose which products and categories require a prescription.</p>
-      <nav aria-label="Set up guides">
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/">Introduction</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/features.html">Features</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/installation.html">Installation</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html">Product &amp; category setup</a>
-      </nav>
-    </div>
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">2</span>
-        <h2>Configure</h2>
-      </div>
-      <p>Tune labels, display positions, upload rules, email alerts, and the optional OCR &amp; AI reader.</p>
-      <nav aria-label="Configure guides">
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html">General settings</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/configuration-labels-display.html">Labels &amp; display</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/configuration-ocr-ai.html">OCR &amp; AI</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html">Notifications</a>
-      </nav>
-    </div>
-    <div class="home-guide-card">
-      <div class="home-guide-card__head">
-        <span class="home-guide-card__number">3</span>
-        <h2>Run day to day</h2>
-      </div>
-      <p>Collect uploads at checkout, review them, and approve or reject each order's prescription.</p>
-      <nav aria-label="Run day to day guides">
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/customer-upload-flow.html">Uploading a prescription</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/admin-order-management.html">Order management</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/prescription-statuses.html">Prescription statuses</a>
-        <a href="https://wpdoc.webkul.com/medical-prescription/documentation/email-notifications.html">Email notifications</a>
-      </nav>
-    </div>
-  </div>
-</section>
+Turn your WooCommerce store into a compliant online pharmacy — require, collect, and verify a doctor's prescription before customers can buy gated medicines.
+
+- [Get Started](./documentation/)
+- [Live Storefront Demo](https://medical-prescription-for-woocommerce.wcdemo.webkul.com/)
+- [Buy on CodeCanyon](https://codecanyon.net/item/medical-prescription-attachment-plugin-for-woocommerce/24649311)
+
+## Getting Started
+
+Install the plugin, review supported features, and understand the end-to-end prescription approval lifecycle.
+
+- [Introduction](./documentation/)
+- [Features](./documentation/features.md)
+- [Installation](./documentation/installation.md)
+- [How It Works](./documentation/how-it-works.md)
+
+## Configuration
+
+Gate products and categories, configure upload rules, labels, notifications, and the optional OCR & AI reader.
+
+- [General Settings](./documentation/configuration-general.md)
+- [Labels & Display](./documentation/configuration-labels-display.md)
+- [Notifications](./documentation/configuration-notifications.md)
+- [OCR & AI](./documentation/configuration-ocr-ai.md)
+- [Optional Features](./documentation/configuration-features.md)
+- [Product & Category Setup](./documentation/product-setup.md)
+
+## Customer Experience
+
+Collect prescription files at checkout, let shoppers attach later or re-upload rejected files, and manage saved prescriptions.
+
+- [Uploading a Prescription](./documentation/customer-upload-flow.md)
+- [Attach Later & Re-Upload](./documentation/attach-later-reupload.md)
+- [My Prescriptions Vault](./documentation/my-prescriptions-vault.md)
+- [My Pill Box](./documentation/my-pill-box.md)
+- [Prescription Search](./documentation/frontend-search.md)
+
+## Store Management
+
+Review pending uploads on the admin desk, approve or reject orders, and configure email alerts.
+
+- [Order Management](./documentation/admin-order-management.md)
+- [Prescription Statuses](./documentation/prescription-statuses.md)
+- [Email Notifications](./documentation/email-notifications.md)
+- [FAQ & Troubleshooting](./documentation/faq.md)
+
+## Support
+
+- [FAQ & Troubleshooting](./documentation/faq.md)
+- [Webkul Support Portal](https://webkul.uvdesk.com/en/customer/create-ticket/)
+- [About](https://wpdoc.webkul.com/medical-prescription/about.html)
+- [Contact](https://wpdoc.webkul.com/medical-prescription/contact.html)
+- [Privacy](https://wpdoc.webkul.com/medical-prescription/privacy.html)
 
 ---
 
@@ -65,8 +74,6 @@ Canonical site: https://wpdoc.webkul.com/medical-prescription/
 **Medical Prescription Attachment for WooCommerce** lets you run your WooCommerce store like a real pharmacy. It stops customers from buying prescription‑only medicines until they upload a valid doctor's prescription, and it gives your team a simple review desk to **approve or reject** each upload before the order moves forward.
 
 You decide which products need a prescription — a single product, or every product inside chosen categories. Customers see a clear "prescription required" label on those items and are prompted to attach their document at the point of purchase. Nothing ships until an admin has verified the paperwork.
-
-> This documentation covers plugin **version 1.3.x**, including the newer **OCR & AI reader**, **My Pill Box** organizer, and **frontend prescription search** features.
 
 ---
 
@@ -105,8 +112,8 @@ You decide which products need a prescription — a single product, or every pro
 
 Our [**live demo store**](https://medical-prescription-for-woocommerce.wcdemo.webkul.com/) is a working online pharmacy. Browse the **Prescription Medicines** category to see gated products, add one to your cart, and watch the upload box appear at checkout.
 
-- 🔗 **Live Demo:** <https://medical-prescription-for-woocommerce.wcdemo.webkul.com/>
-- 🛒 **Buy Now:** [CodeCanyon](https://codecanyon.net/item/medical-prescription-attachment-plugin-for-woocommerce/24649311)
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg> **Live Demo:** <https://medical-prescription-for-woocommerce.wcdemo.webkul.com/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg> **Buy Now:** [CodeCanyon](https://codecanyon.net/item/medical-prescription-attachment-plugin-for-woocommerce/24649311)
 
 ---
 
@@ -114,9 +121,9 @@ Our [**live demo store**](https://medical-prescription-for-woocommerce.wcdemo.we
 
 Have a question or run into an issue? Raise a ticket and our team will help.
 
-- 🎟 **Support Portal:** <https://webkul.uvdesk.com/>
-- 📧 **Email:** [support@webkul.com](mailto:support@webkul.com)
-- 🎫 **Ticket:** <https://webkul.com/ticket/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg> **Support Portal:** <https://webkul.uvdesk.com/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> **Email:** [support@webkul.com](mailto:support@webkul.com)
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg> **Ticket:** <https://webkul.com/ticket/>
 
 ---
 
@@ -161,7 +168,7 @@ See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/d
 
 ---
 
-## OCR &amp; AI reading *(v1.3.x)*
+## OCR &amp; AI reading
 
 - **On‑device OCR** — extracts text from uploaded prescriptions in the browser using Tesseract, with configurable languages and a confidence threshold.
 - **AI fallback (Gemini Vision)** — when OCR is weak (blank, low confidence, or handwriting), the image is escalated to Google Gemini to read it and return structured details.
@@ -171,7 +178,7 @@ See [OCR & AI](https://wpdoc.webkul.com/medical-prescription/documentation/confi
 
 ---
 
-## Optional storefront features *(v1.3.x)*
+## Optional storefront features
 
 - **My Pill Box** — customers create named "family health folders" of medicines and re‑order them in one click.
 - **Prescription search** — shoppers upload a prescription and the product listing is filtered to the medicines it mentions.
@@ -198,11 +205,13 @@ See [Order Management](https://wpdoc.webkul.com/medical-prescription/documentati
 | WordPress | 6.7 – 6.9 |
 | WooCommerce | 10.0 – 10.7 |
 | PHP | 7.4 – 8.3 |
-| HPOS (High‑Performance Order Storage) | ✅ Yes |
-| Cart & Checkout **Blocks** | ✅ Yes |
-| Classic Cart & Checkout | ✅ Yes |
+| HPOS (High‑Performance Order Storage) | Yes |
+| Cart & Checkout **Blocks** | Yes |
+| Classic Cart & Checkout | Yes |
 
-> Compatible with standard WooCommerce themes. The live demo runs on the Voguish theme.
+::: info Theme Compatibility
+Compatible with standard WooCommerce themes. The live demo runs on the Voguish theme.
+:::
 
 ---
 
@@ -211,6 +220,8 @@ See [Order Management](https://wpdoc.webkul.com/medical-prescription/documentati
 # Installation
 
 Get the plugin installed, activated, and switched on in a few minutes.
+
+<a class="doc-image-link" href="./assets/installation-plugins-list.webp"><img src="./assets/installation-plugins-list.webp" alt="Medical Prescription Attachment for WooCommerce active in WordPress Plugins list" /></a>
 
 ---
 
@@ -224,7 +235,9 @@ Before you begin, make sure your store meets these minimums:
 | WooCommerce | 10.0 or newer (installed &amp; active) |
 | PHP | 7.4 or newer (8.x recommended) |
 
+::: warning WooCommerce Dependency
 WooCommerce **must be installed and active** first — the plugin lists it as a required plugin and will not run without it.
+:::
 
 ---
 
@@ -234,6 +247,8 @@ WooCommerce **must be installed and active** first — the plugin lists it as a 
 2. In WordPress, go to **Plugins → Add New → Upload Plugin**.
 3. Choose the `medical-prescription-for-woocommerce.zip` file and click **Install Now**.
 4. Click **Activate Plugin**.
+
+---
 
 ## Install manually (FTP)
 
@@ -247,11 +262,13 @@ WooCommerce **must be installed and active** first — the plugin lists it as a 
 
 After activation:
 
-1. **Open the configuration.** Go to the plugin's **Configuration** screen (under the WooCommerce Prescription menu, at `admin.php?page=wkwc-pa-products&tab=wkwc-pa-configuration`).
+1. **Open the configuration.** Navigate to **WooCommerce Prescription → Configuration** (`admin.php?page=wkwc-pa-products&tab=wkwc-pa-configuration`).
 2. **Enable the module.** Turn on **Enable Medical Prescription Attachment** on the **General** tab. Nothing appears on the storefront until this master switch is on. See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
 3. **Choose what needs a prescription.** Either mark individual products or select **Allowed Categories**. See [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html).
 4. **Pick where the upload box appears.** Set the display positions for the product, cart, checkout, and order pages. See [Labels & Display](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-labels-display.html).
 5. **Turn on emails (optional).** Enable admin and customer notifications on the **Notifications** tab. See [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html).
+
+<a class="doc-image-link" href="./assets/admin-config-general-master-switch.webp"><img src="./assets/admin-config-general-master-switch.webp" alt="Enable Medical Prescription Attachment master switch on the General Configuration tab" /></a>
 
 ---
 
@@ -261,7 +278,9 @@ After activation:
 2. Confirm the **Prescription Required** label shows.
 3. Add it to the cart and go to checkout — the **Attach Prescription** box should appear, and **Place Order** should be blocked until you attach a file.
 
-If the label or box doesn't appear, re‑check that the **master toggle is on**, the product/category is gated, and a **display position** is selected for that page.
+::: tip Label or upload box not appearing?
+Re‑check that the **master toggle is on**, the product/category is gated, and a **display position** is selected for that page.
+:::
 
 ---
 
@@ -280,6 +299,8 @@ If a *My Account* tab (My Prescriptions, My Pill Box) ever 404s right after an u
 # How It Works
 
 A quick tour of the end‑to‑end flow, from a gated product to a fulfilled order.
+
+<a class="doc-image-link" href="./assets/checkout-page.webp"><img src="./assets/checkout-page.webp" alt="End-to-end checkout flow showing prescription-gated product and Attach Prescription card" /></a>
 
 ---
 
@@ -306,7 +327,7 @@ flowchart TD
 ### 1. You decide what needs a prescription
 Mark individual products, or select whole categories, as *prescription required*. Gated products show a customizable label on the storefront.
 
-➡ [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html)
+See [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html).
 
 ### 2. The customer shops normally
 Freely purchasable items (masks, vitamins, devices) behave like any WooCommerce product. Gated items display the **Prescription Required** label wherever you've placed it.
@@ -314,24 +335,24 @@ Freely purchasable items (masks, vitamins, devices) behave like any WooCommerce 
 ### 3. The customer attaches a prescription
 When a gated item is in the cart, an **Attach Prescription** box appears at the position you chose (product, cart, checkout, or order page). The customer drags in a file — JPG, PNG, PDF, or DOC/DOCX.
 
-➡ [Uploading a Prescription](https://wpdoc.webkul.com/medical-prescription/documentation/customer-upload-flow.html)
+See [Uploading a Prescription](https://wpdoc.webkul.com/medical-prescription/documentation/customer-upload-flow.html).
 
 ### 4. Checkout is enforced
 The order **cannot be placed** until a file is attached. The customer sees a reminder: *"Kindly upload the medical prescription first in order to place an order."*
 
 If you've enabled **Attach Later**, logged‑in customers can skip this and upload from **My Account** afterwards; the order is held with an *Attachment Pending* status.
 
-➡ [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html)
+See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html).
 
 ### 5. Your team reviews it
 Every prescription order appears on the admin **Orders** review desk. Staff open the upload, read it (optionally with OCR/AI assistance), and set it to **Approved** or **Rejected**.
 
-➡ [Order Management](https://wpdoc.webkul.com/medical-prescription/documentation/admin-order-management.html)
+See [Order Management](https://wpdoc.webkul.com/medical-prescription/documentation/admin-order-management.html).
 
 ### 6. Everyone is notified
 Depending on your settings, the customer and admin receive emails, and each status change is logged as an order note.
 
-➡ [Email Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/email-notifications.html)
+See [Email Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/email-notifications.html).
 
 ### 7. Rejections can be retried
 If a prescription is rejected and **Re‑upload if rejected** is enabled, the customer can submit a fresh file, returning the order to *Pending* for another review.
@@ -367,9 +388,30 @@ Full details in [Prescription Statuses](https://wpdoc.webkul.com/medical-prescri
 
 # General Settings
 
-The **General** tab holds the master switch and the core rules for how prescriptions are collected. Find it on the plugin's **Configuration** screen (**WooCommerce Prescription → Configuration → General**).
+The **General** tab holds the master switch and the core rules for how prescriptions are collected. Configure it from:
 
-> All storefront behaviour depends on the master toggle below. If prescriptions aren't showing anywhere, check this first.
+<a class="doc-image-link" href="./assets/admin-config-general.webp"><img src="./assets/admin-config-general.webp" alt="WooCommerce Prescription General configuration settings screen" /></a>
+
+**WooCommerce Prescription → Configuration → General**
+
+::: info Master Switch
+All storefront behaviour depends on the **Enable Medical Prescription Attachment** toggle below. If prescriptions aren't showing anywhere, check this first.
+:::
+
+---
+
+## General Settings Summary
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| **Enable Medical Prescription Attachment** | Off | Master on/off switch for labels, upload boxes, and enforcement |
+| **Allowed Categories** | Empty | Categories whose products automatically require a prescription |
+| **Enable Multiple Files Upload** | Enabled | Allow more than one file per prescription |
+| **Number of Files Allowed** | `1` | Maximum files per upload (`1–10`) when multiple files are enabled |
+| **Allowed Prescription File Formats** | All selected | Accepted types (`.jpg`/`.jpeg`, `.png`, `.pdf`, `.doc`/`.docx`), max **10 MB** each |
+| **Enable Attach Later (Logged‑in Customers)** | Off | Let logged‑in shoppers order now and upload later from My Account |
+| **Enable Re‑Upload If Rejected** | Off | Let customers submit a new file after an admin rejection |
+| **Enable Order Notes on Status Change** | Off | Log every prescription status change as a WooCommerce order note |
 
 ---
 
@@ -378,7 +420,7 @@ The **General** tab holds the master switch and the core rules for how prescript
 ### Enable Medical Prescription Attachment
 The master on/off switch for the entire module. When off, no labels, upload boxes, or enforcement appear on the storefront.
 
-> **Default:** Off — turn this on after installation.
+- **Default:** Off — turn this on after installation.
 
 ---
 
@@ -394,12 +436,12 @@ Leaving this empty does **not** gate every product. With no categories selected,
 ### Enable Multiple Files Upload
 Allow customers to attach **more than one file** as a single prescription (for example, a multi‑page script).
 
-> **Default:** Enabled.
+- **Default:** Enabled.
 
 ### Number of Files Allowed
 The maximum number of files a customer may upload when *Multiple Files Upload* is on. Accepts **1–10**.
 
-> **Default:** 1. Only applies when *Multiple Files Upload* is enabled.
+- **Default:** `1`. Only applies when *Multiple Files Upload* is enabled.
 
 ---
 
@@ -413,26 +455,30 @@ Choose which file types customers may submit. Only the selected formats appear i
 | PDF | `.pdf` |
 | Document | `.doc`, `.docx` |
 
-> At least one format must stay selected. **Default:** all formats allowed. Maximum file size is **10 MB** per file.
+::: info Format & File Size Rules
+At least one format must stay selected. **Default:** all formats allowed. Maximum file size is **10 MB** per file.
+:::
 
 ---
 
 ### Enable Attach Later (Logged‑in Customers)
 Let **logged‑in** customers place a gated order *without* uploading first, then attach the prescription afterwards from **My Account**. The order is held with an *Attachment Pending* status until they do.
 
-> **Default:** Off. See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html).
+- **Default:** Off. See [Attach Later & Re‑Upload](https://wpdoc.webkul.com/medical-prescription/documentation/attach-later-reupload.html).
 
 ### Enable Re‑Upload If Rejected
 When a prescription is rejected by an admin, allow the customer to submit a **new** file instead of being stuck.
 
-> **Default:** Off.
+- **Default:** Off.
 
 ---
 
 ### Enable Order Notes on Status Change
 Add a WooCommerce **order note** every time a prescription's status changes (uploaded, approved, rejected). This gives you a full audit trail on the order.
 
-> **Default:** Off. Recommended on for compliance/record‑keeping.
+::: tip Recommended for Compliance
+**Default:** Off. Enable this for compliance and record‑keeping so every status transition is timestamped in the order activity panel.
+:::
 
 ---
 
@@ -454,13 +500,17 @@ Then set where things appear in [Labels & Display](https://wpdoc.webkul.com/medi
 
 # Labels &amp; Display
 
-The **Labels & Display** tab controls the storefront label on gated products and **where** the prescription box appears across the shop, product, cart, checkout, and order pages.
+The **Labels & Display** tab controls the storefront label on gated products and **where** the prescription box appears across the shop, product, cart, checkout, and order pages. Configure it from:
 
-<a class="doc-image-link" href="./assets/product-prescription-required.webp"><img src="./assets/product-prescription-required.webp" alt="Prescription Required label on a single product page" /></a>
+<a class="doc-image-link" href="./assets/admin-config-labels-display.webp"><img src="./assets/admin-config-labels-display.webp" alt="WooCommerce Prescription Labels and Display configuration screen" /></a>
+
+**WooCommerce Prescription → Configuration → Labels & Display**
 
 ---
 
 ## The label
+
+<a class="doc-image-link" href="./assets/product-prescription-required.webp"><img src="./assets/product-prescription-required.webp" alt="Prescription Required label on a single product page" /></a>
 
 ### Product Page Label
 The text shown on prescription‑required products (for example, *"Prescription Required"* or *"Prescription required — please attach a valid doctor's prescription…"*). Leave meaningful and short.
@@ -564,7 +614,22 @@ The **Cart Page** and **Checkout Page** position options target WooCommerce's **
 
 # Notifications
 
-The **Notifications** tab controls the automatic emails sent when a prescription is uploaded or approved. These toggles work together with the plugin's WooCommerce email templates — see [Email Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/email-notifications.html) for the full list and how to customize each email.
+The **Notifications** tab controls the automatic emails sent when a prescription is uploaded or approved. Configure it from:
+
+<a class="doc-image-link" href="./assets/admin-config-notifications.webp"><img src="./assets/admin-config-notifications.webp" alt="WooCommerce Prescription Notifications configuration tab" /></a>
+
+**WooCommerce Prescription → Configuration → Notifications**
+
+These toggles work together with the plugin's WooCommerce email templates — see [Email Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/email-notifications.html) for the full list and how to customize each email.
+
+---
+
+## Notification Settings Summary
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| **Enable Admin Email Notifications** | Off | Email the store admin when a customer uploads a prescription on an order |
+| **Enable Customer Email Notifications** | Off | Email the customer on prescription order confirmation and status updates |
 
 ---
 
@@ -573,12 +638,12 @@ The **Notifications** tab controls the automatic emails sent when a prescription
 ### Enable Admin Email Notifications
 Send an email to the store admin whenever a customer **uploads a prescription** on an order. Use this so your review team knows a new prescription is waiting.
 
-> **Default:** Off. Sends the *"New Order with Prescription Attached"* email to the admin address.
+- **Default:** Off. Sends the *"New Order with Prescription Attached"* email to the admin address.
 
 ### Enable Customer Email Notifications
 Send an email to the **customer** when the admin **approves** their prescription (and for order confirmation of a prescription order). Keeps buyers informed that their order can now proceed.
 
-> **Default:** Off. Sends the customer‑facing prescription status / order emails.
+- **Default:** Off. Sends the customer‑facing prescription status / order emails.
 
 ---
 
@@ -610,7 +675,13 @@ Prescription emails rely on your WordPress mail setup. If emails aren't arriving
 
 # OCR &amp; AI
 
-*(Version 1.3.x)* The **OCR & AI** tab turns on automatic **text recognition** for uploaded prescriptions, so your review team can read the doctor, date, patient, and prescribed medicines without deciphering every scan by hand. For difficult or handwritten prescriptions, an optional **AI fallback** escalates the image to Google Gemini.
+The **OCR & AI** tab turns on automatic **text recognition** for uploaded prescriptions, so your review team can read the doctor, date, patient, and prescribed medicines without deciphering every scan by hand. Configure it from:
+
+<a class="doc-image-link" href="./assets/admin-config-ocr-ai.webp"><img src="./assets/admin-config-ocr-ai.webp" alt="WooCommerce Prescription OCR and AI configuration tab" /></a>
+
+**WooCommerce Prescription → Configuration → OCR & AI**
+
+For difficult or handwritten prescriptions, an optional **AI fallback** escalates the image to Google Gemini.
 
 ::: tip Optional feature
 OCR and AI are **completely optional**. The plugin works fully without them — they exist to speed up and assist manual review, not replace it. A human still approves or rejects every prescription.
@@ -627,22 +698,35 @@ OCR and AI are **completely optional**. The plugin works fully without them — 
 
 ---
 
+## OCR &amp; AI Settings Summary
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| **Enable AI OCR Analysis Workspace** | Off | Show extracted text and detected medicines inside the prescription viewer |
+| **OCR Languages** | `eng` | Tesseract language code(s) joined with `+` (e.g. `eng+hin`) |
+| **OCR Confidence Threshold** | `60` | Score (`0–100`) below which results are flagged / escalated to AI fallback |
+| **Enable AI Fallback (Gemini Vision)** | Off | Send weak or handwritten OCR scans to Google Gemini |
+| **Gemini API Key** | — | Server-side Google AI Studio key (never sent to the browser) |
+| **AI Model** | `gemini-2.0-flash` | Gemini model ID used for fallback extraction |
+
+---
+
 ## Settings
 
 ### Enable AI OCR Analysis Workspace
 Turns on the AI‑powered OCR workspace inside the prescription viewer, where extracted text and detected medicines are shown for each upload.
 
-> **Default:** Off.
+- **Default:** Off.
 
 ### OCR Languages
 The Tesseract language code(s) used for recognition, joined with `+`. For example `eng` for English, or `eng+hin` for English and Hindi. The matching language data must be available to the OCR engine.
 
-> **Default:** `eng`.
+- **Default:** `eng`.
 
 ### OCR Confidence Threshold
 A score from **0–100**. Results below this overall confidence are flagged for manual review (and, if enabled, trigger the AI fallback). Lower values trust the OCR more; higher values demand cleaner scans.
 
-> **Default:** `60`.
+- **Default:** `60`.
 
 ---
 
@@ -651,15 +735,19 @@ A score from **0–100**. Results below this overall confidence are flagged for 
 ### Enable AI Fallback (Gemini Vision)
 When on‑device OCR is weak, send the prescription image to **Google Gemini** to read handwriting and extract structured details. The image leaves your server **only** in that case.
 
-> **Default:** Off. Requires a Gemini API key.
+- **Default:** Off. Requires a Gemini API key.
 
 ### Gemini API Key
-Your Google AI Studio (Gemini) API key. A **free tier** is available at [aistudio.google.com](https://aistudio.google.com). The key is stored server‑side and is **never** sent to the browser — the settings field shows a masked "saved" placeholder once set, and you leave it blank to keep the existing key.
+Your Google AI Studio (Gemini) API key. A **free tier** is available at [aistudio.google.com](https://aistudio.google.com).
+
+::: info Server-Side Key Storage
+The key is stored server‑side and is **never** sent to the browser — the settings field shows a masked "saved" placeholder once set, and you leave it blank to keep the existing key.
+:::
 
 ### AI Model
 The Gemini model id used to read prescriptions. Change only if your key targets a different model.
 
-> **Default:** `gemini-2.0-flash`.
+- **Default:** `gemini-2.0-flash`.
 
 ---
 
@@ -674,6 +762,8 @@ The AI returns structured JSON for the viewer, including:
 - A **confidence** score and an **illegible** flag when the image can't be read reliably
 
 The prompt instructs the model to extract **only what is visibly written** and never to invent drug names — anything uncertain is left blank and flagged, so review stays trustworthy.
+
+<a class="doc-image-link" href="./assets/admin-prescription-viewer.webp"><img src="./assets/admin-prescription-viewer.webp" alt="Prescription Viewer showing OCR extracted doctor, date, patient, and matched in-stock medicines" /></a>
 
 ---
 
@@ -693,7 +783,23 @@ OCR and AI output is a **reading aid**. Always confirm the prescription visually
 
 # Optional Features
 
-*(Version 1.3.x)* The **Features** tab enables two extra storefront tools that go beyond basic prescription collection: the **My Pill Box** organizer and the **frontend prescription search**. Both are off by default.
+The **Features** tab enables two extra storefront tools that go beyond basic prescription collection: the **My Pill Box** organizer and the **frontend prescription search**. Configure it from:
+
+<a class="doc-image-link" href="./assets/admin-config-features.webp"><img src="./assets/admin-config-features.webp" alt="WooCommerce Prescription Optional Features configuration tab" /></a>
+
+**WooCommerce Prescription → Configuration → Features**
+
+Both tools are off by default.
+
+---
+
+## Optional Features Summary
+
+| Setting | Default | Purpose |
+| --- | --- | --- |
+| **Enable Chronic Disease Pill Organizer (My Pill Box)** | Off | Add a **My Pill Box** tab in *My Account* for saved medicine folders |
+| **Enable Frontend Prescription Search Engine** | Off | Add a storefront prescription image upload filter for matching medicines |
+| **Search Layout Display Location** | Shop & Product Category Pages | Choose whether the search block appears on shop/category pages or the cart |
 
 ---
 
@@ -702,14 +808,14 @@ OCR and AI output is a **reading aid**. Always confirm the prescription visually
 ### Enable Chronic Disease Pill Organizer (My Pill Box)
 Adds a **My Pill Box** area to *My Account* where customers create custom "family health folders" — named groups of medicines they can re‑order in one click. Ideal for repeat and chronic‑disease purchases.
 
-> **Default:** Off. Full guide: [My Pill Box](https://wpdoc.webkul.com/medical-prescription/documentation/my-pill-box.html).
+- **Default:** Off. Full guide: [My Pill Box](https://wpdoc.webkul.com/medical-prescription/documentation/my-pill-box.html).
 
 ---
 
 ### Enable Frontend Prescription Search Engine
 Turns on a quick prescription‑scanning block on the storefront. A shopper uploads a prescription image and the product listing is filtered to the medicines the prescription mentions.
 
-> **Default:** Off. Full guide: [Prescription Search](https://wpdoc.webkul.com/medical-prescription/documentation/frontend-search.html).
+- **Default:** Off. Full guide: [Prescription Search](https://wpdoc.webkul.com/medical-prescription/documentation/frontend-search.html).
 
 ### Search Layout Display Location
 Where the search block appears for patients:
@@ -719,7 +825,7 @@ Where the search block appears for patients:
 | Display on Shop &amp; Product Category Pages | Above the product grid on shop and category archives |
 | Display Above WooCommerce Cart Table | Above the items on the cart page |
 
-> **Default:** *Display on Shop & Product Category Pages*. Only applies when the search engine is enabled.
+- **Default:** *Display on Shop & Product Category Pages*. Only applies when the search engine is enabled.
 
 ---
 
@@ -756,19 +862,23 @@ Use this when only specific products need a prescription.
 
 The product now shows the **Prescription Required** label on the storefront and triggers the attach box for gated checkout.
 
+<a class="doc-image-link" href="./assets/admin-product-edit-prescription.webp"><img src="./assets/admin-product-edit-prescription.webp" alt="Product edit screen showing Prescription required checkbox and prescription guidance editor" /></a>
+
 ---
 
 ## Option 2 — Gate a whole category
 
 Use this when every product in a category is prescription‑only (e.g. *Prescription Medicines*, *Antibiotics*, *Insulin*).
 
-1. Go to the plugin's **Configuration → General** tab.
+1. Go to **WooCommerce Prescription → Configuration → General**.
 2. In **Allowed Categories**, select one or more categories.
 3. **Save Changes**.
 
+<a class="doc-image-link" href="./assets/admin-config-allowed-categories.webp"><img src="./assets/admin-config-allowed-categories.webp" alt="Allowed Categories setting highlighted on the General configuration tab" /></a>
+
 Every product in those categories is treated as prescription‑required. The rule is applied as each product is saved, so newly added products in a gated category are covered automatically.
 
-➡ See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
+See [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html).
 
 ::: warning Empty ≠ all
 Leaving **Allowed Categories** empty does **not** gate all products. With no categories chosen, only products you've individually marked as *Prescription required* are gated.
@@ -805,7 +915,9 @@ In the demo pharmacy, antibiotics, inhalers, insulin, and blood thinners are gat
 2. Confirm the **Prescription Required** label appears (per your [Labels & Display](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-labels-display.html) positions).
 3. Add it to the cart and go to checkout — the **Attach Prescription** box should appear and block **Place Order** until a file is attached.
 
-If the label doesn't appear, check: the **master toggle** is on, the product is marked or in a gated category, and a **display position** is set for that page.
+::: tip Label not appearing?
+Check that the **master toggle** is on, the product is marked or in a gated category, and a **display position** is set for that page.
+:::
 
 ---
 
@@ -836,6 +948,8 @@ When a gated item is in the cart, the **Attach Prescription** box appears at the
 - **Size limit** — up to **10 MB** per file.
 - **Multiple files** — if enabled, the customer can add several files up to your limit, each with a preview and a remove button.
 
+<a class="doc-image-link" href="./assets/cart-page.webp"><img src="./assets/cart-page.webp" alt="Attach Prescription card on the cart page" /></a>
+
 <a class="doc-image-link" href="./assets/checkout-page.webp"><img src="./assets/checkout-page.webp" alt="Attach Prescription card on the checkout page with enforcement notice" /></a>
 
 ---
@@ -844,7 +958,9 @@ When a gated item is in the cart, the **Attach Prescription** box appears at the
 
 If a gated item is in the order and no file is attached, the customer **cannot** place the order. They see a clear prompt:
 
-> *"Kindly upload the medical prescription first in order to place an order."*
+::: warning Checkout Enforcement Prompt
+*"Kindly upload the medical prescription first in order to place an order."*
+:::
 
 Once a valid file is attached, **Place Order** unlocks and the order is submitted with a prescription status of **Pending**, ready for your team to review.
 
@@ -887,6 +1003,8 @@ If you've enabled **Attach Later** for logged‑in customers, they can place the
 
 Two settings make the prescription flow friendlier for customers: letting them **upload after** placing the order, and letting them **try again** if an upload is rejected. Both are enabled on the [General Settings](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html) tab.
 
+<a class="doc-image-link" href="./assets/checkout-attach-later.webp"><img src="./assets/checkout-attach-later.webp" alt="Checkout Attach Prescription card showing the Attach Later checkbox for logged-in customers" /></a>
+
 ---
 
 ## Attach Later
@@ -899,6 +1017,8 @@ Two settings make the prescription flow friendlier for customers: letting them *
 2. The order is placed and held with the **Attachment Pending** status (the order is set to *on‑hold*).
 3. The customer returns to **My Account → My Prescriptions** (or the order's view page) and uploads the file when they have it.
 4. The prescription moves to **Pending**, and your team reviews it as normal.
+
+<a class="doc-image-link" href="./assets/order-attachment-pending-upload.webp"><img src="./assets/order-attachment-pending-upload.webp" alt="Order view page in My Account with Attachment Pending status and prescription upload box" /></a>
 
 ### When to use it
 
@@ -955,7 +1075,7 @@ Both options are optional and independent — enable whichever fits your store. 
 
 The plugin adds customer‑facing areas to **My Account** so shoppers can track everything they've submitted and manage prescriptions after ordering.
 
-<a class="doc-image-link" href="./assets/my-account-login.webp"><img src="./assets/my-account-login.webp" alt="WooCommerce My Account area" /></a>
+<a class="doc-image-link" href="./assets/my-account-prescriptions-vault.webp"><img src="./assets/my-account-prescriptions-vault.webp" alt="My Prescriptions Vault in WooCommerce My Account showing Pending and Rejected prescription cards" /></a>
 
 ---
 
@@ -968,6 +1088,8 @@ Depending on which features you've enabled, the plugin adds these tabs to the Wo
 | **My Prescriptions** | `my-prescriptions` | The prescription vault — history and status of every prescription the customer has uploaded. |
 | **Medical Records** | `wkwc-medical-records` | A medical‑records area for the customer's documents. |
 | **My Pill Box** | `my-pill-box` | Family health folders for one‑click re‑ordering *(only when the [Pill Box feature](https://wpdoc.webkul.com/medical-prescription/documentation/my-pill-box.html) is enabled)*. |
+
+<a class="doc-image-link" href="./assets/my-account-medical-records.webp"><img src="./assets/my-account-medical-records.webp" alt="My Health and Medical Records tab in WooCommerce My Account with download and fast re-order actions" /></a>
 
 ---
 
@@ -1004,7 +1126,9 @@ Right after installing or updating, go to **Settings → Permalinks** and click 
 
 # My Pill Box
 
-*(Version 1.3.x)* **My Pill Box** — also called the *Chronic Disease Pill Organizer* — lets customers save named groups of medicines ("family health folders") and re‑order them in a single click. It's ideal for repeat and long‑term medication.
+**My Pill Box** — also called the *Chronic Disease Pill Organizer* — lets customers save named groups of medicines ("family health folders") and re‑order them in a single click. It's ideal for repeat and long‑term medication.
+
+<a class="doc-image-link" href="./assets/my-account-pill-box.webp"><img src="./assets/my-account-pill-box.webp" alt="My Pill Box in WooCommerce My Account showing folder creation and saved medicine folders with 1-Click Buy" /></a>
 
 Enable it on the [Optional Features](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-features.html) tab (**Enable Chronic Disease Pill Organizer**). Once on, a **My Pill Box** tab appears under **My Account**.
 
@@ -1058,7 +1182,9 @@ Pill Box is a convenience layer on top of normal shopping. If any medicine in a 
 
 # Prescription Search
 
-*(Version 1.3.x)* The **frontend prescription search** lets a shopper upload a prescription image on the storefront and instantly **filter the product listing** down to the medicines their prescription mentions — so they can find and buy exactly what the doctor prescribed.
+The **frontend prescription search** lets a shopper upload a prescription image on the storefront and instantly **filter the product listing** down to the medicines their prescription mentions — so they can find and buy exactly what the doctor prescribed.
+
+<a class="doc-image-link" href="./assets/frontend-prescription-search.webp"><img src="./assets/frontend-prescription-search.webp" alt="Frontend prescription search block above the WooCommerce shop product grid" /></a>
 
 Enable it on the [Optional Features](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-features.html) tab (**Enable Frontend Prescription Search Engine**) and choose where it appears.
 
@@ -1119,7 +1245,7 @@ Because recognition runs on a photo of a prescription, results depend on image q
 
 The admin side of the plugin is a **review desk**: a screen listing every prescription order, and a viewer for reading each upload and deciding **Approve** or **Reject**.
 
-> The screens below live in your **WordPress admin**. This guide describes them in detail; screenshots are storefront‑only in this documentation.
+<a class="doc-image-link" href="./assets/admin-orders-review-desk.webp"><img src="./assets/admin-orders-review-desk.webp" alt="WooCommerce Prescription Orders review desk in WordPress admin" /></a>
 
 ---
 
@@ -1162,6 +1288,8 @@ You can **filter** the list by order status and by prescription status (e.g. sho
 
 Your decision updates the order's prescription status immediately.
 
+<a class="doc-image-link" href="./assets/admin-prescription-viewer.webp"><img src="./assets/admin-prescription-viewer.webp" alt="Admin Prescription Viewer modal with prescription preview, AI extracted details, and Approve/Reject actions" /></a>
+
 ---
 
 ## Approving &amp; rejecting
@@ -1183,11 +1311,15 @@ When **Enable Order Notes on Status Change** is on (see [General Settings](https
 
 These notes appear in the order's activity panel, giving you a timestamped record of who changed what — useful for compliance and dispute resolution.
 
+<a class="doc-image-link" href="./assets/admin-order-detail-prescription-panel.webp"><img src="./assets/admin-order-detail-prescription-panel.webp" alt="WooCommerce order edit screen showing Attached Medical Prescription panel and Order notes audit trail" /></a>
+
 ---
 
 ## Product gating from the admin
 
 On the **Prescription Products** tab you can see which products require a prescription and **bulk enable or disable** the requirement, without editing each product one by one. To gate by category instead, use **Allowed Categories** on the [General](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-general.html) tab. Full guidance in [Product & Category Setup](https://wpdoc.webkul.com/medical-prescription/documentation/product-setup.html).
+
+<a class="doc-image-link" href="./assets/admin-prescription-products-list.webp"><img src="./assets/admin-prescription-products-list.webp" alt="WooCommerce Prescription Products list showing gated products and bulk actions" /></a>
 
 ---
 
@@ -1207,6 +1339,8 @@ On the **Prescription Products** tab you can see which products require a prescr
 
 Every gated order carries a **prescription status** that's separate from the WooCommerce order status. It tells you exactly where the order sits in the review process.
 
+<a class="doc-image-link" href="./assets/admin-order-detail-prescription-panel.webp"><img src="./assets/admin-order-detail-prescription-panel.webp" alt="Prescription status selector and audit trail on a WooCommerce order" /></a>
+
 ---
 
 ## The four statuses
@@ -1224,9 +1358,10 @@ Every gated order carries a **prescription status** that's separate from the Woo
 
 ```mermaid
 stateDiagram-v2
-    [*] --> AttachmentPending: Attach Later
+    state "Attachment Pending" as AttachmentPending
+    [*] --> AttachmentPending: Attach Later (logged-in)
     [*] --> Pending: Uploaded at checkout
-    AttachmentPending --> Pending: Customer uploads later
+    AttachmentPending --> Pending: Customer uploads from My Account
     Pending --> Approved: Admin approves
     Pending --> Rejected: Admin rejects
     Rejected --> Pending: Customer re-uploads (if enabled)
@@ -1271,7 +1406,9 @@ The **prescription status** is independent of the WooCommerce **order status** (
 | Approved | Processing → Completed |
 | Rejected | On‑hold (awaiting re‑upload) or Cancelled |
 
+::: warning Fulfilment Rule
 Use the prescription status to drive your fulfilment decision: **never ship an order whose prescription isn't Approved.**
+:::
 
 ---
 
@@ -1281,6 +1418,8 @@ Use the prescription status to drive your fulfilment decision: **never ship an o
 
 The plugin ships **three** WooCommerce emails that keep customers and your team in the loop. Turn them on with the toggles on the [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html) tab, and customize their wording under **WooCommerce → Settings → Emails**.
 
+<a class="doc-image-link" href="./assets/admin-wc-emails-list.webp"><img src="./assets/admin-wc-emails-list.webp" alt="WooCommerce Emails settings showing the three prescription email templates" /></a>
+
 ---
 
 ## The three emails
@@ -1288,7 +1427,7 @@ The plugin ships **three** WooCommerce emails that keep customers and your team 
 ### 1. New Order with Prescription Attached → *Admin*
 Alerts your store that a gated order has been placed, so a reviewer can pick it up.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Store admin address |
 | **Trigger** | A prescription order is placed |
@@ -1299,7 +1438,7 @@ Alerts your store that a gated order has been placed, so a reviewer can pick it 
 ### 2. Processing Prescription Attached Order → *Customer*
 Confirms to the buyer that their prescription order was received.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Customer (billing email) |
 | **Trigger** | A prescription order is placed |
@@ -1310,7 +1449,7 @@ Confirms to the buyer that their prescription order was received.
 ### 3. Medical Prescription Attachment Notification → *Customer*
 Tells the customer when their prescription's **status changes** — most importantly, when it's **approved**.
 
-| | |
+| Property | Details |
 | --- | --- |
 | **Recipient** | Customer |
 | **Trigger** | Admin changes the prescription status |
@@ -1318,13 +1457,15 @@ Tells the customer when their prescription's **status changes** — most importa
 | **Default subject** | *Medical Prescription Status* |
 | **Default heading** | *Medical Prescription Attachment Notification* |
 
-> Each email is sent **once** per event (the plugin marks the order to avoid duplicates).
+::: info Duplicate Email Prevention
+Each email is sent **once** per event (the plugin marks the order to avoid duplicates).
+:::
 
 ---
 
 ## Turning them on
 
-1. Go to the plugin's **Configuration → [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html)** tab.
+1. Go to **WooCommerce Prescription → Configuration → [Notifications](https://wpdoc.webkul.com/medical-prescription/documentation/configuration-notifications.html)**.
 2. Enable **Admin Email Notifications** and/or **Customer Email Notifications**.
 3. Save.
 
@@ -1339,6 +1480,8 @@ All three appear under **WooCommerce → Settings → Emails**, alongside WooCom
 - **Additional content**
 
 They use WooCommerce's standard email template, so they automatically match the header, footer, and colors you've set for all store emails.
+
+<a class="doc-image-link" href="./assets/admin-wc-email-template-settings.webp"><img src="./assets/admin-wc-email-template-settings.webp" alt="WooCommerce email template settings for New Order with Prescription Attached" /></a>
 
 ---
 
@@ -1366,6 +1509,8 @@ WordPress' default mail can be unreliable. If emails don't arrive, set up a tran
 # FAQ &amp; Troubleshooting
 
 Common questions and quick fixes. If you're stuck, [raise a ticket](https://webkul.uvdesk.com/) and our team will help.
+
+<a class="doc-image-link" href="./assets/admin-config-general.webp"><img src="./assets/admin-config-general.webp" alt="WooCommerce Prescription General configuration settings for troubleshooting setup and uploads" /></a>
 
 ---
 
@@ -1447,9 +1592,9 @@ It's built for standard WooCommerce themes. If your theme heavily customizes the
 
 ## Still need help?
 
-- 🎟 **Support Portal:** <https://webkul.uvdesk.com/>
-- 📧 **Email:** [support@webkul.com](mailto:support@webkul.com)
-- 🎫 **Ticket:** <https://webkul.com/ticket/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg> **Support Portal:** <https://webkul.uvdesk.com/>
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> **Email:** [support@webkul.com](mailto:support@webkul.com)
+- <svg class="doc-inline-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg> **Ticket:** <https://webkul.com/ticket/>
 
 ---
 
@@ -1463,7 +1608,7 @@ This site is the official user documentation for the **Medical Prescription Atta
 
 Medical Prescription Attachment for WooCommerce is a WordPress plugin that turns a standard WooCommerce store into a compliant online pharmacy. It lets a store owner mark individual products, or whole categories, as requiring a doctor's prescription. Customers buying those products must attach a prescription file before checkout will complete; the order is then held until a store administrator has reviewed the upload and approved or rejected it.
 
-Around that core gate the plugin adds the workflow a real pharmacy needs: configurable upload rules (file formats, file counts, multiple uploads), an *Attach Later* flow for logged-in customers who do not have the document to hand, a re-upload path after a rejection, four prescription statuses with an order-note audit trail, and three WooCommerce emails that keep the administrator and the customer informed. Version 1.3.x adds optional OCR and AI reading of uploaded prescriptions — including a Google Gemini Vision fallback for handwriting — plus a customer-facing prescription vault, a chronic-disease pill organizer, and a frontend prescription search.
+Around that core gate the plugin adds the workflow a real pharmacy needs: configurable upload rules (file formats, file counts, multiple uploads), an *Attach Later* flow for logged-in customers who do not have the document to hand, a re-upload path after a rejection, four prescription statuses with an order-note audit trail, and three WooCommerce emails that keep the administrator and the customer informed. The plugin also includes optional OCR and AI reading of uploaded prescriptions — including a Google Gemini Vision fallback for handwriting — plus a customer-facing prescription vault, a chronic-disease pill organizer, and a frontend prescription search.
 
 The plugin is sold on [CodeCanyon](https://codecanyon.net/item/medical-prescription-attachment-plugin-for-woocommerce/24649311) and a working [live demo](https://medical-prescription-for-woocommerce.wcdemo.webkul.com/) is available, stocked with prescription-gated medicines alongside freely purchasable items so both paths can be tried.
 

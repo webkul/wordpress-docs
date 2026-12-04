@@ -28,6 +28,8 @@ When a gated item is in the cart, the **Attach Prescription** box appears at the
 - **Size limit** — up to **10 MB** per file.
 - **Multiple files** — if enabled, the customer can add several files up to your limit, each with a preview and a remove button.
 
+<a class="doc-image-link" href="./assets/cart-page.webp"><img src="./assets/cart-page.webp" alt="Attach Prescription card on the cart page" /></a>
+
 <a class="doc-image-link" href="./assets/checkout-page.webp"><img src="./assets/checkout-page.webp" alt="Attach Prescription card on the checkout page with enforcement notice" /></a>
 
 ---
@@ -36,7 +38,9 @@ When a gated item is in the cart, the **Attach Prescription** box appears at the
 
 If a gated item is in the order and no file is attached, the customer **cannot** place the order. They see a clear prompt:
 
-> *"Kindly upload the medical prescription first in order to place an order."*
+::: warning Checkout Enforcement Prompt
+*"Kindly upload the medical prescription first in order to place an order."*
+:::
 
 Once a valid file is attached, **Place Order** unlocks and the order is submitted with a prescription status of **Pending**, ready for your team to review.
 
