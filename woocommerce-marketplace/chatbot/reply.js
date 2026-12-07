@@ -1,8 +1,9 @@
+import { terms } from './search.js';
 // Commission setup has two documented scopes. Only use these instructions for
 // setup requests. Questions about refunds, coupons, calculations, etc. use search.
 const commission = /\bcom{1,2}is{1,2}ions?\b/i;
 const singleVendor = /\b(one|single|specific|individual|particular|override|overrides|different|per[ -](seller|vendor))\b/i;
-const setupWords = new Set('how i we you do does can could would should is are to in the a an for my me of on as and what about only just change changing set setting setup up configure manage managing edit add specify choose apply use want need where all every each vendors vendor sellers seller admin administrator default global storewide rate rates fees fee fixed amount percentage percent one single specific individual particular override overrides different per commission commissions'.split(' '));
+const setupWords = new Set('how i we you do does can could it find that both and would should is are to in the a an for my me of on as and what about only just change changing set setting setup up configure manage managing edit add specify choose apply use want need where all every each vendors vendor sellers seller admin administrator default global storewide rate rates fees fee fixed amount percentage percent one single specific individual particular override overrides different differently per commission commissions'.split(' '));
 // Intent-neutral filler words. Tolerated so a stray "have" or "please" cannot
 // veto an otherwise clear commission-setup question; precision is still enforced
 // below by requiring a commission token AND a setup verb.
@@ -11,9 +12,9 @@ const filler = new Set('have has had get got gotta gonna wanna like trying try t
 export function commissionScope(question, previousScope) {
   const words = question.toLowerCase().replace(commission, 'commission').match(/[a-z0-9]+/g) || [];
   if (!words.length || words.some(word => !setupWords.has(word) && !filler.has(word))) return '';
-  if (!commission.test(question) && !(previousScope && /\b(rate|default|global|all|one|override|specific|storewide|per vendor)\b/i.test(question))) return '';
+  if (!commission.test(question) && !(previousScope && /\b(rate|default|global|all|one|each|fixed|override|specific|storewide|per vendor)\b/i.test(question))) return '';
   if (!/\b(set|setting|setup|configure|manage|edit|apply|choose|change|override|where|one|specific|default|all|storewide|different)\b/i.test(question)) return '';
-  if (singleVendor.test(question)) return 'seller';
+  if (singleVendor.test(question) || /\beach (?:seller|vendor)|differently/i.test(question)) return 'seller';
   return /\b(global|all|default|storewide)\b/i.test(question) ? 'default' : 'both';
 }
 
@@ -45,8 +46,8 @@ export function productApprovalReply(intent, question, pages) {
   if (intent === 'scope' && setting) return reply([setting],[section('p','The guide describes **Allow Vendor to Publish** as a marketplace-wide setting for vendor submissions. I couldn’t verify a per-seller exception in this guide. [1]')]);
   if (intent === 'location' && setting && location) return reply([location,setting],[section('p','In WordPress Admin, go to **Marketplace → Settings → Product**. [1] Under **Vendor Product Settings**, find **Allow Vendor to Publish**. [2]')]);
   if (!setting || !location || !queue) return;
-  const direct = /\b(?:auto.?publish|publish\w*\b.{0,65}\b(?:directly|instantly|immediately|automatically|without)|automatically publish)\b/i.test(question) &&
-    !/\b(prevent|stop|disable|require|force|only after|turn off)\b/i.test(question) ||
+  const direct = /\b(?:enable|turn on) (?:automatic|auto) product approval\b/i.test(question) || /\b(?:auto.?publish|publish\w*\b.{0,65}\b(?:directly|instantly|immediately|automatically|without)|automatically publish)\b/i.test(question) &&
+    !/\b(prevent|stop|disable|require|force|cannot|can.t|must not|only after|turn off)\b/i.test(question) ||
     /\b(?:turn off|disable|remove)\s+(?:manual |admin |product )*approval\b/i.test(question);
   const blocks = direct ? [
     section('p','Vendors can publish without admin review when **Allow Vendor to Publish** is enabled. [1]'),
@@ -109,7 +110,7 @@ function sectionOverlap(queryWords, row) {
 // the store and live-demo links so a prospective buyer can act.
 const STORE_LINK = 'https://store.webkul.com/woocommerce-multivendor-marketplace.html';
 const DEMO_LINK = 'https://sandbox.wcdemo.webkul.com/?s=woocommerce-marketplace';
-const presaleCommercial = /\b(buy|buying|purchas\w*|purchse|pursh\w*|pre[\s-]?sale|pre[\s-]?sales|sales te(?:am|em)|quotation|\bquote\b|\bprice\b|pricing|\bprise\b|\bcost\b|kitne ka|kharid\w*|subscription|one[\s-]?time|one tiem|yearly|renew\w*|refund (?:policy|period)|get a refund|money[\s-]?back|premium version|hidden (?:charge|fee|cost)|transaction fees?|mon(?:th|t)ly (?:fee|charge|chrge)|feature list|included in (?:the )?(?:base|plugin|price)|limit on (?:the )?number|unlimited (?:website|site|domain|vendor|seller|sellar)s?|multiple (?:website|site|domain)s?|staging (?:website|site|environment)|transfer .*licen[cs]e|licen[cs]e .*(?:domain|website|transfer|staging)|future updates?|updates? (?:free|included)|technical support|support (?:period|expires?|included)|installation service|customization service|coding (?:knowledge|skill)|why (?:should i )?choose|schedule (?:a )?(?:demo|demonstration)|free (?:version|trial|trail)|\btrial\b|\btrail\b|\bdemo\b|sandbox|discount|discont|invoice|payment method|paypal|add[\s-]?ons?\b|better than|cheaper than|\bdokan\b|\bwcfm\b|migrat\w* from|which plugin should i|do i need to pay|budget of|buy ?now|webkul mp|how much (?:does|is|to|for|will|would|it|a))\b/i;
+const presaleCommercial = /\b(buy|buying|purchas\w*|purchse|pursh\w*|pre[\s-]?sale|pre[\s-]?sales|sales te(?:am|em)|quotation|\bquote\b|\bprice\b|pricing|\bprise\b|\bcost\b|kitne ka|kharid\w*|subscription|one[\s-]?time|one tiem|yearly|renew\w*|refund (?:policy|period)|get a refund|money[\s-]?back|premium version|hidden (?:charge|fee|cost)|transaction fees?|mon(?:th|t)ly (?:fee|charge|chrge)|feature list|included in (?:the )?(?:base|plugin|price)|limit on (?:the )?number|unlimited (?:website|site|domain|vendor|seller|sellar)s?|multiple (?:website|site|domain)s?|staging (?:website|site|environment)|transfer .*licen[cs]e|licen[cs]e .*(?:domain|website|transfer|staging)|future updates?|updates? (?:free|included)|technical support|support (?:period|expires?|included)|installation service|customization service|coding (?:knowledge|skill)|why (?:should i )?choose|schedule (?:a )?(?:demo|demonstration)|free (?:version|trial|trail)|\btrial\b|\btrail\b|\bdemo\b|sandbox|discount|discont|add[\s-]?ons?\b|better than|cheaper than|\bdokan\b|\bwcfm\b|migrat\w* from|which plugin should i|do i need to pay|budget of|buy ?now|webkul mp|how much (?:does|is|to|for|will|would|it|a))\b/i;
 const presaleSuitability = /^(?:can (?:i|we|this plugin|it)|is this (?:plugin )?(?:suitable|good|right)|does this plugin|do i need)\b[^?]*\b(build|amazon|etsy|ebay|b2b|wholesale|grocery|digital product|fashion|auction|rental|booking|enterprise|beginners?|small business(?:es)?|coding)\b/i;
 const presaleAbout = /\bwhat does (?:the|this) plugin do\b/i;
 
@@ -125,6 +126,7 @@ export function isPresale(question) {
   // purchasing" is a genuine pre-sale signal, so keep those.
   if (!/before (?:buy|purchas|i buy)/i.test(q) &&
       /(customers?|buyers?|guests?|shoppers?)\b[^?]{0,25}\b(buy|buying|purchas\w*|order|checkout|collect)/i.test(q)) return false;
+  if (/\b(?:regular|sale|product) price\b/i.test(q)) return false;
   if (/purchase code|order id|license key/i.test(q)) return false;
   if (/\bproducts?\b/i.test(q) && /\b(buy|buying|purchas\w*)\b/i.test(q)) return false;
   // "Install/configure Dokan" asks to use a competitor — out of scope, not a comparison.
@@ -178,6 +180,88 @@ export function guideReply(question, rows, corpus = rows) {
   const definition = /^(what (is|are)|define)\b/i.test(question);
   let best = rows[0];
   const hasSteps = row => row.blocks?.some(b => b.type === 'ol');
+  const queryTerms = new Set(terms(question));
+  // Match the requested operation and its object in the heading before a generic
+  // workflow on a neighboring page can displace it. Build wizard steps from the guide.
+  const creation = question.match(/^how (?:can|do|does) (?:a |an |the )?(vendor|seller|admin|administrator)s? (?:add|create) (?:a |an )?(?:new )?([a-z ]+?)[?.!]*$/i);
+  if (creation) {
+    const actor = /admin/i.test(creation[1]) ? /\b(?:admin|administrator)s?\b/i : /\b(?:vendor|seller)s?\b/i;
+    const object = terms(creation[2]).filter(word => word !== 'account');
+    const procedure = rows.find(row => actor.test(row.text) && /\b(?:add(?:ing)?|creat(?:e|ing))\b/i.test(row.heading) &&
+      object.length && object.every(word => terms(row.heading).includes(word)));
+    if (procedure) {
+      const steps = procedure.blocks?.find(block => ['ul','ol'].includes(block.type) &&
+        block.lines.length > 1 && block.lines.every(line => /^\*{0,2}step \d+/i.test(line)));
+      if (!steps) return {blocks: procedure.blocks || [section('p', procedure.text)], sources: [procedure]};
+      const isEntryPath = block => block.type === 'p' && block.lines.some(line =>
+        /\*\*(?:add|create) /i.test(line) && / > | → /.test(line) && object.every(word => terms(line).includes(word)));
+      const entry = corpus.find(row => row.title === procedure.title && row.blocks?.some(isEntryPath));
+      const start = entry?.blocks.find(isEntryPath);
+      const blocks = start ? [section('p', start.lines.join(' ') + ' [1]')] : [];
+      const introduction = procedure.blocks.find(block => block.type === 'p');
+      if (introduction) blocks.push(section('p', introduction.lines.join(' ') + (start ? ' [2]' : ' [1]')));
+      return { blocks: [...blocks, steps], sources: start ? [entry, procedure] : [procedure] };
+    }
+  }
+  const quantitySetting = /\b(minimum|maximum)\b/i.test(question) && /\b(set|configure|change)\b/i.test(question);
+  if (quantitySetting || /\b(?:enable|disable)\b/i.test(question)) {
+    const feature = [...queryTerms].filter(term => !['set','configure','change','amount','how','enable','disable','admin'].includes(term));
+    for (const row of quantitySetting ? corpus : rows) {
+      for (const table of (row.blocks || []).filter(block => block.type === 'table' && /setting/i.test(block.lines[0][0]))) {
+        const matches = table.lines.slice(1).filter(cells => feature.length >= 2 &&
+          feature.every(term => terms(cells[0]).includes(term)));
+        if (matches.length) return { blocks: [
+          ...row.blocks.filter(block => block.type === 'p' && block.lines.some(line => / > | → /.test(line))),
+          {type:'table', lines:[table.lines[0], ...matches]},
+        ], sources: [row] };
+      }
+    }
+  }
+  // A named switch can live below the guide's introductory navigation path.
+  if (queryTerms.has('enable')) {
+    const control = rows.find(row => {
+      const heading = terms(row.heading);
+      return heading.includes('enable') && heading.length > 1 && heading.every(word => queryTerms.has(word));
+    });
+    if (control) {
+      const intro = corpus.find(row => row.title === control.title && row.heading === row.title);
+      const path = intro?.blocks?.flatMap(block => block.lines).find(line =>
+        typeof line === 'string' && /^\*\*[^*]+(?: > | → )[^*]+\*\*$/.test(line));
+      if (path) return { blocks: [section('p', path.replaceAll(' > ', ' → ') + ' [1]'),
+        section('h3', control.heading + ' [2]'), ...control.blocks], sources: [intro, control] };
+    }
+  }
+  if (/\b(?:everyone|shared|another|other vendors|other sellers)\b/i.test(question)) {
+    for (const row of rows) {
+      const explanation = row.blocks?.find(block => block.type === 'p' &&
+        block.lines.some(line => /independent|shared/i.test(line) && /other (?:vendors|sellers)|another/i.test(line)));
+      if (explanation) return { blocks: [explanation], sources: [row] };
+    }
+  }
+  // A path ending at the named control is direct evidence for a settings question.
+  if (/\b(?:set|configure|where|change)\b/i.test(question)) {
+    for (const row of rows) {
+      for (const block of row.blocks || []) {
+        const line = block.lines.find(line => typeof line === 'string' &&
+          [...line.matchAll(/(?:→|>)\s*([^→>*.,:;()\n]{2,48})/g)].some(match => {
+            const label = terms(match[1]);
+            return label.length >= 2 && label.every(word => queryTerms.has(word));
+          }));
+        if (line) return { blocks: [section('p', line)], sources: [row] };
+      }
+    }
+  }
+  if (/\b(connect|connection|provider|supported|use)\b/i.test(question)) {
+    for (const row of rows) {
+      for (const table of (row.blocks || []).filter(block => block.type === 'table')) {
+        const matches = table.lines.slice(1).filter(cells =>
+          terms(cells[0]).some(word => word.length > 3 && queryTerms.has(word)));
+        if (matches.length === 1 && /provider/i.test(table.lines[0][0])) {
+          return { blocks: [{ type: 'table', lines: [table.lines[0], ...matches] }], sources: [row] };
+        }
+      }
+    }
+  }
   if (task) {
     // Some guides put the actual workflow under Step 1, Step 2, ... after a
     // short overview. Assemble those steps in publication order.
@@ -197,10 +281,17 @@ export function guideReply(question, rows, corpus = rows) {
     }
     const walkThrough = rows.find(row => /how-to-/.test(row.url) && hasSteps(row) &&
       /^(Go to|Open|In the .*Dashboard)/i.test(row.text));
-    if (walkThrough) best = walkThrough;
+    if (walkThrough && (walkThrough.title === best.title ||
+        (!hasSteps(best) && !/settings|configuration/i.test(best.heading)))) best = walkThrough;
+  }
+  if (task && best.heading === best.title && !hasSteps(best)) {
+    const topic = contentWords(question);
+    const procedures = corpus.filter(row => row.title === best.title && hasSteps(row));
+    procedures.sort((a,b) => sectionOverlap(topic,b) - sectionOverlap(topic,a));
+    if (procedures.length) best = procedures[0];
   }
   if (task && !hasSteps(best)) {
-    const procedure = rows.find(row => hasSteps(row) && (row.title === best.title || /how-to-/.test(row.url)));
+    const procedure = rows.find(row => hasSteps(row) && (row.title === best.title || (/how-to-/.test(row.url) && !/settings|configuration/i.test(best.heading))));
     if (procedure) best = procedure;
     else if (best.title === best.heading) {
       best = rows.find(row => row.title === best.title && /^method 1\b/i.test(row.heading)) || best;

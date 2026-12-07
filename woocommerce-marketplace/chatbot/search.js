@@ -1,8 +1,11 @@
-const stop = new Set(('a an and are as at be by can do does for from how i in into is it me my of on or our that the their them there these this to we what when where which who why will with would you your about guide guides help please tell marketplace woocommerce plugin').split(' '));
+const stop = new Set(('a an and are as at be by can do does for from how i in into is it me my of on or our that the their them there these this to we what when where which who why will with would you your everyone else each own using about guide guides help please tell marketplace woocommerce plugin').split(' '));
 // Roles and broad actions help disambiguate a feature, but do not identify one.
 const contextTerms = new Set('admin administrator vendor customer user manage management configure set setting enable use work works find explain'.split(' '));
 const modifiers = new Set('only before after already just please always automatically'.split(' '));
-const aliases = { administrators: 'admin', administrator: 'admin', managing: 'manage', vendors: 'vendor', sellers: 'vendor', seller: 'vendor', payouts: 'payout', withdrawals: 'withdrawal', commissions: 'commission', fees: 'fee', products: 'product', orders: 'order', payments: 'payment', settings: 'setting', paid: 'payout', installation: 'install', installing: 'install', registration: 'register' };
+const aliases = { admins: 'admin', administrators: 'admin', administrator: 'admin', managing: 'manage', vendors: 'vendor', sellers: 'vendor', seller: 'vendor', payouts: 'payout', withdrawals: 'withdrawal', commissions: 'commission', fees: 'fee', products: 'product', orders: 'order', payments: 'payment', settings: 'setting', paid: 'payout', installation: 'install', installing: 'install', registration: 'register', manually: 'manual', paying: 'payout', pay: 'payout',
+  ledger: 'record', recorded: 'record', recording: 'record', adding: 'add', accounts: 'account',
+  members: 'member', inviting: 'invite', charges: 'fee', methods: 'method', consumes: 'consume', consuming: 'consume', quotas: 'quota',
+  connecting: 'connect', configuring: 'configure', endpoint: 'server', multi: 'multiple', buyers: 'customer', customers: 'customer', buy: 'purchase' };
 
 function normalizeWord(word) {
   if (/^(publishes|publishing|published)$/.test(word)) return 'publish';
@@ -13,7 +16,7 @@ function normalizeWord(word) {
 // Cross-link / navigation sections that are keyword-dense but never answers.
 const navHeading = /^(related guides?|related|quick links|see also|related articles|further reading|full reference)\b/i;
 
-function terms(text) {
+export function terms(text) {
   return [...new Set((text.toLowerCase().match(/[a-z0-9]+/g) || [])
     .filter(word => !stop.has(word)).map(normalizeWord))];
 }
@@ -70,7 +73,65 @@ export function makeSearch(rows, dense) {
     return { row, heading, title, body };
   });
   const rowByUrl = new Map(rows.map(row => [row.url, row]));
-  const vocab = [...frequency.keys()];
+  // Preserve the original spelling for routing (e.g. “installation” vs “install”).
+  // Learn candidate spellings and neighboring words from the published guides.
+  const spellings = new Map();
+  const pairs = new Map();
+  for (const row of rows) {
+    const tokens = (row.heading + ' ' + row.text).toLowerCase().match(/[a-z]+/g) || [];
+    for (const [i, token] of tokens.entries()) {
+      spellings.set(token, (spellings.get(token) || 0) + 1);
+      if (i) {
+        const pair = tokens[i - 1] + ' ' + token;
+        pairs.set(pair, (pairs.get(pair) || 0) + 1);
+      }
+    }
+  }
+  const choices = new Map();
+  function candidates(word) {
+    if (choices.has(word)) return choices.get(word);
+    const result = [...spellingVariants(word)].filter(w => spellings.has(w) || modifiers.has(w));
+    if (!result.length && word.length >= 6) {
+      for (const term of spellings.keys()) {
+        if (Math.abs(term.length - word.length) <= 2 && editDistance(word, term) <= 2) result.push(term);
+      }
+    }
+    choices.set(word, result);
+    return result;
+  }
+  function correctQuery(query) {
+    if (/[^\x00-\x7f]/.test(query.replace(/[’‘“”→—–]/g, ''))) return query;
+    const tokens = query.toLowerCase().match(/[a-z]+/g) || [];
+    let i = 0;
+    return query.replace(/[a-z]+/gi, original => {
+      const word = tokens[i++];
+      if (word.length < 2 || word.length > 25 || spellings.has(word) ||
+          stop.has(word) || contextTerms.has(word) || modifiers.has(word)) return original;
+      if (/^[A-Z][a-z]/.test(original) && i > 1) return original;
+      // Keep regular inflections such as “rounding”, but repair missing doubled
+      // consonants when the guide vocabulary supplies the spelling (“shipping”).
+      if (word.endsWith('ing')) {
+        const stem = word.slice(0, -3);
+        if (spellings.has(stem) && !spellings.has(stem + stem.at(-1) + 'ing')) return original;
+      }
+      let best = original, high = 0;
+      for (const candidate of candidates(word)) {
+        const neighbors = (pairs.get(tokens[i - 2] + ' ' + candidate) || 0) +
+          (pairs.get(candidate + ' ' + tokens[i]) || 0);
+        if (word.length < 4 && !neighbors) continue;
+        let prefix = 0;
+        while (prefix < word.length && word[prefix] === candidate[prefix]) prefix++;
+        const suffixMatch = word.slice(-2) === candidate.slice(-2);
+        if (!neighbors && candidate.length < word.length && prefix < 2) continue;
+        if (!neighbors && prefix < 2 && (!suffixMatch || word[0] !== candidate[0])) continue;
+        if (!neighbors && Math.abs(word.length - candidate.length) >= 2 && prefix < 4) continue;
+        const score = Math.log1p(spellings.get(candidate) || 1) + prefix + 3 * Math.log1p(neighbors);
+        if (score > high) { best = candidate; high = score; }
+      }
+      tokens[i - 1] = best.toLowerCase();
+      return best;
+    });
+  }
   // Orama runs locally. The bundled ranking also works while the library loads
   // and on networks which block third-party scripts.
   let orama;
@@ -82,56 +143,30 @@ export function makeSearch(rows, dense) {
   }
   return {
     enableOrama,
+    correctQuery,
     async find(query, page = '') {
-      const denseActive = !!(dense?.vectors && dense.embedQuery);
-      let denseRanked;
+      query = correctQuery(query);
+      let denseActive = !!(dense?.vectors && dense.embedQuery);
+      let belowThreshold = false;
+      let semanticRows = [];
       if (denseActive) {
-        const vector = await dense.embedQuery(query);
-        denseRanked = cosineRank(vector, dense.vectors);
-        if ((denseRanked[0]?.score ?? 0) < dense.tau) return [];
-        // Cross-encoder rerank of the dense candidate pool: scores query+passage
-        // jointly, far better at picking the right section than keyword or
-        // cosine alone (measured +16pts top-3 recall). Loaded lazily, so this
-        // only runs once the reranker is ready; otherwise fall through to lexical.
-        if (dense.rerank && dense.urls) {
-          const pool = denseRanked.slice(0, 20).map(d => rowByUrl.get(dense.urls[d.id])).filter(Boolean);
-          const reranked = await dense.rerank(query, pool);
-          if (reranked?.length) return reranked.slice(0, 3);
+        try {
+          const vector = await dense.embedQuery(query);
+          const denseRanked = cosineRank(vector, dense.vectors);
+          belowThreshold = (denseRanked[0]?.score ?? 0) < dense.tau;
+          if (!belowThreshold && dense.rerank && dense.urls) {
+            const pool = denseRanked.slice(0, 20).map(d => rowByUrl.get(dense.urls[d.id])).filter(Boolean);
+            const reranked = await dense.rerank(query, pool);
+            semanticRows = (reranked || []).filter(row => !navHeading.test(row.heading));
+          }
+        } catch {
+          // Models can load successfully and subsequently fail during inference.
+          denseActive = false;
         }
       }
-      const words = terms(query).map(word => {
-        if (word.length < 4 || word.length > 28 || frequency.has(word)) return word;
-        const candidates = new Set();
-        const modifierMatches = [];
-        for (const variant of spellingVariants(word)) {
-          const candidate = normalizeWord(variant);
-          if (modifiers.has(candidate)) modifierMatches.push(candidate);
-          if (frequency.has(candidate)) candidates.add(candidate);
-        }
-        if (modifierMatches.length === 1) return modifierMatches[0];
-        if (word.length === 4) return word;
-        if (candidates.size === 1) return [...candidates][0];
-        // Two-edit fallback: nearest guide word within distance 2 (ties broken by
-        // frequency). Repairs typos like "configer" -> "configure" that the
-        // single-edit pass cannot reach. Short words stay untouched to avoid
-        // mangling distinct terms or rescuing genuinely unknown features.
-        if (word.length >= 6) {
-          let best = word, bestDistance = 3, bestFrequency = 0;
-          for (const term of vocab) {
-            if (Math.abs(term.length - word.length) > 2) continue;
-            const distance = editDistance(word, term);
-            if (distance > 2) continue;
-            const count = frequency.get(term);
-            if (distance < bestDistance || (distance === bestDistance && count > bestFrequency)) {
-              best = term; bestDistance = distance; bestFrequency = count;
-            }
-          }
-          if (bestDistance <= 2) return best;
-        }
-        return word;
-      });
+      const words = terms(query);
       const topics = words.filter(word => !contextTerms.has(word));
-      if (!words.length) return [];
+      if (!words.length || words.every(word => /^(?:it|working|not|setting|enable|much|issue|vendor|need|problem)$/.test(word))) return [];
       // When the semantic gate is active and passed, it is the authority on
       // scope — skip the lexical out-of-vocabulary abstention so a real feature
       // described in natural language ("purchase a product, verify OTP before
@@ -141,6 +176,15 @@ export function makeSearch(rows, dense) {
       if (!denseActive && topics.some(word => word.length >= 3 && !/^\d+$/.test(word) && !frequency.has(word))) return [];
       const matches = orama ? (await orama(words.join(' '))).hits : [];
       const boosts = new Map(matches.map((hit, i) => [hit.id, 1 + 0.4 * (1 - i / 12)]));
+      const actor = query.match(/\b(?:can|may|does|do) (?:an? |the )?(vendors?|sellers?|admins?|administrators?)\b/i)?.[1];
+      const role = actor && (/vendor|seller/i.test(actor) ? 'vendor' : 'admin');
+      const wantsSettings = /\b(?:enable|disable|set|configure|configuration|where)\b/i.test(query);
+      const asksAboutSharing = /\b(?:everyone|shared|another|other vendors|other sellers)\b/i.test(query);
+      const wantsConnection = /\b(?:connect|connection|configure|setup)\b/i.test(query);
+      const namedFeature = topics.filter(word => !['disable', 'configuration', 'key'].includes(word));
+      const settingWords = words.filter(word => !['admin', 'how', 'enable', 'disable', 'configure', 'set', 'setting', 'where'].includes(word));
+      const creationTarget = role && /^how/i.test(query) && words.some(word => word === 'add' || word === 'create')
+        ? topics.filter(word => !['add','create','new','account'].includes(word)) : [];
       const results = [];
       for (const [i, entry] of index.entries()) {
         let score = 0, count = 0, topicMatches = 0;
@@ -152,21 +196,85 @@ export function makeSearch(rows, dense) {
           if (isTopic) topicMatches++;
           score += (isTopic || !topics.length ? 1 : 0.25) * weight * Math.log1p(index.length / frequency.get(word));
         }
+        if (/^what (?:is|are)\b/i.test(query) && topics.length >= 2 && topics.length <= 3 && topicMatches < topics.length) continue;
+        if (belowThreshold) {
+          // A conservative exception for configuration queries with a named,
+          // documented feature. Keep the semantic gate for unsupported actions.
+          const namedSetting = wantsSettings && namedFeature.length > 0 && namedFeature.every(word =>
+            entry.title.has(word) || entry.heading.has(word));
+          if (!namedSetting) continue;
+        }
         if (count < Math.ceil(words.length * .45) || (topics.length && !topicMatches)) continue;
         if (/\b(how|manage|configure|set up)\b/i.test(query) &&
             topics.some(word => entry.heading.has(word)) &&
             /^(go to|open|navigate to|under|enable|select)\b/i.test(entry.row.text)) score *= 1.45;
         if (entry.row.url.split('#')[0] === page) score *= 1.25;
         const coverage = topics.length ? topicMatches / topics.length : count / words.length;
+        // Prefer evidence that actually contains the requested control, menu destination,
+        // or provider connection field. Page titles alone are poor evidence for setup.
+        if (wantsSettings && entry.row.text.includes('→')) {
+          const destinations = entry.row.text.matchAll(/→\s*([^→.,:;()\n]{2,48})/g);
+          for (const [, destination] of destinations) {
+            const label = terms(destination);
+            if (label.length >= 2 && label.every(word => topics.includes(word))) {
+              score *= 2;
+              break;
+            }
+          }
+        }
+        if (wantsSettings && /admin settings|configuration/i.test(entry.row.heading) &&
+            topics.some(word => entry.heading.has(word))) score *= 1.45;
+        if (asksAboutSharing && /independent|shared|other (?:vendors|sellers)/i.test(entry.row.text) &&
+            topics.some(word => entry.body.has(word) && !entry.title.has(word))) score *= 2.5;
+        if (wantsSettings && entry.row.blocks?.some(block => block.type === 'table' &&
+            block.lines.slice(1).some(cells => {
+              const label = terms(cells[0]);
+              return settingWords.length >= 2 && settingWords.every(word => label.includes(word));
+            }))) score *= 1.8;
+        if (wantsConnection && entry.row.blocks?.some(block => block.type === 'table' &&
+            /credentials|endpoint/i.test(block.lines[0].join(' ')) && block.lines.slice(1).some(cells => terms(cells[0]).some(word => topics.includes(word)) &&
+              /endpoint|api key|credentials/i.test(cells.slice(1).join(' '))))) score *= 2;
+        if (creationTarget.length && (entry.title.has(role) || entry.body.has(role))) {
+          // Prefer the operator's actual button label or menu action, e.g.
+          // “Add Product”, over generic pages about configuring the product form.
+          const controls = entry.row.text.matchAll(/\b(?:click(?:ing)?|choose|select)\s+(?:the\s+)?[+]?\b(?:add|create|invite) (?:a |an |new |vendor )*([a-z]+)\b/gi);
+          for (const [, object] of controls) {
+            if (creationTarget.includes(normalizeWord(object.toLowerCase()))) {
+              if (!/wordpress admin/i.test(entry.row.text) || role === 'admin') {
+                score *= 4;
+                if (creationTarget.some(word => entry.heading.has(word)) &&
+                    /\b(add(?:ing)?|creat(?:e|ing)|invit(?:e|ing))\b/i.test(entry.row.heading)) score *= 2;
+              }
+              break;
+            }
+          }
+        }
+        if (role && topics.length <= 2 && /\bcan\b/i.test(query)) {
+          const subject = role === 'admin' ? /\b(?:admins?|administrators?|store owners?)\s+(?:can|may|have|are able to)\b/i :
+            /\b(?:vendors?|sellers?)\s+(?:can|may|have|are able to)\b/i;
+          const capability = entry.row.text.split(/[.\n]/).some(sentence => {
+            const match = subject.exec(sentence);
+            if (!match) return false;
+            const predicate = terms(sentence.slice(match.index + match[0].length));
+            return topics.length >= 2 && topics.every(word => predicate.includes(word));
+          });
+          if (capability) score *= 8;
+        }
+        if (actor && /^how/i.test(query) && entry.title.has(role)) score *= 1.2;
+        if (role === 'vendor' && /^how/i.test(query) && /(?:seller|vendor) (?:dashboard|panel)/i.test(entry.row.text) &&
+            !/wordpress admin/i.test(entry.row.text)) score *= 2.4;
         results.push({ row: entry.row, score: score * coverage * (boosts.get(String(i)) || 1) });
       }
-      // Dense similarity is used only as the out-of-scope gate above. Semantic
-      // reranking of results measured net-negative against the eval set, so
-      // ranking stays lexical. Navigation / cross-link sections ("Related
-      // Guides", "Quick Links", …) are keyword magnets but never answers, so
-      // drop them from the ranked results.
-      return results.filter(item => !navHeading.test(item.row.heading.replace(/\*\*/g, '')))
-        .sort((a,b) => b.score - a.score).slice(0,3).map(item => item.row);
+      // Keep the best directly matched text available even after model warm-up.
+      // Semantic candidates fill in synonyms and break close lexical ties.
+      const ranked = results.filter(item => !navHeading.test(item.row.heading.replace(/\*\*/g, '')));
+      for (const item of ranked) {
+        const position = semanticRows.indexOf(item.row);
+        if (position >= 0) item.score *= 1 + .15 / (position + 1);
+      }
+      ranked.sort((a, b) => b.score - a.score);
+      const lexicalRows = ranked.map(item => item.row);
+      return [...new Set([...lexicalRows.slice(0, 3), ...semanticRows, ...lexicalRows])].slice(0, 3);
     },
   };
 }

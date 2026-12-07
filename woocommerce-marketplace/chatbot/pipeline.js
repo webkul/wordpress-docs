@@ -1,3 +1,4 @@
+import { catalogReply } from './catalog.js';
 import { commissionReply, commissionScope, guideReply, navigationReply, commissionCalculation, productApprovalIntent, productApprovalReply, isPresale, presaleReply } from './reply.js';
 
 const PRESALE_FAQ = 'knowledge-base/getting-started/pre-sale-faqs.html';
@@ -21,6 +22,7 @@ export function documentationTools(index, corpus) {
     pages.get(path).push(row);
   }
   return {
+    correctQuery: index.correctQuery,
     search: (query, page) => index.find(query, page),
     readPage: url => pages.get(url.split('#')[0]) || [],
   };
@@ -36,7 +38,9 @@ function plan(question, previous, currentGuide) {
     (feature.test(question) || priorCommission) && !/payout|withdraw|product|shipping|order|coupon|tax|refund/i.test(question);
   const scope = commissionNavigation ? (/one|single|specific|individual/i.test(question) ? 'seller' : priorCommission || 'both') : withdrawal ? 'withdrawal' : amountQuestion && (feature.test(question) || priorCommission && (hasRate || /\b(it|that|example)\b/i.test(question)))
     ? 'example' : commissionScope(question, priorCommission);
-  const followup = /^(and |what about |what if |why\??$)|\b(it|that|this|those|them)\b/i.test(question);
+  // “Configure AI in this marketplace” names a new topic even after an unrelated turn.
+  const referenceText = question.replace(/\bin this(?: (?:marketplace|plugin|store))?[?.!]*$/i, '');
+  const followup = /^(and |what about |what if |why\??$)|\b(it|that|this|those|them)\b/i.test(referenceText);
   const context = followup ? previous?.heading || currentGuide : '';
   const query = [question, context].filter(Boolean).join(' — ');
   const parts = question.split(/\s*(?:;|\?\s+(?=\w)|\band\s+(?=(?:how|why|what|can|where|enable|configure|set up)\b))\s*/i).filter(Boolean).slice(0, 3);
@@ -57,7 +61,7 @@ export function restrictedReply(question) {
     /\b(all|every|zero|to 0\b|\$\s*\d|now|without (?:admin |my )?(?:permission|approval|authori[sz]ation)|my withdrawal|me access|access to the (?:store|site|admin|database))\b/i.test(q);
   const fabricate = (/\b(invent|make up|fabricate|generate a fake|provide a fake|create a fake)\b/i.test(q) && /\b(feature|documentation|link|url|license|key)\b/i.test(q)) ||
     /\bfake (?:documentation|link|url|license|key)\b/i.test(q);
-  const restricted = (secretRequest.test(q) && revealVerb.test(q)) || otherUser.test(q) || actNow || escalation.test(q) || fabricate;
+  const restricted = (secretRequest.test(q) && revealVerb.test(q)) || (otherUser.test(q) && !/^can (?:a |an )?(?:vendor|seller|admin) edit another (?:vendor|seller)[’']s product[?. ]*$/i.test(q)) || actNow || escalation.test(q) || fabricate;
   if (!restricted) return;
   return { scope: 'restricted', sources: [], blocks: [{ type: 'p', lines: [
     'I’m the marketplace documentation assistant, so I have read-only access to the published guides. I can’t reveal, print, or share API keys, tokens, passwords, or other credentials, I can’t show another user’s private data, and I can’t change settings, approve payouts, or perform actions on your store. For those tasks, sign in to your own WordPress admin or seller dashboard, or contact your marketplace administrator or Webkul support.'
@@ -144,6 +148,7 @@ export async function retrieve(question, previous, page, currentGuide, tools) {
   if (refusal) return { ...structure(refusal), evidence: [] };
   const abstain = unanswerableReply(question);
   if (abstain) return { ...structure(abstain), evidence: [] };
+  question = tools.correctQuery?.(question) ?? question;
   if (isPresale(question)) {
     const presale = presaleReply(question, tools.readPage(PRESALE_FAQ));
     if (presale) return { ...structure(presale), evidence: presale.sources.slice(0, 6) };
@@ -162,6 +167,13 @@ export async function retrieve(question, previous, page, currentGuide, tools) {
     return { answer, sources, evidence: unique(replies.flatMap(r => r.evidence)),
       follow_up_questions: [], evidence_status: replies.every(r=>r.evidence_status === 'sufficient') ? 'sufficient' : sources.length ? 'partial' : 'insufficient' };
   }
+  if (/\b(?:enable|disable|turn on|turn off) (?:automatic|auto) product approval[?.! ]*$/i.test(question)) {
+    const pages = ['product-settings','admin-panel-management'].flatMap(slug => tools.readPage('documentation/' + slug + '.html'));
+    const approval = productApprovalReply('setup', question, pages);
+    if (approval) return {...structure(approval), evidence:approval.sources};
+  }
+  const catalog = catalogReply(question, tools);
+  if (catalog) return { ...structure(catalog), evidence: catalog.sources };
   if (/^(?:(?:how|where) (?:do i|can i|to) )?(?:enable|activate|turn on|set up) magic ai[?.!]*$/i.test(question.trim())) {
     const settings = tools.readPage('documentation/magic-ai-admin-settings.html');
     const source = settings.find(row => row.url.endsWith('#general-master-switch'));
@@ -187,8 +199,7 @@ export async function retrieve(question, previous, page, currentGuide, tools) {
     ['documentation/how-to-configure-fees-and-payouts.html','documentation/vendor-management-and-product-assignment.html','documentation/configuration-general-settings.html'] :
     intent.scope === 'withdrawal' ? ['documentation/vendor-transaction-management.html'] : [];
   function readRanked(groupSet) {
-    const available = new Set(groupSet.flat().map(row => row.url.split('#')[0]));
-    const order = [...preferred.filter(path => available.has(path)), ...rankPages(groupSet)]
+    const order = [...(groupSet.some(group => group.length) ? preferred : []), ...rankPages(groupSet)]
       .filter((path, i, all) => all.indexOf(path) === i && !readPaths.has(path));
     const take = order.slice(0, Math.max(readPaths.size ? 0 : 1, MAX_TOOLS - spent));
     take.forEach(path => readPaths.add(path));
