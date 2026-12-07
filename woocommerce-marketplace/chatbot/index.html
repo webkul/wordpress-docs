@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <base target="_top">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script>
+    const root = document.documentElement;
+    const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+    let host;
+    try {
+      if (parent !== window) host = parent.document.documentElement;
+    } catch { /* Cross-origin embeds follow the system preference. */ }
+    function syncTheme() {
+      const mode = host?.getAttribute('data-theme');
+      root.dataset.theme = host?.classList.contains('dark') ? 'dark' :
+        mode === 'dark' || mode === 'light' ? mode : systemTheme.matches ? 'dark' : 'light';
+    }
+    syncTheme();
+    systemTheme.addEventListener('change', syncTheme);
+    if (host) new MutationObserver(syncTheme).observe(host, { attributes: true, attributeFilter: ['data-theme', 'class'] });
+  </script>
+  <title>Ask AI · WooCommerce Marketplace</title>
+  <link rel="stylesheet" href="./whatsapp-concierge.css">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./markdown-it.min.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header><a href="../">← Marketplace documentation</a></header>
+  <main>
+    <div class="chat-header"><h1>Ask AI</h1><span>Your WooCommerce Marketplace AI Assistant</span></div>
+    <div id="conversation">
+      <div id="welcome">
+        <span class="guide-mark" aria-hidden="true"><i></i></span>
+        <h2>How can I help?</h2>
+        <p class="welcome-intro">Ask about your WooCommerce Marketplace.</p>
+        <button class="suggestion">Set the default vendor commission</button>
+        <button class="suggestion">How do I enable vendor registration?</button>
+        <button class="suggestion">How do I require approval before vendors publish products?</button>
+        <button class="suggestion">How do I enable Magic AI?</button>
+        <button class="suggestion">How can vendors withdraw their earnings?</button>
+        <button class="suggestion">How do I verify a pickup OTP?</button>
+      </div>
+      <div id="thread" role="log" aria-label="Conversation" aria-live="polite"></div>
+    </div>
+    <form id="ask">
+      <p id="context" hidden></p>
+      <div class="composer">
+        <textarea id="question" aria-label="Your question" rows="2" maxlength="700" required placeholder="Ask about your marketplace…"></textarea>
+        <button id="send" type="submit" disabled aria-label="Send question" title="Send question"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+      </div>
+      <p role="status" id="status"></p>
+    </form>
+    <noscript>Enable JavaScript to ask a question, or <a href="../documentation/">browse the guides</a>.</noscript>
+  </main>
+</body>
+</html>

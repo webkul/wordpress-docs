@@ -1,0 +1,87 @@
+.wk-wa-concierge { position: fixed; /* reCAPTCHA badge: 14px inset + 60px height + 16px gap */ --wk-wa-bottom: 24px; right: 20px; bottom: var(--wk-wa-bottom); z-index: 56; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; font-family: 'Inter', system-ui, sans-serif; }
+.wk-wa-pill {
+    position: relative; height: 60px; display: inline-flex; align-items: center; gap: 12px;
+    padding: 0 22px 0 6px; border: 0; border-radius: 999px; cursor: pointer;
+    background: #008069; color: #fff; font: 600 15px 'Inter', system-ui, sans-serif;
+    box-shadow: 0 1px 2px rgba(11, 20, 26, .2), 0 10px 28px rgba(0, 128, 105, .35);
+    animation: wk-wa-pill-pulse 3.2s ease-in-out infinite;
+    transition: transform .25s cubic-bezier(.2,.8,.2,1);
+}
+.wk-wa-pill:hover { transform: translateY(-2px) scale(1.03); animation-play-state: paused; }
+.wk-wa-pill:focus-visible { outline: 3px solid #fff; outline-offset: -6px; box-shadow: 0 0 0 3px #008069; }
+.wk-wa-pill-av { position: relative; width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0; }
+.wk-wa-pill-av img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.wk-wa-pill-wa {
+    position: absolute; right: -3px; bottom: -3px; width: 20px; height: 20px; border-radius: 50%;
+    display: grid; place-items: center; background: #25D366; border: 2px solid #008069; color: #fff;
+}
+@keyframes wk-wa-pill-pulse {
+    0%, 100% { box-shadow: 0 1px 2px rgba(11, 20, 26, .2), 0 10px 28px rgba(0, 128, 105, .35), 0 0 0 0 rgba(0, 168, 132, .45); }
+    50%      { box-shadow: 0 1px 2px rgba(11, 20, 26, .2), 0 10px 28px rgba(0, 128, 105, .35), 0 0 0 12px rgba(0, 168, 132, 0); }
+}
+.wk-wa-chat {
+    width: 340px; max-width: calc(100vw - 32px); max-height: calc(100dvh - var(--wk-wa-bottom) - 88px); overflow: auto; border-radius: 16px; background: #EFEAE2;
+    box-shadow: 0 2px 6px rgba(11, 20, 26, .12), 0 24px 56px rgba(11, 20, 26, .24);
+}
+.wk-wa-chat-head { display: flex; align-items: center; gap: 11px; padding: 12px 12px 12px 14px; background: #008069; color: #fff; }
+.wk-wa-chat-head .wk-wa-pill-av { width: 42px; height: 42px; }
+.wk-wa-chat-who { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.wk-wa-chat-name { font-size: 16px; font-weight: 600; }
+.wk-wa-chat-status { font-size: 12.5px; color: #F2FFF0; }
+.wk-wa-chat-head .wk-wa-pill-av::after {
+    content: ""; position: absolute; right: 1px; bottom: 1px;
+    box-sizing: border-box; width: 10px; height: 10px; border: 1px solid #fff; border-radius: 50%; background: #22c55e;
+}
+@media (prefers-reduced-motion: no-preference) {
+    .wk-wa-chat:not([hidden]) {
+        transform-origin: bottom right;
+        animation: wk-wa-chat-open 280ms cubic-bezier(.2,.8,.2,1);
+    }
+    .wk-wa-chat-head .wk-wa-pill-av::after { animation: wk-wa-online-pulse 2s ease-out infinite; }
+}
+@keyframes wk-wa-chat-open {
+    from { opacity: 0; transform: translateY(12px) scale(.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes wk-wa-online-pulse {
+    from { box-shadow: 0 0 0 0 rgba(134, 239, 172, .65); }
+    to { box-shadow: 0 0 0 4px rgba(134, 239, 172, 0); }
+}
+.wk-wa-chat-x {
+    display: grid; place-items: center; flex: 0 0 44px; height: 44px;
+    margin: 0 -4px 0 0; border: 0; border-radius: 8px; box-shadow: none;
+    background: transparent; color: #fff; cursor: pointer;
+}
+.wk-wa-chat-x:hover { background: rgba(255, 255, 255, .12); }
+.wk-wa-chat-x:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+.wk-wa-chat-body {
+    height: 230px; overflow-y: auto;
+    padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 6px;
+    background-image: radial-gradient(rgba(84, 101, 111, .09) 1px, transparent 1.4px); background-size: 14px 14px;
+}
+.wk-wa-bubble { position: relative; align-self: flex-start; max-width: 88%; padding: 8px 10px 9px; border-radius: 0 8px 8px 8px; background: #fff; color: #111B21; font-size: 14.2px; line-height: 1.4; box-shadow: 0 1px .5px rgba(11, 20, 26, .13); }
+.wk-wa-bubble::before { content: ""; position: absolute; left: -8px; top: 0; border-style: solid; border-width: 0 8px 13px 0; border-color: transparent #fff transparent transparent; }
+.wk-wa-chat-send { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: #F0F2F5; }
+.wk-wa-chat-send label { min-width: 0; margin: 0; flex: 1; display: flex; align-items: center; height: 44px; padding: 0 14px; background: #fff; border-radius: 22px; }
+.wk-wa-chat-send input { margin: 0; padding: 0; box-shadow: none; width: 100%; border: 0; outline: 0; background: transparent; font: 14.5px 'Inter', system-ui, sans-serif; color: #111B21; }
+.wk-wa-chat-send label:focus-within { box-shadow: 0 0 0 2px #00A884; }
+.wk-wa-chat-send button { width: 44px; height: 44px; flex-shrink: 0; border: 0; border-radius: 50%; background: #00836A; color: #fff; display: grid; place-items: center; cursor: pointer; transition: transform .15s ease, background .15s ease; }
+.wk-wa-chat-send button:hover { background: #006E59; transform: scale(1.06); }
+.wk-wa-chat-send button:focus-visible { outline: 2px solid #111B21; outline-offset: 2px; }
+.wk-wa-chat-foot { display: flex; justify-content: center; align-items: center; gap: 5px; padding: 0 0 10px; background: #F0F2F5; font-size: 11.5px; color: #54656F; }
+.wk-wa-concierge { line-height: 1.5; text-align: left; }
+.wk-wa-concierge *, .wk-wa-concierge *::before { box-sizing: border-box; }
+.wk-wa-chat[hidden] { display: none; }
+.wk-wa-chat, .wk-wa-chat-send { margin: 0; }
+.wk-wa-chat { padding: 0; }
+.wk-wa-chat-x, .wk-wa-chat-send button { padding: 0; }
+@media (max-width: 600px) {
+    .wk-wa-chat-body { height: 150px; }
+    .wk-wa-concierge { right: 16px; }
+    .wk-wa-pill { width: 60px; padding: 0; justify-content: center; }
+    .wk-wa-pill-label { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .wk-wa-pill, .wk-wa-chat, .wk-wa-bubble { animation: none; transition: none; }
+}/* Keep the theme's back-to-top button clear of the WhatsApp pill (both bottom-right). */
+.vp-back-to-top-button, .doc-back-to-top { bottom: 104px !important; right: 26px !important; z-index: 55; }

@@ -1,0 +1,223 @@
+/* "Ask AI" drawer + triggers. Palette grounded in the marketplace brand blue,
+   deliberately not a generic AI cream/terracotta. */
+:root {
+  --ai-blue: #173e8a;
+  --ai-blue-ink: #122f6b;
+  --ai-ink: #14263c;
+  --ai-muted: #4d6279;
+  --ai-line: #d7e1ee;
+}
+
+/* ---- Triggers ---- */
+.ai-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  cursor: pointer;
+  font: 600 14px/1.3 system-ui, sans-serif;
+  color: #fff;
+  background: var(--ai-blue);
+  border-radius: 12px;
+}
+.ai-trigger__spark { display: inline-flex; }
+
+/* In the "On this page" rail: a full-width primary card above the other cards. */
+.ai-trigger--rail {
+  --chat-back: #a7b1c1;
+  --chat-front: #233147;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 48px;
+  justify-content: center;
+  gap: 9px;
+  padding: 8px 14px;
+  border: 1px solid #d8dde4;
+  border-radius: 14px;
+  background: #f8f9fb;
+  color: #17202f;
+  font-size: 15px;
+  font-weight: 650;
+}
+.ai-trigger--rail:hover { background: #eef1f5; border-color: #b7bfcb; }
+.ai-trigger--rail:active { background: #e3e8ef; }
+.ai-trigger--rail:focus-visible { outline: 2px solid #607695; outline-offset: 2px; }
+:is([data-theme="dark"], html.dark) .ai-trigger--rail {
+  --chat-back: #98a6b9;
+  --chat-front: #566981;
+  background: #202328;
+  border-color: #434850;
+  color: #f4f5f7;
+}
+:is([data-theme="dark"], html.dark) .ai-trigger--rail:is(:hover,:active) { background: #30353c; }
+
+.ai-trigger--header {
+  --chat-back: #9fbff1;
+  --chat-front: #0758c9;
+  flex: none;
+  gap: 5px;
+  min-height: 34px;
+  padding: 4px 9px;
+  border: 1px solid #d6dfed;
+  border-radius: 9px;
+  background: #fff;
+  color: #18243a;
+  white-space: nowrap;
+}
+.ai-trigger--header svg { width: 22px; height: 22px; }
+.ai-trigger--header:hover { background: #f2f7ff; }
+.ai-trigger--header:focus-visible { outline: 2px solid #0758c9; outline-offset: 2px; }
+:is([data-theme="dark"], html.dark) .ai-trigger--header { background: #202936; color: #f4f7fc; border-color: #46546a; }
+
+/* Floating fallback for pages/screens without the rail. */
+.ai-trigger--fab {
+  position: fixed;
+  left: 16px;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 55;
+  padding: 11px 17px;
+  border-radius: 24px;
+  box-shadow: 0 3px 14px #13264733;
+}
+.ai-trigger--fab.is-hidden { display: none; }
+@media (max-width: 719.98px) {
+  body:has(.wk-ai-fab:not([hidden])) .ai-trigger--fab { left: 76px; }
+}
+
+/* ---- Backdrop + drawer ---- */
+.ai-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: #14263c40;
+  opacity: 0;
+  transition: opacity .28s ease;
+}
+.ai-drawer-backdrop.is-open { opacity: 1; }
+
+.ai-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  width: min(452px, 94vw);
+  height: 100dvh;
+  background: #fff;
+  border-left: 1px solid var(--ai-line);
+  box-shadow: -14px 0 40px #12243d2b;
+  transform: translateX(100%);
+  transition: transform .3s cubic-bezier(.22, .61, .36, 1), width .25s ease;
+}
+.ai-drawer.is-open { transform: translateX(0); }
+.ai-drawer--wide { width: min(720px, 96vw); }
+
+.ai-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px 14px 20px;
+  border-bottom: 1px solid var(--ai-line);
+}
+.ai-drawer__title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0;
+  font: 700 16px/1.2 system-ui, sans-serif;
+  color: var(--ai-ink);
+}
+.ai-drawer__spark {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 10px;
+  background: #edf2ff;
+  color: var(--ai-blue);
+}
+.ai-drawer__actions { display: flex; gap: 4px; }
+.ai-drawer__expand,
+.ai-drawer__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ai-muted);
+  cursor: pointer;
+}
+.ai-drawer__expand:hover,
+.ai-drawer__close:hover { background: #eef3f9; color: var(--ai-ink); }
+.ai-drawer__expand[aria-pressed="true"] { color: var(--ai-blue); background: #e8eff9; }
+
+.ai-drawer__body { flex: 1; min-height: 0; }
+.ai-drawer__frame { width: 100%; height: 100%; border: 0; display: block; }
+
+.ai-drawer-lock { overflow: hidden; }
+body:has(> .ai-drawer:not([hidden])) > .wk-wa-concierge { display: none; }
+
+@media (max-width: 560px) {
+  .ai-drawer, .ai-drawer--wide { width: 100vw; border-left: 0; }
+}
+
+/* Keyboard focus and reduced motion. */
+.ai-trigger--fab:focus-visible,
+.ai-drawer__expand:focus-visible,
+.ai-drawer__close:focus-visible {
+  outline: 2px solid var(--ai-blue);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ai-drawer, .ai-drawer-backdrop { transition: none; }
+}
+
+/* Homepage "Ask AI" button beside "Browse all articles" (guides section header). */
+.ai-home-actions { display: inline-flex; align-items: center; gap: .85rem; flex: none; flex-wrap: wrap; }
+.ai-home-btn {
+  --chat-back: #9fbff1;
+  --chat-front: #0758c9;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  padding: 4px 12px 4px 9px;
+  border: 1px solid #d6dfed;
+  border-radius: 9px;
+  background: #fff;
+  color: #18243a;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  cursor: pointer;
+}
+.ai-home-btn svg { width: 23px; height: 23px; }
+.ai-home-btn:hover { background: #f2f7ff; border-color: #a9c3e9; }
+.ai-home-btn:active { background: #e6effd; }
+.ai-home-btn:focus-visible { outline: 2px solid #0758c9; outline-offset: 3px; }
+:is([data-theme="dark"], html.dark) .ai-home-btn {
+  background: #202936;
+  color: #f4f7fc;
+  border-color: #46546a;
+}
+:is([data-theme="dark"], html.dark) .ai-home-btn:hover { background: #29374b; }
+
+/* The iframe inherits this scheme for its prefers-color-scheme queries. */
+.ai-drawer { color-scheme: light; }
+:is([data-theme="dark"], html.dark) .ai-drawer {
+  color-scheme: dark;
+  --ai-line: #343c49;
+  --ai-ink: #edf1f7;
+  --ai-muted: #b1bdcd;
+  --ai-blue: #9fc4ff;
+  background: #181c23;
+}
+:is([data-theme="dark"], html.dark) .ai-drawer :is(.ai-drawer__spark, button:hover, button[aria-pressed="true"]) {
+  background: #29354a;
+}

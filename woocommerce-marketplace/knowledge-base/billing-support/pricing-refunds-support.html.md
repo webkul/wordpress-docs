@@ -1,9 +1,9 @@
 ---
-title: Pricing, refunds & support
+title: Pricing, licensing & support
 source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/pricing-refunds-support.html
 ---
 
-# Pricing, refunds & support
+# Pricing, licensing & support
 
 Every purchase of the **[Webkul WooCommerce Multi-Vendor Marketplace](https://store.webkul.com/woocommerce-multivendor-marketplace.html)** plugin includes a lifetime software usage license, dedicated technical support, and product updates designed to keep your multi-seller marketplace secure and performant.
 
@@ -31,12 +31,6 @@ When your support period concludes, your marketplace **does not stop working**:
 
 - **Continuous Operation:** The plugin remains **100% functional and active** indefinitely on your configured domains. Vendor dashboards, checkout, commissions, and product listings continue operating without interruption.
 - **Optional Renewal:** Renewing your support agreement is completely optional. Renewal is only required if you need to download newer feature releases, install security patches, or open new priority technical support tickets.
-
-## 30-Day Refund Policy
-
-Webkul offers a **standard 30-day refund policy**. If you encounter technical issues or bugs that Webkul's technical support team is unable to resolve within a reasonable timeframe, you are eligible for a full refund in accordance with Webkul's official refund terms.
-
-Refund requests are evaluated based on technical validation. Ensure you allow the support team an opportunity to investigate and rectify environment-specific configuration conflicts before requesting a cancellation.
 
 ## Official Support Channels
 

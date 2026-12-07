@@ -26,4 +26,4 @@ Renewing support is **optional** and is only needed if you want to:
 - Download newer major or minor feature releases and WordPress/WooCommerce compatibility updates.
 - Open new priority technical support tickets on [webkul.uvdesk.com](https://webkul.uvdesk.com/).
 
-**Related:** [Pricing, refunds & support](./pricing-refunds-support.html) · [Before you open a ticket](./before-you-open-a-ticket.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)
+**Related:** [Pricing, licensing & support](./pricing-refunds-support.html) · [Before you open a ticket](./before-you-open-a-ticket.html) · [License Management & Activation](https://wpdoc.webkul.com/woocommerce-marketplace/documentation/admin-license.html)

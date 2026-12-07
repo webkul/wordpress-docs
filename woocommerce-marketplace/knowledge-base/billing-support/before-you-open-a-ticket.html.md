@@ -29,4 +29,4 @@ Search the [Help Center](https://wpdoc.webkul.com/woocommerce-marketplace/custom
 - **Portal:** [webkul.uvdesk.com](https://webkul.uvdesk.com/)
 - **Email:** [support@webkul.com](mailto:support@webkul.com)
 
-**Related:** [Pricing, refunds & support](./pricing-refunds-support.html) · [Contact](https://wpdoc.webkul.com/woocommerce-marketplace/contact.html)
+**Related:** [Pricing, licensing & support](./pricing-refunds-support.html) · [Contact](https://wpdoc.webkul.com/woocommerce-marketplace/contact.html)

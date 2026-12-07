@@ -16,12 +16,13 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
         <span class="hc-card__icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2Z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
         </span>
-        <span class="hc-card__count">5 articles</span>
+        <span class="hc-card__count">6 articles</span>
       </div>
       <h3 class="hc-card__title">Getting Started</h3>
       <p class="hc-card__desc">Install, activate, and launch.</p>
       <nav class="hc-card__links" aria-label="Getting Started articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/requirements.html">Requirements</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/theme-compatibility.html">Theme compatibility</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/install-and-activate.html">Install &amp; activate</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/find-your-purchase-code.html">Find your purchase code</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/getting-started/update-permalinks.html">Update permalinks</a>
@@ -73,7 +74,7 @@ source: https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/
       <p class="hc-card__desc">Licensing, payouts, and help.</p>
       <nav class="hc-card__links" aria-label="Billing and support articles">
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/before-you-open-a-ticket.html">Before you open a ticket</a>
-        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/pricing-refunds-support.html">Pricing, refunds &amp; support</a>
+        <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/pricing-refunds-support.html">Pricing, licensing &amp; support</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/when-support-expires.html">What happens when support expires</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/vendor-withdrawal-issues.html">Why is a vendor unable to request payout?</a>
         <a href="https://wpdoc.webkul.com/woocommerce-marketplace/knowledge-base/billing-support/supported-payout-gateways.html">Supported seller payout gateways</a>
@@ -178,7 +179,7 @@ Every article declares a `source:` in its frontmatter. **Nothing is published as
 
 | Article | Source | Status |
 |---|---|---|
-| Getting Started → all five | `docs` | ✅ Complete |
+| Getting Started → all six | `docs` | ✅ Complete |
 | Industry → overview + all eight industries | `docs` | ✅ Complete |
 | Troubleshooting → all five | `docs` | ✅ Complete |
 | Vendors → all five | `docs` | ✅ Complete |
