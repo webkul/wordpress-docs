@@ -58,6 +58,7 @@ const CATEGORY = {
         "woocommerce-shopify-connector",
         "woocommerce-wcfm-marketplace-shopify-connector",
         "woocommerce-quickbooks-connector",
+        "woocommerce-salesforce-connector",
         "woocommerce-power-bi-connector",
         "woocommerce-icecat-connector",
         "woocommerce-aliexpress-dropship",

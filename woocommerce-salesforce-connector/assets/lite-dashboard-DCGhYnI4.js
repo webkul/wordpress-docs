@@ -1,0 +1,1 @@
+var e=`/woocommerce-salesforce-connector/images/salesforce-connector/lite-dashboard.webp`;export{e as t};

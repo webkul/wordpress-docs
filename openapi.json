@@ -155,6 +155,7 @@
                 "woocommerce-power-bi-connector",
                 "woocommerce-pre-order",
                 "woocommerce-quickbooks-connector",
+                "woocommerce-salesforce-connector",
                 "woocommerce-shopify-connector",
                 "woocommerce-wcfm-marketplace-shopify-connector"
               ]

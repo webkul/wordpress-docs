@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/conditions-and-duplicates.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/dashboard-and-logs.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/faq-notes.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/features.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/feeds.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/field-mapping.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/installation.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/order-sync.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/overview.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-bulk-sync.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-customer-sync.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-feed-tools.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-getting-started.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-opportunities.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-products-inventory.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-reliability-alerts.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-salesforce-to-woocommerce.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/pro-subscriptions-carts-cases.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/product-sync.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/salesforce-accounts.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/salesforce-app-setup.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/settings.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/setup-wizard.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://wpdoc.webkul.com/woocommerce-salesforce-connector/salesforce-connector/troubleshooting.html</loc>
+  <lastmod>2026-12-07T15:05:08+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+</urlset>

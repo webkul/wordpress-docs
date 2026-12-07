@@ -61,6 +61,9 @@
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-quickbooks-connector.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-salesforce-connector.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-shopify-connector.xml</loc>
   </sitemap>
 </sitemapindex>

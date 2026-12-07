@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="generator" content="VuePress 2.0.0-rc.30" />
+    <style>
+      :root {
+        --vp-c-bg: #fff;
+      }
+
+      [data-theme='dark'] {
+        --vp-c-bg: #1b1b1f;
+      }
+
+      html,
+      body {
+        background-color: var(--vp-c-bg);
+      }
+    </style>
+    <script>
+      const useChoice = localStorage.getItem('vuepress-color-scheme')
+      const systemStatus =
+        'matchMedia' in window
+          ? window.matchMedia('(prefers-color-scheme: dark)').matches
+          : false
+
+      if (useChoice === 'light') {
+        document.documentElement.dataset.theme = 'light'
+      } else if (useChoice === 'dark' || systemStatus) {
+        document.documentElement.dataset.theme = 'dark'
+      }
+    </script>
+    <link rel="icon" href="/woocommerce-salesforce-connector/images/salesforce-connector/favicon.png"><meta name="application-name" content="Webkul Commerce Data Sync for Salesforce and WooCommerce Documentation"><meta name="mobile-web-app-capable" content="yes"><meta name="theme-color" content="#2b6be3"><link rel="manifest" href="/woocommerce-salesforce-connector/manifest.webmanifest" crossorigin="use-credentials"><link rel="apple-touch-icon" href="/woocommerce-salesforce-connector/images/salesforce-connector/48.png"><title>Webkul Commerce Data Sync for Salesforce and WooCommerce Documentation</title><meta name="description" content="Documentation for the Webkul Commerce Data Sync for Salesforce and WooCommerce Lite and Pro plugins: connect Salesforce orgs, map orders, customers and products, and keep WooCommerce and Salesforce in sync.">
+    <link rel="preload" href="/woocommerce-salesforce-connector/assets/style-DkyOQxhy.css" as="style"><link rel="stylesheet" href="/woocommerce-salesforce-connector/assets/style-DkyOQxhy.css">
+    <link rel="modulepreload" href="/woocommerce-salesforce-connector/assets/app-CGl8GkIq.js"><link rel="modulepreload" href="/woocommerce-salesforce-connector/assets/404.html-DP_Kf8iI.js">
+    
+  </head>
+  <body>
+    <div id="app"><!--[--><div class="vp-theme-container" vp-container data-v-c5218958><main class="page" data-v-c5218958><div vp-content data-v-c5218958><h1 data-v-c5218958>404</h1><blockquote data-v-c5218958>There&#39;s nothing here.</blockquote><a class="route-link" href="/woocommerce-salesforce-connector/" data-v-c5218958>Take me home</a></div></main></div><!--[--><!----><!--]--><!--]--></div>
+    <script type="module" src="/woocommerce-salesforce-connector/assets/app-CGl8GkIq.js" defer></script>
+  </body>
+</html>
