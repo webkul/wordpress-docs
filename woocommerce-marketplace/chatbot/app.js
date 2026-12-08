@@ -1,5 +1,5 @@
 import { makeSearch } from './search.js';
-import { decodeEmbeddings } from './semantic.js';
+import { decodeEmbeddings, sectionTitle } from './semantic.js';
 import { documentationTools, retrieve } from './pipeline.js';
 import { rephrase } from './polish.js';
 import { mountWhatsappConcierge } from './whatsapp-concierge.js';
@@ -76,7 +76,7 @@ async function enableSemantic() {
   const model = await AutoModelForSequenceClassification.from_pretrained(rerankerId);
   dense.rerank = async (query, candidates) => {
     const inputs = await tokenizer(candidates.map(() => query),
-      { text_pair: candidates.map(c => c.heading + '\n' + c.text.slice(0, 500)), padding: true, truncation: true });
+      { text_pair: candidates.map(c => sectionTitle(c) + '\n' + c.text.slice(0, 500)), padding: true, truncation: true });
     const { logits } = await model(inputs);
     const scores = logits.tolist().map(row => row[0]);
     return candidates.map((row, i) => ({ row, score: scores[i] })).sort((a, b) => b.score - a.score).map(x => x.row);
@@ -93,7 +93,6 @@ async function loadSearch() {
     $('context').textContent = 'Context: ' + pageTitle;
   }
   const index = makeSearch(corpus, dense);
-  index.enableOrama().catch(() => {});
   enableSemantic().catch(() => {});
   docs = documentationTools(index, corpus);
   return docs;
@@ -267,7 +266,7 @@ form.onsubmit = async event => {
     $('status').textContent = '';
     // Progressive, on-device conversational polish when Chrome built-in AI is
     // available; the grounded guide answer already stands if it is not.
-    if (!window.evalPublish && guide.sources.length) {
+    if (!window.evalPublish && guide.sources.length && guide.scope !== 'features') {
       rephrase(guide.answer).then(text => { if (text && card.isConnected) renderReply(container, { ...guide, answer: text }); }).catch(() => {});
     }
   } catch {

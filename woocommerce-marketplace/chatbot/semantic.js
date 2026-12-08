@@ -2,6 +2,10 @@
 // dot product. Kept free of any model dependency so the maths is testable and
 // runs identically at build time (Node) and in the browser.
 
+export function sectionTitle(row) {
+  return [...new Set([row.title, ...(row.parents || []), row.heading].filter(Boolean))].join(' > ');
+}
+
 export function cosineRank(query, matrix) {
   return matrix
     .map((vector, id) => {

@@ -9,12 +9,37 @@ const setupWords = new Set('how i we you do does can could it find that both and
 // below by requiring a commission token AND a setup verb.
 const filler = new Set('have has had get got gotta gonna wanna like trying try tried please kindly help helping now actually basically really so hey hi hello ok okay thanks pls plz able im ive ill id m ve ll d'.split(' '));
 
+export function commissionLocation(question, previousScope) {
+  const prior = ['both','default','seller','example'].includes(previousScope);
+  if ((!prior && !commission.test(question)) || /\b(payout|withdraw\w*|product|shipping|order|coupon|tax|refund)\b/i.test(question)) return false;
+  return /\b(menu path|where (?:do i|to) click|just the clicks|where exactly)\b/i.test(question) ||
+    (prior && /^where (?:is|was) (?:that|this|the) (?:option|setting|control)(?: again)?[?.! ]*$/i.test(question.trim()));
+}
+
+export function withPreviousRate(question, previous) {
+  if (!['both','default','seller'].includes(previous?.scope) || !/^(what (?:if|about)|and if)\b/i.test(question) ||
+      !/[$₹£€]/.test(question) || !/\b(sale|sell|order|item|product)\b/i.test(question) || /%|\bfixed\b/i.test(question)) return question;
+  const prior = previous.question || '';
+  const rates = prior.match(/\b\d+(?:\.\d+)?\s*%/g);
+  if (!/\b(set|configure|apply)\b/i.test(prior) || /[$₹£€]|\b(fixed|not|instead|or)\b|[-−]\s*\d/i.test(prior) ||
+      rates?.length !== 1 || parseFloat(rates[0]) > 100) return question;
+  return question.replace(/[?.!]+$/, '') + ' at ' + rates[0] + '?';
+}
+
 export function commissionScope(question, previousScope) {
-  const words = question.toLowerCase().replace(commission, 'commission').match(/[a-z0-9]+/g) || [];
-  if (!words.length || words.some(word => !setupWords.has(word) && !filler.has(word))) return '';
+  // A confirmation tag does not change the underlying capability. A rate in
+  // a setup request is an input value, rather than a sale to calculate.
+  const subject = question.toLowerCase()
+    .replace(/[,?.! ]*(?:is (?:that|this) true|right|correct)[?!. ]*$/, '')
+    .replace(/\d+(?:\.\d+)?\s*%/g, 'percentage')
+    .replace(/\badministrators?\b/g, 'admin');
+  const policy = /\b(?:vendor|seller)s?\b/.test(subject) && /\b(?:same|different|individual)\b/.test(subject);
+  const words = subject.replace(commission, 'commission').match(/[a-z0-9]+/g) || [];
+  if (!words.length || words.some(word => !setupWords.has(word) && !filler.has(word) && !(policy && /^(?:must|same|allow|why|doesn|t|webkul)$/.test(word)))) return '';
   if (!commission.test(question) && !(previousScope && /\b(rate|default|global|all|one|each|fixed|override|specific|storewide|per vendor)\b/i.test(question))) return '';
-  if (!/\b(set|setting|setup|configure|manage|edit|apply|choose|change|override|where|one|specific|default|all|storewide|different)\b/i.test(question)) return '';
-  if (singleVendor.test(question) || /\beach (?:seller|vendor)|differently/i.test(question)) return 'seller';
+  if (!policy && !/\b(set|setting|setup|configure|manage|edit|apply|choose|change|override|where|one|specific|default|all|storewide|different)\b/i.test(question)) return '';
+  if (policy && /\bsame\b/i.test(subject) && /\b(set|configure|apply)\b/i.test(subject) && !/\b(must|only|have to)\b/i.test(subject)) return 'default';
+  if (policy || singleVendor.test(question) || /\beach (?:seller|vendor)|differently/i.test(question)) return 'seller';
   return /\b(global|all|default|storewide)\b/i.test(question) ? 'default' : 'both';
 }
 
@@ -62,7 +87,7 @@ export function productApprovalReply(intent, question, pages) {
   return reply(direct ? [setting,location] : [setting,location,queue],blocks);
 }
 
-export function commissionReply(scope, corpus) {
+export function commissionReply(scope, corpus, question = '') {
   const global = corpus.find(row => row.url.endsWith('how-to-configure-fees-and-payouts.html#_1-set-default-commission-rules') && row.text.includes('Default Commission'));
   const vendor = corpus.find(row => row.url.endsWith('vendor-management-and-product-assignment.html#dual-commission-rate-sales-summary') && row.text.includes('Save'));
   const formula = corpus.find(row => row.url.endsWith('configuration-general-settings.html#default-commission') && /fixed/i.test(row.text) && /percentage/i.test(row.text));
@@ -70,20 +95,24 @@ export function commissionReply(scope, corpus) {
   const sources = [];
   const blocks = [];
   const cite = row => '[' + sources.push(row) + ']';
+  const percent = question.match(/(?<![-.\d])\b\d+(?:\.\d+)?\s*%/g);
+  const rate = percent?.length === 1 && parseFloat(percent[0]) <= 100 && !/[$₹£€]|\bfixed\b/i.test(question) ? percent[0] : '';
   if (scope !== 'example') {
     blocks.push(section('p', scope === 'both' ? 'Set a default commission for all vendors, or give an individual vendor a different rate.' :
       scope === 'seller' ? 'You can give one vendor a rate that overrides the marketplace default.' : 'Set a default commission for all vendors in WordPress Admin.'));
     if (scope !== 'seller') {
       blocks.push(section('h3', 'Set the marketplace default ' + cite(global)),
-        section('ol', 'In WordPress Admin, open **Marketplace → Settings → General**.', 'Under **Default Commission**, enter a fixed amount, a percentage, or both.', 'Save your changes.'));
+        section('ol', 'In WordPress Admin, open **Marketplace → Settings → General**.',
+          rate ? 'Under **Default Commission**, set the percentage rate to **' + rate + '**.' : 'Under **Default Commission**, enter a fixed amount, a percentage, or both.', 'Save your changes.'));
     }
     if (scope !== 'default') {
       blocks.push(section('h3', 'Set a rate for one vendor ' + cite(vendor)),
-        section('ol', 'Open **Marketplace → Vendors** in WordPress Admin.', 'Find the seller, click **Manage**, and open the **Commission** tab.', 'Enter the **Fixed Fee**, **Percentage Fee**, or both, then click **Save**.'),
+        section('ol', 'Open **Marketplace → Vendors** in WordPress Admin.', 'Find the seller, click **Manage**, and open the **Commission** tab.',
+          rate ? 'Set **Percentage Fee** to **' + rate + '** and click **Save**.' : 'Enter the **Fixed Fee**, **Percentage Fee**, or both, then click **Save**.'),
         section('p', 'This rate takes priority for that vendor. Vendors without an override use the marketplace default.'));
     }
   }
-  if (scope === 'example' || scope === 'both') {
+  if (scope === 'example' || (scope === 'both' && !rate)) {
     blocks.push(section('h3', 'Example on a $100 sale ' + cite(formula)),
       { type: 'table', lines: [['Commission rule', 'Sale', 'Admin earns'], ['Fixed $5', '$100', '$5'], ['10%', '$100', '$10'], ['$5 + 10%', '$100', '$15']] },
       section('p', 'These examples exclude tax, discounts, and other adjustments.'));
@@ -176,11 +205,76 @@ export function presaleReply(question, faqPages) {
 
 export function guideReply(question, rows, corpus = rows) {
   if (!rows.length) return { blocks: [section('p', 'I couldn’t find that in the marketplace guides. Which feature or setting are you working with?')], sources: [] };
-  const task = /\b(how|steps|configure|enable|install|register|set up)\b/i.test(question);
+  const measure = question.match(/^how many ([a-z]+?)s?\b/i);
+  const comparison = /\b(?:compare|comparison|versus|vs|differ|difference)\b/i.test(question);
+  const task = !measure && !comparison && /\b(how|steps|configure|enable|install|register|set up)\b/i.test(question);
   const definition = /^(what (is|are)|define)\b/i.test(question);
   let best = rows[0];
   const hasSteps = row => row.blocks?.some(b => b.type === 'ol');
   const queryTerms = new Set(terms(question));
+  if (/\b(configure|set up)\b/i.test(question)) {
+    const feature = [...queryTerms].filter(w=>!['configure','set','up','admin','vendor','together'].includes(w));
+    const overview = feature.length > 0 && feature.length <= 2 && corpus.find(row => row.heading === row.title &&
+      /configuration|settings|management/i.test(row.title) && feature.every(w=>terms(row.title).includes(w)));
+    if (overview) {
+      const panels = overview.blocks?.find(b=>b.type === 'table' && /tab|panel/i.test(b.lines[0][0]));
+      const intro = overview.blocks?.find(b=>b.type === 'p');
+      if (intro && panels) return {sources:[overview], blocks:[intro,panels]};
+      const access = corpus.find(row=>row.title === overview.title && /^accessing|^navigating/i.test(row.heading) &&
+        row.blocks?.some(b=>b.type === 'ol'));
+      if (intro && access) return {sources:[overview,access], blocks:[intro,...access.blocks]};
+    }
+  }
+  const currency = question.match(/(?<![-\w])[$₹£€]\s*\d+(?:,\d{3})*(?:\.\d{1,2})?(?![\d.])/g);
+  if (currency?.length === 1 && /\b(set|configure|enter|change)\b/i.test(question)) {
+    const fieldWords = terms(question.replace(currency[0], '')).filter(w => !['set','configure','enter','change','amount','value'].includes(w));
+    for (const row of corpus) {
+      for (const block of row.blocks || []) {
+        if (block.type !== 'ol' || fieldWords.length < 2) continue;
+        for (const line of block.lines) {
+          const label = [...line.matchAll(/\*\*([^*]+)\*\*/g)].map(m=>m[1])
+            .find(name=>name.includes(currency[0][0]) && fieldWords.every(word=>terms(name).includes(word)));
+          if (!label) continue;
+          const path = block.lines.find(l=>/^(go to|open|navigate to)\b/i.test(l) && / → | > /.test(l));
+          const enable = line.match(/^(?:turn on|enable) \*\*[^*]+\*\*/i)?.[0];
+          const steps = [path, enable, 'Enter **' + currency[0] + '** in **' + label + '**.'].filter(Boolean);
+          return {sources:[row], blocks:[section('ol',...steps)]};
+        }
+      }
+    }
+  }
+  if (measure) {
+    const quantity = new RegExp('\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten)[-\\s]+' + measure[1] + 's?\\b','i');
+    const topics = terms(question).filter(word => word !== 'many' && !word.startsWith(measure[1]));
+    for (const row of [...new Set([...rows, ...corpus])]) {
+      const line = row.blocks?.flatMap(b=>b.lines).find(line => typeof line === 'string' && quantity.test(line) &&
+        topics.some(word=>terms(line).includes(word)));
+      if (line) return {sources:[row], blocks:[section('p',line)]};
+    }
+  }
+  if (comparison) {
+    for (const row of corpus) {
+      if (!/comparison|versus|\bvs\b/i.test(row.heading)) continue;
+      const table = row.blocks?.find(b=>b.type === 'table' && b.lines[0].length >= 3 &&
+        b.lines[0].slice(1).every(cell=>terms(cell).some(word=>queryTerms.has(word))));
+      if (table) return {sources:[row], blocks:[table]};
+    }
+  }
+  // A question-shaped heading can exactly match the requested actor and
+  // action, even when the user writes “seller” where the guide uses “vendor”.
+  if (!measure && queryTerms.size >= 2) {
+    const faq = rows.find(row => {
+      if (!/^(how|which|where|can|does|do|what)\b/i.test(row.heading)) return false;
+      const heading = terms(row.heading);
+      return heading.length === queryTerms.size && heading.every(word=>queryTerms.has(word)) &&
+        (!task || row.blocks?.some(b=>['ol','ul'].includes(b.type)));
+    });
+    if (faq) {
+      const blocks = faq.blocks?.length ? faq.blocks : [section('p', faq.text)];
+      const footer = blocks.findIndex(b => /^(still need help\?|related:|full reference)/i.test(String(b.lines[0])));
+      if (footer !== 0) return { sources: [faq], blocks: footer < 0 ? blocks : blocks.slice(0, footer) };
+    }
+  }
   // Match the requested operation and its object in the heading before a generic
   // workflow on a neighboring page can displace it. Build wizard steps from the guide.
   const creation = question.match(/^how (?:can|do|does) (?:a |an |the )?(vendor|seller|admin|administrator)s? (?:add|create) (?:a |an )?(?:new )?([a-z ]+?)[?.!]*$/i);
@@ -251,15 +345,17 @@ export function guideReply(question, rows, corpus = rows) {
       }
     }
   }
-  if (/\b(connect|connection|provider|supported|use)\b/i.test(question)) {
-    for (const row of rows) {
-      for (const table of (row.blocks || []).filter(block => block.type === 'table')) {
-        const matches = table.lines.slice(1).filter(cells =>
-          terms(cells[0]).some(word => word.length > 3 && queryTerms.has(word)));
-        if (matches.length === 1 && /provider/i.test(table.lines[0][0])) {
-          return { blocks: [{ type: 'table', lines: [table.lines[0], ...matches] }], sources: [row] };
-        }
-      }
+  if (/\b(connect|connection|providers?|supports?|supported|use)\b/i.test(question)) {
+    const answers = [];
+    for (const row of corpus) {
+      const table = row.blocks?.find(b => b.type === 'table' && /^provider$/i.test(b.lines[0][0]));
+      if (!table) continue;
+      const matches = table.lines.slice(1).filter(cells => terms(cells[0]).some(word => word.length > 2 && queryTerms.has(word)));
+      if (matches.length) answers.push({row, table:{type:'table',lines:[table.lines[0],...matches]}});
+    }
+    if (answers.length) {
+      const selected = answers.slice(0,2);
+      return {sources:selected.map(a=>a.row),blocks:selected.flatMap(({row,table},i)=>[section('p','**'+row.heading+'** ['+(i+1)+']'),table])};
     }
   }
   if (task) {
@@ -336,9 +432,7 @@ export function guideReply(question, rows, corpus = rows) {
 
 // An explicit "just the clicks" follow-up should return the path immediately.
 export function navigationReply(question, previous, pages) {
-  if (!/\b(menu path|where (?:do i|to) click|just the clicks|where exactly)\b/i.test(question)) return;
-  if (!commission.test(question) && !['both','default','seller','example'].includes(previous?.scope)) return;
-  if (/\b(payout|withdraw|product|shipping|order|coupon|tax|refund)\b/i.test(question)) return;
+  if (!commissionLocation(question, previous?.scope)) return;
   const scope = singleVendor.test(question) ? 'seller' : /\b(default|global|all)\b/i.test(question) ? 'default' : previous?.scope || 'both';
   const reply = commissionReply(scope === 'example' ? 'both' : scope, pages);
   if (!reply) return;
@@ -360,7 +454,7 @@ function parseCalculation(question) {
   const amounts = [...question.matchAll(/([$₹£€])\s*(\d+(?:,\d{3})*(?:\.\d{1,2})?)(?![\d.,])/g)];
   const rates = [...question.matchAll(/(\d+(?:\.\d+)?)\s*%/g)];
   if (!amounts.length || amounts.length > 2 || rates.length > 1) return null;
-  let sale, fixed = 0;
+  let sale, fixed;
   for (const match of amounts) {
     const value = Number(match[2].replaceAll(',',''));
     const after = question.slice(match.index + match[0].length).trimStart();
@@ -369,10 +463,10 @@ function parseCalculation(question) {
         /\b(?:sale|order|item|price|product)\s+(?:(?:price|worth|of|is|at)\s+)*$/i.test(before)) sale = value;
     else if (/^fee\b/i.test(after) || /\b(?:fixed|flat)\s*(?:fee\s*)?(?:of\s*)?$/i.test(before)) fixed = value;
   }
-  if (sale === undefined) return null;
+  if (sale === undefined || (!rates.length && fixed === undefined)) return null;
   const rate = rates.length ? Number(rates[0][1]) : 0;
   if (rate > 100 || !Number.isSafeInteger(Math.round(sale * 100))) return null;
-  return { sale, rate, fixed, symbol: amounts[0][1] };
+  return { sale, rate, fixed:fixed ?? 0, symbol: amounts[0][1] };
 }
 
 export function isCommissionCalculation(question, previous) {
@@ -392,7 +486,8 @@ export function commissionCalculation(question, previous, pages) {
   const money = n => symbol + n.toLocaleString('en-US', {maximumFractionDigits: 3});
   const rule_text = rate && fixed ? '**' + rate + '%** plus a fixed **' + money(fixed) + '**' :
     fixed ? 'a fixed fee of **' + money(fixed) + '**' : '**' + rate + '%**';
-  return {scope:'example', calculated:true, sources:[rule], blocks:[
+  const scope = /^(what (?:if|about)|and if)\b/i.test(question) && previous?.scope ? previous.scope : 'example';
+  return {scope, calculated:true, sources:[rule], blocks:[
     section('p','On a **' + money(sale) + '** sale at ' + rule_text + ', the admin commission is **' + money(fee) + '**. The vendor’s share is **' + money(sale-fee) + '** before any other adjustments. [1]'),
   ]};
 }

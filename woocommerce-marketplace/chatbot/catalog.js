@@ -23,7 +23,7 @@ function tokens(text) {
   return (String(text).toLowerCase().match(/[a-z0-9]+/g) || []).map(w => vocabulary[w] || w);
 }
 const productTopic = /\b(products?|sku|variations?|attributes?|gallery|backorders?|stock|inventory|sale price|schedule a .*sale|tax.exempt|select and sell)\b/i;
-const explicitActor = /\b(?:(?:can|does|do|when|is|are) (?:an? |the |my )?)?(admin(?:istrator)?s?|vendors?|sellers?)\b/i;
+const explicitActor = /\b(admin(?:istrator)?s?|vendors?|sellers?|merchants?)\b/i;
 const uncertain = () => ({sources:[], blocks:[{type:'p',lines:['I couldn’t verify that specific product capability in the marketplace guides.']}]});
 
 function fieldLines(row) {
@@ -137,7 +137,8 @@ export function catalogReply(question, tools) {
     if (/for a vendor|on behalf/.test(q)) sections.push(excerpt(byHeading(read(assignmentGuide),'Assign Product from Product Page')));
     return fromSections(sections);
   }
-  if ((/product types?|types of products/.test(q) && /restrict|which|what|allow/.test(q)) ||
+  if ((admin && productType && /\b(enable|allow|restrict|disable|permit)\b/.test(q) && /\b(?:for )?(?:vendors?|sellers?|merchants?)\b/.test(q)) ||
+      (/product types?|types of products/.test(q) && /restrict|which|what|allow/.test(q)) ||
       (troubleshooting && productType) || (/restrict|unable/.test(q) && /categor/.test(q))) {
     const rows = read(settingsGuide), config = byHeading(rows,'Vendor Product Settings');
     const label = /categor/.test(q) ? 'Allowed Categories' : 'Allowed Product Types';

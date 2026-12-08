@@ -1,8 +1,13 @@
+import MiniSearch from 'minisearch';
+import Fuse from 'fuse.js/basic';
+import { questionRoots } from './language.js';
+import { cosineRank } from './semantic.js';
+
 const stop = new Set(('a an and are as at be by can do does for from how i in into is it me my of on or our that the their them there these this to we what when where which who why will with would you your everyone else each own using about guide guides help please tell marketplace woocommerce plugin').split(' '));
 // Roles and broad actions help disambiguate a feature, but do not identify one.
 const contextTerms = new Set('admin administrator vendor customer user manage management configure set setting enable use work works find explain'.split(' '));
 const modifiers = new Set('only before after already just please always automatically'.split(' '));
-const aliases = { admins: 'admin', administrators: 'admin', administrator: 'admin', managing: 'manage', vendors: 'vendor', sellers: 'vendor', seller: 'vendor', payouts: 'payout', withdrawals: 'withdrawal', commissions: 'commission', fees: 'fee', products: 'product', orders: 'order', payments: 'payment', settings: 'setting', paid: 'payout', installation: 'install', installing: 'install', registration: 'register', manually: 'manual', paying: 'payout', pay: 'payout',
+const aliases = { merchants: 'vendor', merchant: 'vendor', admins: 'admin', administrators: 'admin', administrator: 'admin', managing: 'manage', vendors: 'vendor', sellers: 'vendor', seller: 'vendor', payouts: 'payout', withdrawals: 'withdrawal', commissions: 'commission', fees: 'fee', products: 'product', orders: 'order', payments: 'payment', settings: 'setting', paid: 'payout', installation: 'install', installing: 'install', registration: 'register', manually: 'manual', paying: 'payout', pay: 'payout',
   ledger: 'record', recorded: 'record', recording: 'record', adding: 'add', accounts: 'account',
   members: 'member', inviting: 'invite', charges: 'fee', methods: 'method', consumes: 'consume', consuming: 'consume', quotas: 'quota',
   connecting: 'connect', configuring: 'configure', endpoint: 'server', multi: 'multiple', buyers: 'customer', customers: 'customer', buy: 'purchase' };
@@ -13,49 +18,39 @@ function normalizeWord(word) {
   return Object.hasOwn(aliases, word) ? aliases[word] : word;
 }
 
+function fieldWeight(entry, word) {
+  return 2 * entry.heading.has(word) + entry.title.has(word) + entry.body.has(word) + 0.6 * entry.parent.has(word);
+}
+
 // Cross-link / navigation sections that are keyword-dense but never answers.
 const navHeading = /^(related guides?|related|quick links|see also|related articles|further reading|full reference)\b/i;
 
+function tokenize(text) {
+  return (text.toLowerCase().match(/[a-z0-9]+/g) || [])
+    .filter(word => !stop.has(word)).map(normalizeWord);
+}
+
 export function terms(text) {
-  return [...new Set((text.toLowerCase().match(/[a-z0-9]+/g) || [])
-    .filter(word => !stop.has(word)).map(normalizeWord))];
+  return [...new Set(tokenize(text))];
 }
 
-// Generate candidates for a single missing, repeated or transposed letter using
-// words that actually occur in the guides. Keep ambiguous spellings unchanged.
-function spellingVariants(word) {
-  const variants = new Set();
-  for (let i = 0; i < word.length; i++) {
-    variants.add(word.slice(0, i) + word.slice(i + 1));
-    if (i + 1 < word.length) {
-      variants.add(word.slice(0, i) + word[i + 1] + word[i] + word.slice(i + 2));
-    }
-    for (const letter of 'abcdefghijklmnopqrstuvwxyz') {
-      variants.add(word.slice(0, i) + letter + word.slice(i));
-      variants.add(word.slice(0, i) + letter + word.slice(i + 1));
-    }
-  }
-  for (const letter of 'abcdefghijklmnopqrstuvwxyz') variants.add(word + letter);
-  return variants;
-}
-
-// Levenshtein distance, used to repair typos the single-edit pass misses by
-// matching against words that actually occur in the guides.
+// Fuse can also match substrings. Verify whole-word edits before changing a question.
 function editDistance(a, b) {
-  const row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  let previous = Array.from({length:b.length + 1}, (_, i) => i);
+  let twoBack;
   for (let i = 1; i <= a.length; i++) {
-    let prev = row[0];
-    row[0] = i;
+    const current = [i];
     for (let j = 1; j <= b.length; j++) {
-      const tmp = row[j];
-      row[j] = Math.min(row[j] + 1, row[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1));
-      prev = tmp;
+      current[j] = Math.min(previous[j] + 1, current[j-1] + 1, previous[j-1] + Number(a[i-1] !== b[j-1]));
+      if (i > 1 && j > 1 && a[i-1] === b[j-2] && a[i-2] === b[j-1]) {
+        current[j] = Math.min(current[j], twoBack[j-2] + 1);
+      }
     }
+    twoBack = previous;
+    previous = current;
   }
-  return row[b.length];
+  return previous[b.length];
 }
-
-import { cosineRank } from './semantic.js';
 
 // `dense` is optional: {vectors, embedQuery, tau}. When supplied, a query whose
 // best passage cosine falls below tau is treated as out of scope and abstains,
@@ -66,11 +61,12 @@ export function makeSearch(rows, dense) {
   const index = rows.map(row => {
     const heading = new Set(terms(row.heading));
     const title = new Set(terms(row.title));
+    const parent = new Set(terms((row.parents || []).join(' ')));
     const body = new Set(terms(row.text));
-    for (const word of new Set([...heading, ...title, ...body])) {
+    for (const word of new Set([...heading, ...title, ...parent, ...body])) {
       frequency.set(word, (frequency.get(word) || 0) + 1);
     }
-    return { row, heading, title, body };
+    return { row, heading, title, parent, body };
   });
   const rowByUrl = new Map(rows.map(row => [row.url, row]));
   // Preserve the original spelling for routing (e.g. “installation” vs “install”).
@@ -87,27 +83,35 @@ export function makeSearch(rows, dense) {
       }
     }
   }
+  const vocabulary = new Fuse([...new Set([...spellings.keys(), ...modifiers])], {
+    threshold: 0.55, distance: 6,
+  });
   const choices = new Map();
   function candidates(word) {
     if (choices.has(word)) return choices.get(word);
-    const result = [...spellingVariants(word)].filter(w => spellings.has(w) || modifiers.has(w));
-    if (!result.length && word.length >= 6) {
-      for (const term of spellings.keys()) {
-        if (Math.abs(term.length - word.length) <= 2 && editDistance(word, term) <= 2) result.push(term);
-      }
+    const maxEdits = word.length >= 6 ? 2 : 1;
+    const near = [];
+    for (const {item} of vocabulary.search(word)) {
+      if (Math.abs(word.length - item.length) > maxEdits) continue;
+      const distance = editDistance(word, item);
+      if (distance <= maxEdits) near.push({item, distance});
     }
+    const closest = Math.min(...near.map(hit => hit.distance));
+    const result = near.filter(hit => hit.distance === closest).map(hit => hit.item);
     choices.set(word, result);
     return result;
   }
   function correctQuery(query) {
     if (/[^\x00-\x7f]/.test(query.replace(/[’‘“”→—–]/g, ''))) return query;
     const tokens = query.toLowerCase().match(/[a-z]+/g) || [];
-    let i = 0;
+    let i = 0, roots;
     return query.replace(/[a-z]+/gi, original => {
       const word = tokens[i++];
       if (word.length < 2 || word.length > 25 || spellings.has(word) ||
           stop.has(word) || contextTerms.has(word) || modifiers.has(word)) return original;
       if (/^[A-Z][a-z]/.test(original) && i > 1) return original;
+      roots ??= questionRoots(query);
+      if (spellings.has(roots.get(word))) return original;
       // Keep regular inflections such as “rounding”, but repair missing doubled
       // consonants when the guide vocabulary supplies the spelling (“shipping”).
       if (word.endsWith('ing')) {
@@ -132,17 +136,15 @@ export function makeSearch(rows, dense) {
       return best;
     });
   }
-  // Orama runs locally. The bundled ranking also works while the library loads
-  // and on networks which block third-party scripts.
-  let orama;
-  async function enableOrama() {
-    const { create, insertMultiple, search } = await import('https://cdn.jsdelivr.net/npm/@orama/orama@3.1.18/+esm');
-    const db = create({ schema: { title: 'string', heading: 'string', text: 'string' } });
-    await insertMultiple(db, rows.map((row, id) => ({ id: String(id), title: row.title, heading: row.heading, text: row.text })));
-    orama = query => search(db, { term: query, boost: { heading: 3, title: 2 }, limit: 12 });
-  }
+  const fullText = new MiniSearch({
+    fields: ['title','heading','parent','text'],
+    tokenize,
+    searchOptions: {boost:{heading:3, title:2, parent:1.5}},
+  });
+  fullText.addAll(rows.map((row, id) => ({
+    id, title:row.title, heading:row.heading, parent:(row.parents || []).join(' '), text:row.text,
+  })));
   return {
-    enableOrama,
     correctQuery,
     async find(query, page = '') {
       query = correctQuery(query);
@@ -155,7 +157,7 @@ export function makeSearch(rows, dense) {
           const denseRanked = cosineRank(vector, dense.vectors);
           belowThreshold = (denseRanked[0]?.score ?? 0) < dense.tau;
           if (!belowThreshold && dense.rerank && dense.urls) {
-            const pool = denseRanked.slice(0, 20).map(d => rowByUrl.get(dense.urls[d.id])).filter(Boolean);
+            const pool = denseRanked.slice(0, 20).map(({id}) => rows[id]?.url === dense.urls[id] ? rows[id] : rowByUrl.get(dense.urls[id])).filter(Boolean);
             const reranked = await dense.rerank(query, pool);
             semanticRows = (reranked || []).filter(row => !navHeading.test(row.heading));
           }
@@ -164,7 +166,13 @@ export function makeSearch(rows, dense) {
           denseActive = false;
         }
       }
-      const words = terms(query);
+      const roots = questionRoots(query);
+      const alternatives = new Map();
+      for (const [from, to] of roots) {
+        const word = normalizeWord(from), root = normalizeWord(to);
+        if (word !== root && frequency.has(root)) alternatives.set(word, root);
+      }
+      const words = [...new Set(terms(query).map(w => frequency.has(w) ? w : alternatives.get(w) || w))];
       const topics = words.filter(word => !contextTerms.has(word));
       if (!words.length || words.every(word => /^(?:it|working|not|setting|enable|much|issue|vendor|need|problem)$/.test(word))) return [];
       // When the semantic gate is active and passed, it is the authority on
@@ -174,8 +182,8 @@ export function makeSearch(rows, dense) {
       // guides. Without the gate (Node eval adapter) keep the lexical check: an
       // unknown topic word cannot verify an unknown integration or product.
       if (!denseActive && topics.some(word => word.length >= 3 && !/^\d+$/.test(word) && !frequency.has(word))) return [];
-      const matches = orama ? (await orama(words.join(' '))).hits : [];
-      const boosts = new Map(matches.map((hit, i) => [hit.id, 1 + 0.4 * (1 - i / 12)]));
+      const searchWords = [...new Set([...words, ...alternatives.values()])];
+      const matches = fullText.search(searchWords.join(' '));
       const actor = query.match(/\b(?:can|may|does|do) (?:an? |the )?(vendors?|sellers?|admins?|administrators?)\b/i)?.[1];
       const role = actor && (/vendor|seller/i.test(actor) ? 'vendor' : 'admin');
       const wantsSettings = /\b(?:enable|disable|set|configure|configuration|where)\b/i.test(query);
@@ -186,10 +194,11 @@ export function makeSearch(rows, dense) {
       const creationTarget = role && /^how/i.test(query) && words.some(word => word === 'add' || word === 'create')
         ? topics.filter(word => !['add','create','new','account'].includes(word)) : [];
       const results = [];
-      for (const [i, entry] of index.entries()) {
+      for (const [rank, hit] of matches.entries()) {
+        const entry = index[hit.id];
         let score = 0, count = 0, topicMatches = 0;
         for (const word of words) {
-          const weight = (entry.heading.has(word) ? 2 : 0) + (entry.title.has(word) ? 1 : 0) + (entry.body.has(word) ? 1 : 0);
+          const weight = Math.max(fieldWeight(entry, word), 0.8 * fieldWeight(entry, alternatives.get(word)));
           if (!weight) continue;
           count++;
           const isTopic = !contextTerms.has(word);
@@ -209,6 +218,9 @@ export function makeSearch(rows, dense) {
             topics.some(word => entry.heading.has(word)) &&
             /^(go to|open|navigate to|under|enable|select)\b/i.test(entry.row.text)) score *= 1.45;
         if (entry.row.url.split('#')[0] === page) score *= 1.25;
+        if (words.includes('admin') && !words.includes('vendor') && /\b(manage|configure|set)\b/i.test(query) &&
+            /\b(default|global)\b/i.test(entry.row.heading) && topics.some(word => entry.heading.has(word)) &&
+            /Marketplace\s*(?:→|>)/.test(entry.row.text)) score *= 1.6;
         const coverage = topics.length ? topicMatches / topics.length : count / words.length;
         // Prefer evidence that actually contains the requested control, menu destination,
         // or provider connection field. Page titles alone are poor evidence for setup.
@@ -263,7 +275,7 @@ export function makeSearch(rows, dense) {
         if (actor && /^how/i.test(query) && entry.title.has(role)) score *= 1.2;
         if (role === 'vendor' && /^how/i.test(query) && /(?:seller|vendor) (?:dashboard|panel)/i.test(entry.row.text) &&
             !/wordpress admin/i.test(entry.row.text)) score *= 2.4;
-        results.push({ row: entry.row, score: score * coverage * (boosts.get(String(i)) || 1) });
+        results.push({ row: entry.row, score: score * coverage * (1 + 0.5 / (1 + rank / 3)) });
       }
       // Keep the best directly matched text available even after model warm-up.
       // Semantic candidates fill in synonyms and break close lexical ties.
