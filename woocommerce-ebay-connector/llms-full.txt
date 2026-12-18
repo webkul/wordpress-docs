@@ -1,0 +1,1814 @@
+# WooCommerce eBay Connector Documentation
+
+> Webkul WooCommerce eBay Connector 5.1.0 for WordPress. Connect eBay sellers, map categories, import and export products, and manage paid orders in WooCommerce.
+
+## WooCommerce eBay Connector: Overview & Architecture
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/
+
+Version 5.1.0 adds [Marketplace Account Deletion](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion), [Seller OAuth](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#seller-authorization)
+, [Dashboard and Sync Monitor](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#sync-monitor)
+, [automatic product export](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#first-publication)
+, [StoreFront category updates](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html#storefront-export)
+ and [shipments, cancellations and refunds](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#order-actions).
+
+WooCommerce eBay Connector by Webkul is an enterprise-grade integration solution designed to synchronize your WooCommerce product catalog, categories, inventory, and customer orders with your eBay seller accounts.
+
+Open Webkul WC Addons → WC Ebay Connector → Account List. Find your store and check its status. If it shows Connected, select Manage Account to review the seller’s catalog, orders and sync settings.
+
+### Architectural Workflow
+
+Follow these steps to connect your catalog and orders:
+
+1. Account Integration: Connect one or multiple eBay seller accounts (Sandbox or Production) using Seller OAuth.
+2. Category & Specifics Synchronization: Import eBay category hierarchies and map WooCommerce categories with required eBay item specifics to meet category requirements.
+3. Product Export Engine: Queue simple and variable WooCommerce products for eBay export. Merchants can tailor titles, prices, duration, return rules, and visual listing templates before publishing.
+4. Resilient Background Queues: High-volume imports and exports run through WordPress Action Scheduler (with WP-Cron fallback). When approaching eBay API limits, jobs automatically pause and resume gracefully.
+5. Real-Time Order Routing: Enable paid order imports for the seller. Check the imported order and stock on each mapped product before enabling automatic updates across the catalog.
+
+### Key Operational Capabilities
+
+- Bidirectional Product Sync: Import items from eBay into WooCommerce or export WooCommerce catalog products to eBay.
+- Visual Listing Template Builder: Create responsive eBay description layouts using a drag-and-drop builder, section palette, and real-time policy compliance validation.
+- Interactive Setup Wizard: Guided onboarding with step-by-step API verification and store default configuration.
+- Edit eBay Listing Workspace: Fine-tune listing parameters on an individual product level prior to export.
+- Multi-Account Hub: Manage separate eBay stores (e.g., US, UK, Australia, Germany) within a single WordPress dashboard.
+- Price Rules & Margins: Apply automatic percentage or fixed markups to offset eBay marketplace fees.
+- Selective Sync Exclusions: Protect specific catalog items by excluding them from import or export queues.
+- HPOS & Blocks Compatible: Compatible with WooCommerce High-Performance Order Storage (Custom Order Tables) and Cart/Checkout Blocks.
+
+### Next Steps
+
+- Review the complete capability inventory in [Features](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html).
+- Check server compatibility and setup instructions in [Installation](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html).
+- Walk through account connection in [Setup Wizard & Account Setup](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html).
+
+## Features & Capabilities
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html
+
+Version 5.1.0 adds [Marketplace Account Deletion](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion), [Seller OAuth](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#seller-authorization)
+, [Dashboard and Sync Monitor](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#sync-monitor)
+, [automatic product export](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#first-publication)
+, [StoreFront category updates](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html#storefront-export)
+ and [shipments, cancellations and refunds](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#order-actions).
+
+WooCommerce eBay Connector provides a complete integration suite for WordPress merchants looking to expand their sales across international eBay marketplaces.
+
+### 1. Store Onboarding & Account Management
+
+- Interactive Setup Wizard: Choose the store environment, enter application keys and authorize the matching seller.
+- Multi-Account Hub: Connect and manage multiple eBay accounts (across different eBay sites like US, UK, Australia, Germany) from a single WordPress dashboard.
+- Account Status Monitoring: Live health indicators (Connected / Disconnected) with one-click API limit check buttons.
+- Credential Protection: Retains saved authentication tokens securely when editing accounts, preventing accidental credential overwrites.
+
+### 2. Catalog & Listing Management
+
+- Visual Listing Template Builder: Drag-and-drop template designer for creating professional, responsive eBay product descriptions with section palettes, typography styling, and mobile responsive views.
+- Template Starter Layouts: Pre-designed layout starters (Showcase, Precision, Atelier, Direct, Storefront) for rapid template deployment.
+- eBay Policy Compliance Check: Built-in verification bar that scans templates against eBay's active-content policies (detecting disallowed scripts, target attributes, and non-HTTPS assets).
+- Edit eBay Listing Workspace: Product-level editing interface to adjust eBay titles, subtitles, duration, condition descriptions, variation photo sets, and shipping policies independently of WooCommerce product data.
+- Category Item Specifics & Custom Attributes: Automatically imports required and recommended eBay aspects as WooCommerce attributes upon category mapping, with per-product custom item specifics in the Edit Listing workspace.
+- Bidirectional Product Sync: Import simple and variable products from eBay to WooCommerce, or export WooCommerce catalog products to eBay.
+- Native WooCommerce Bulk Export: Export or update products on eBay directly from the native WordPress Products → All Products bulk actions dropdown.
+- Three-Tier Inventory Modes: Choose between live Store Stock mirroring (`woo`), independent Custom Fixed quantities (`custom`), or a Reserved Allocation Batch (`allocation`) that auto-clamps to prevent overselling.
+
+### 3. Background Processing & Rate-Limit Resilience
+
+- Background Queues: High-capacity export, update, and import jobs executed through Action Scheduler with live progress indicators and error logging.
+- Rate-Limit Auto-Pause & Resume: Automatically pauses product import jobs when approaching eBay API call thresholds and resumes them when quota resets.
+- Queue Controls: Retry failed tasks, stop running queues, or resume paused jobs on demand.
+- Background Image Queue: Separate background queue for importing product images to prevent PHP execution timeouts during large batch imports.
+
+### 4. Order Management & Stock Control
+
+- Automated Order Import: Use paid order notifications and optional checks every 15, 30 or 60 minutes per seller.
+- Manual Order Import: Fetch orders on demand by date range or specific eBay Order ID.
+- Auto Create Missing Order Products: Automatically generates new WooCommerce products for items sold on eBay if they do not yet exist in the store catalog.
+- Inventory Synchronization: Decrements stock in WooCommerce upon eBay order import, and updates eBay stock levels when orders are placed on WooCommerce.
+- Buyer privacy — Anonymize matching Production orders after a verified eBay request while keeping the sale and the customer’s WordPress account.
+- Email Suppression: Automatically disables WooCommerce buyer transactional emails for imported eBay orders to avoid duplicate customer notifications.
+- HPOS Compatible with Order Source Column: Compatible with WooCommerce High-Performance Order Storage (Custom Order Tables), with a native Order Source column on the main WooCommerce Orders list.
+
+### 5. Pricing, Shipping & Policies
+
+- Flexible Price Rules: Configure percentage or fixed markups/markdowns on imported and exported products to account for marketplace fees and currency differences.
+- Shipping Policy Mapping: Support for Flat, Calculated, and Freight shipping policies, including mixed domestic and international rates, dispatch time and free shipping.
+- Return Policy Controls: Define return eligibility (14, 30, or 60 days), refund methods (Money Back, Replacement), and return shipping fee responsibility (Buyer / Seller).
+- Selective Sync Exclusions: Exclude WooCommerce products, eBay item IDs or SKUs to prevent them from syncing between WooCommerce and eBay.
+- Duplicate SKU Guard: Option to prevent duplicate product creation when an imported item's SKU already exists in WooCommerce.
+
+### 6. Supported Global eBay Marketplaces
+
+WooCommerce eBay Connector supports official eBay marketplace sites worldwide, allowing multi-account merchants to manage localized catalogs and currencies:
+
+- North America: eBay United States (`US`), eBay Canada (English & French - `CA`, `CAFR`), eBay Motors (`Motors`).
+- United Kingdom & Ireland: eBay United Kingdom (`UK`), eBay Ireland (`IE`).
+- Europe: Germany (`DE`), France (`FR`), Italy (`IT`), Spain (`ES`), Austria (`AT`), Switzerland (`CH`), Netherlands (`NL`), Belgium (Dutch & French - `NLBE`, `FRBE`), Poland (`PL`).
+- Asia-Pacific & Australia: Australia (`AU`), India (`IN`), Hong Kong (`HK`), Malaysia (`MY`), Philippines (`PH`), Singapore (`SG`).
+
+#### eBay Motors & Vehicle Fitment Compatibility
+
+For automotive parts manufacturers, retailers, and aftermarket suppliers, the connector integrates seamlessly with the companion [WooCommerce eBay Item Compatibility](https://store.webkul.com/woocommerce-ebay-item-compatibility.html) extension:
+
+- Master Vehicle List (MVL) & Parts Compatibility: Map automotive components to year, make, model, trim, and engine variants.
+- Enhanced Buyer Search: Products appear in eBay's parts finder tool ("Find parts for your vehicle"), boosting sales conversion and eliminating part return disputes.
+- Bidirectional Fitment Sync: Import existing vehicle fitment listings from eBay Motors into WooCommerce or export parts compatibility tables from WooCommerce to eBay Motors.
+
+### Next Steps
+
+- Check requirements and setup instructions in [Installation](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html).
+- Learn how to connect your eBay account in [Setup Wizard & Account Setup](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html).
+
+## Installation & System Requirements
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html
+
+This guide outlines the system prerequisites, server configuration, and installation steps required to run WooCommerce eBay Connector.
+
+### System Requirements
+
+Before installing the plugin, ensure your hosting environment meets the following specifications:
+
+| Component | Minimum Required | Recommended |
+| --- | --- | --- |
+| WordPress | 6.7+ | 6.8 or 7.0+ |
+| WooCommerce | 10.0+ | 10.5+ (tested up to 11.2) |
+| PHP Version | 7.4 | 8.1, 8.2, 8.3, or 8.5 |
+| PHP Extensions | `cURL`, `OpenSSL`, `JSON`, `mbstring` | `SOAP` (optional, plugin includes native HTTP fallback) |
+| Database | MySQL 5.7+ / MariaDB 10.3+ | MySQL 8.0+ |
+| SSL / HTTPS | Required | Required for eBay OAuth and API security |
+| Memory Limit | 256MB | 512MB for high-volume catalogs |
+
+Native HTTP Transport
+
+While earlier versions required the PHP `SOAP` extension, the connector includes a native HTTP transport fallback. The connector operates reliably even on hosting providers where `SoapClient` or `SoapServer` is disabled.
+
+### Installation via WordPress Admin
+
+1. Log in to your WordPress Administration Dashboard (`wp-admin`).
+2. Navigate to Plugins → Add New Plugin.
+3. Click the Upload Plugin button at the top of the screen.
+4. Select the plugin ZIP file (`wp-woocommerce-ebay-connector.zip`) and click Install Now.
+5. Once uploaded, click Activate Plugin.
+
+Open Plugins → Installed Plugins and search for eBay. Check the connector version and confirm that the row offers Deactivate.
+
+### Installation via FTP / SSH
+
+1. Extract the downloaded `wp-woocommerce-ebay-connector.zip` archive on your local computer.
+2. Using an FTP client or SSH, upload the `wp-woocommerce-ebay-connector` folder to your server's `/wp-content/plugins/` directory.
+3. Open your WordPress dashboard, navigate to Plugins → Installed Plugins, locate WooCommerce eBay Connector, and click Activate.
+
+### License Activation
+
+Open Webkul WC Addons → License. Find WooCommerce eBay Connector, check the purchase source, enter your purchase code and choose Activate. Complete any verification prompts. If the license is pending, resolve it before opening the setup wizard.
+
+License Validator Guide
+
+For step-by-step assistance, renewal details, or troubleshooting license verification on staging vs. production domains, visit the official [Webkul License Activation Guide](https://wpdoc.webkul.com/license-validator/).
+
+### Post-Activation Verification
+
+Once activated, the connector integrates automatically with your WordPress environment:
+
+- A new menu item appears under Webkul WC Addons → WC Ebay Connector (`admin.php?page=ebay-connector`).
+- After connecting a seller, choose whether to schedule paid order imports in Settings → General. Check background jobs in WooCommerce → Status → Scheduled Actions.
+- If no eBay accounts are configured, the connector prompts you to launch the Interactive Setup Wizard.
+
+### Module Translation
+
+The WooCommerce eBay Connector is fully localization-ready and supports multi-language translation for international stores:
+
+- Translation Templates: The plugin includes standard `.pot` files located in the `languages/` folder.
+- Translating with Loco Translate / Poedit: 
+  1. Install the free Loco Translate plugin from the WordPress repository, or download desktop Poedit.
+  2. Navigate to Loco Translate → Plugins → WooCommerce eBay Connector.
+  3. Select your target store language (e.g., German, French, Spanish, Italian, Japanese).
+  4. Translate the strings into your language and click Save.
+- For detailed instructions on creating custom `.po` and `.mo` files, refer to the [Webkul WooCommerce Plugin Translation Guide](https://webkul.com/blog/how-to-translate-the-woocommerce-plugins/).
+
+### Next Steps
+
+- Proceed to [Setup Wizard & Account Setup](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html) to connect your first eBay account.
+
+## eBay Account Setup & Developer Credentials
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html
+
+To integrate WooCommerce with eBay, the store administrator must obtain API credentials from the eBay Developers Program and link their seller account.
+
+This guide covers:
+
+1. How to Obtain eBay Developer Credentials (Creating an App, Keysets, Seller OAuth, and Sandbox accounts)
+2. Connecting Your Account in WooCommerce (Using the Interactive Setup Wizard or Manual Configuration)
+3. Multi-Account Management & Real-Time API Limits Monitoring
+
+### 1. How to Obtain eBay Developer Credentials
+
+Use the application keys for the environment you intend to connect. The keys identify your application. Seller OAuth lets the store owner approve the operations the connector can perform.
+
+#### Step 1: Join the eBay Developers Program
+
+1. Navigate to the [eBay Developer Portal](https://developer.ebay.com/).
+2. Click Sign-in / Join in the upper right corner to register for a free developer account or sign in with your existing eBay account.
+
+3. Complete the registration form and accept the developer agreement.
+
+#### Step 2: Create an Application & Generate Keys
+
+1. Once logged in, go to the Application Keys dashboard.
+2. Enter an App Name for your integration (e.g. `MyWooCommerceStore`).
+3. Choose the operating environment for your keyset: 
+  - Production (Live): Required for live selling, real catalog exports, and order processing.
+  - Sandbox: For testing without listing fees or live buyer interactions.
+4. Click Create a keyset to generate your developer keys.
+
+Note
+
+The application name is not saved until keys are generated. For Production, set up Marketplace Account Deletion if eBay asks you to register a notification endpoint before it issues your keys.
+
+Your keyset provides:
+
+- App ID (Client ID): Identifies your application to eBay.
+- Dev ID: Unique developer identifier assigned to your account.
+- Cert ID (Client Secret): Private certificate key used for authentication.
+
+#### Step 3. Prepare the OAuth redirect
+
+In Application Keys, select User Tokens beside the matching App ID. Expand Get a Token from eBay via Your Application. Keep this page open while you set up the seller in WordPress. You will need the redirect name after registering the callback.
+
+#### Step 4: (Optional) Sandbox Account Setup
+
+If you prefer to test your catalog synchronization and order processing in a simulated sandbox environment:
+
+1. Click on the Register a new Sandbox user link in the developer portal.
+2. Complete the Sandbox user registration form and accept the API License Agreement.
+
+3. Review the sandbox guidelines and note your test merchant credentials.
+
+4. Log in to [sandbox.ebay.com](https://sandbox.ebay.com) using your test Sandbox credentials to verify the account is active.
+
+### 2. Connecting Your Account in WooCommerce
+
+WooCommerce eBay Connector supports two ways to link your eBay account: the guided Interactive Setup Wizard or Manual Configuration.
+
+#### Option A. Use the setup wizard
+
+1. Open Webkul WC Addons → WC Ebay Connector. Choose Let’s Go! on the welcome screen. To reopen the wizard later, choose Add Account → Open Setup Wizard.
+2. In Store Info, enter a recognizable name, select the global site where you sell and choose Sandbox or Production.
+3. Under eBay Account, enter the seller’s eBay User ID. Include the full TESTUSER_ prefix for a Sandbox seller. Choose Seller OAuth sign-in if offered a choice.
+4. In API Keys, enter the Application ID and Certification ID from the matching keyset. For Production, complete the notification setup below for your app. Review the setup summary and complete seller authorization when prompted.
+
+#### Option B. Add another account
+
+From Account List, select Add Account. Complete Store Info, eBay Account and API Keys in that order. Choose Continue after entering the store and seller details. On the API Keys step, choose Verify application keys. When verification succeeds, continue to save the account. The seller still needs to approve access on eBay. Authorize each seller separately, even if the sellers share an application.
+
+#### Set up Marketplace Account Deletion
+
+As a WordPress administrator, register each Production App ID once per site. Sellers using the same App ID on this site share an endpoint and verification token. Sandbox accounts skip this step.
+
+Use a public HTTPS domain and enable pretty permalinks under Settings → Permalinks in WordPress. Allow GET and POST requests to the endpoint without caching or a sign-in prompt. If another store uses this App ID, check how it receives notifications before replacing its endpoint.
+
+Before enabling delivery, review your store’s data retention requirements. Verified requests can remove buyer details and notes from open orders, including the shipping address.
+
+1. Choose Production in Store Info. Open API Keys → Marketplace Account Deletion in the setup wizard, Add Account or Edit Account. For an existing seller, you can also open Manage Account → Settings → eBay Notifications.
+2. If you already use this app, enter its Application ID (Client ID) before copying anything. The panel switches to the saved values for that app. For a new app, you can register the endpoint before eBay releases the keys.
+
+##### Enter the endpoint URL and verification token on eBay
+
+Select Configure on eBay in WordPress. Open Notifications for your Production App ID. On the [Alerts & Notifications](https://developer.ebay.com/my/push?env=production&index=0) page, confirm that you have the right app and select Marketplace Account Deletion under Event Notification Delivery Method.
+
+1. Enter a monitored email address for alerts if the endpoint goes down. Select Save beside the email address. eBay requires this step before you can edit the two fields below.
+2. Select Edit at the bottom of the form. In WordPress, use Copy beside each value and paste it into the matching field on eBay.
+
+   | Copy from WordPress | Paste into eBay |
+   | --- | --- |
+   | Endpoint URL | Marketplace account deletion notification endpoint |
+   | Verification token | Verification token |
+
+3. Select Save below the verification token. eBay checks the endpoint. Keep the token private.
+4. Save your Production application keys in WordPress. On eBay, select Send Test Notification. Return to WordPress and check for Verified and the Last verified notification time.
+
+If the badge still shows Setup Required or Verification Failed, [troubleshoot verification](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html#account-deletion-verification). After a verified request, [review anonymized orders](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#anonymized-ebay-orders), including open orders awaiting shipment.
+
+#### Authorize the seller and verify access
+
+1. Open Seller authorization and copy the HTTPS Callback URL. In the Developer Portal, choose the matching environment and expand Get a Token from eBay via Your Application. Find the entry for your store or choose Add eBay Redirect URL. Give it a recognizable display title, enter the callback for both the accepted and declined URLs and save.
+2. Check the OAuth Enabled column for that entry. Only one redirect per application can be enabled for OAuth. Enabling a different one disables the previous redirect. Check with the application owner before switching a shared app. Copy the resulting eBay Redirect URL name into eBay redirect name (RuName) in WordPress. This field takes the name assigned by eBay, not the callback address.
+3. Select Connect to eBay or Authorize seller. Allow the sign-in window, verify the seller identity and approve access.
+4. Return to Sync features and permissions. Select Refresh permissions and check order imports, listing imports and updates, shipping services, store categories and notifications. If a permission is missing, select Reconnect to eBay and grant access.
+
+Upgrading an existing seller
+
+Choose Reconnect with Seller OAuth sign-in on the existing account. Sign in as the same seller to preserve mappings and sync settings. New order imports pause without Fulfillment permission. Reconnecting resumes paused imports and retries notification setup. Check Real Time Sync after reconnecting.
+
+If Settings displays Reconnect this seller to open account settings, select Reconnect to eBay. Use the seller that owns the listings and orders. For Sandbox, sign in with the test seller including the TESTUSER_ prefix. Return to Settings after the seller grant succeeds.
+
+Use the callback shown on your own site. The example hides the address. If the form asks you to check the application, verify the environment, keys, enabled permissions and redirect name. Ask your site administrator to check the server encryption key if the warning persists.
+
+### 3. Multi-Account Management
+
+The Account List shows each store name, eBay user ID and connection status. Switch between list and card views using the icons above the table. After authorization, look for Connected beside the seller. Select Manage Account and check the environment on the Dashboard before importing products or orders.
+
+Choose Manage Account to open the seller dashboard or Edit to review connection details. If Settings shows Check the connection details for this eBay account, follow Edit account details and finish seller authorization. Use Check API limits to inspect quota usage.
+
+Before deleting a seller
+
+Deleting an account permanently removes its settings, templates, price rules, queued work and links to eBay listings and orders. WooCommerce products and orders remain. To restore expired access, reconnect the existing seller.
+
+### 4. Real-Time eBay API Limits Monitor
+
+eBay enforces rolling 24-hour rate limits per application key set across its REST and Trading APIs. To help merchants monitor quota consumption and avoid unexpected API throttling, WooCommerce eBay Connector provides an on-demand Check API limits tool directly for each seller in the account list.
+
+Clicking Check API limits for a connected seller opens the live limits inspection dialog:
+
+#### Key Capabilities of the API Limits Monitor
+
+1. On-Demand Quota Queries: 
+  - Select Check API limits to request the current usage for the application.
+2. Production vs. Sandbox Reporting: 
+  - Production Accounts: Review usage across the endpoints reported for your application, including Trading API calls (`AddItem`, `AddFixedPriceItem`, `ReviseItem`, `GetOrders`), Commerce Taxonomy, and Developer Analytics.
+  - Sandbox Accounts: eBay's Developer Analytics API does not track Trading API calls for sandbox keys; the modal automatically displays an informative notice explaining this platform limitation while continuing to report other REST endpoints.
+3. Connector-Specific Call Highlighting: 
+  - Endpoints utilized by the connector (Trading API, Commerce Taxonomy for category trees, and Developer Analytics) are badged with Used by this connector and pinned to the top of the table for immediate visibility.
+4. Summary Metrics & Filtering: 
+  - Summary Counter: Displays counts of total tracked calls, calls currently In use, endpoints Running low (<20% remaining), and endpoints Used up (0 remaining).
+  - Status Tabs: Quickly filter between `In use`, `Running low`, and `All`.
+  - Live Search: Instant text search filter (e.g., search `AddItem` or `Order`) to find exact endpoints in the list.
+5. Visual Capacity Meters & Countdown: 
+  - Usage Meter: Visual color-coded progress bars display remaining calls versus maximum daily limit (e.g. `4,999 of 5,000` or `100,000 of 100,000`).
+  - Reset Countdown: Shows human-readable time remaining until quota replenishment (e.g. `in 23 hours`), with an absolute local date/time tooltip on hover.
+6. Shared App Key Scope: 
+  - The footer note reminds merchants that API limits belong to the eBay App ID. Multiple seller accounts configured with identical developer keys share the same daily quota pool.
+
+### Next Steps
+
+- Configure shipping, return policies, and sync rules in [Configuration](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html).
+- Learn about rate-limit auto-pause queues in [Product Listing](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html#_4-rate-limit-auto-pause-resume).
+- Map product categories in [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html).
+
+## Account Settings & Configuration
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html
+
+Each connected eBay account maintains its own independent configuration tab accessible via WC Ebay Connector → Manage Account → Settings.
+
+### 1. General Settings
+
+The General sub-tab controls core sync behavior, default product statuses, duplicate SKU prevention, image download workflows, and automated background jobs.
+
+#### Product & Catalog Import Settings
+
+| Setting | Description | Example choice |
+| --- | --- | --- |
+| Choose Default Category | Fallback WooCommerce category assigned when an imported product has no mapped category. | A category you review regularly |
+| Import Products As | Status assigned to imported products in WooCommerce (`Draft`, `Published`, or `Pending Review`). | `Draft` |
+| eBay Item Specifics in WooCommerce Additional information | Choose Show to display imported item specifics on the product page. Check the Additional information tab on a product with saved specifics. | Hide until reviewed |
+| Product Image Import Method | Choose between Import Images in Background (queues image downloads in Action Scheduler batches to prevent PHP timeouts) or During Product Import (downloads synchronously). | `Import Images in Background` |
+| Create Active Listing Only | Limit date-wise imports to active listings. Use Skip Zero Quantity Products separately to filter by stock. | Yes |
+| Create Fixed Price Listing | Choose whether to import all items or exclusively Fixed Price products (Auction listings import into WooCommerce as Simple products). | `All Products` |
+| Prevent Duplicate Products (Import) | Choose Update to match an unsynced SKU, or Create new to leave already-used SKUs blank on the new product. A parent or variation SKU can identify a variable product. Partial matches or SKUs across different parents stop linking for review. | Update after checking SKUs |
+| Product Import Only from Global Site | When enabled, only listings created on your configured eBay marketplace site (e.g., US, UK, Germany) are imported. | `Yes` |
+| Skip Zero Quantity Products | Prevents importing products that have zero stock on eBay. | `No` |
+| Import eBay Per Product Shipping | Pulls eBay item-level shipping costs and profiles into WooCommerce product metadata. | `No` |
+
+Background Image Processing
+
+For catalogs with large image galleries or hundreds of items, setting Product Image Import Method to Import Images in Background ensures rapid product catalog import while image files download asynchronously in queue batches.
+
+#### Product Export & Fulfillment Settings
+
+| Setting | Description | Example choice |
+| --- | --- | --- |
+| Default Product Quantity | Fallback stock count applied on eBay if a WooCommerce item has unmanaged or zero stock. | `1` |
+| Pin Code of Item Location | Warehouse or fulfillment postal code used by eBay to calculate shipping transit rates. | Your store ZIP/Postal code |
+| Default Condition | Fallback eBay condition (`New`, `Used`, `Refurbished`, etc.) applied when exporting products without a per-product override. | `New` |
+| Prevent Duplicate Products (Export) | Choose Update to link an existing eBay SKU and revise the listing. Choose Create new only when you intend a separate listing. | Update after checking SKUs |
+| Default Listing Template | Choose a published template for products without an override. No template sends the plain product description. | No template |
+
+#### Automatic Mapping & Order Import
+
+| Setting | Description | Example choice |
+| --- | --- | --- |
+| Enable Automapping | Automatically assigns imported eBay products into pre-imported WooCommerce categories matching their eBay category name. | `Yes` |
+| Default Order Status | Status assigned to imported eBay orders in WooCommerce (`Processing`, `Completed`, `On hold`). | `Processing` |
+| Auto Create Missing Order Products | When enabled, if an imported eBay order contains products not yet in WooCommerce, the connector automatically creates them in your catalog so line items and inventory map correctly. | `Yes` |
+| Scheduled Order Import | Check for paid orders every 15, 30 or 60 minutes for this seller, or select Disabled. Real-time imports and existing order updates have separate controls. | Choose per seller |
+| Email Address for report of update sync | Enter a monitored address under Product Import Settings. If the application has no delivery alert address, enabling real-time notifications also uses this email for alerts shared by sellers on that application. | Monitored store inbox |
+
+Order Sync Prerequisite
+
+Map the products in the order first. If an item is missing, enable Auto Create Missing Order Products to let the connector create it, or map it yourself and check Waiting for product in Sync Monitor.
+
+### 2. Shipping & Listing Policies
+
+The Shipping/Listing sub-tab configures dispatch rules, domestic/international carriers, and per-product shipping settings.
+
+1. Set Default Country Code Type and Listing Duration. Choose a duration supported by the listing. Enable international shipping if required. The Global Shipping Programme option applies to the UK.
+2. Choose Shipping Type. Flat uses your price. Calculated uses parcel weight, size and destination. Mixed modes let you calculate one of domestic or international shipping and set a flat price for the other. Freight Flat and Not Specified are also available.
+3. For a calculated service, verify product weight and dimensions, choose a package type and optionally add a packaging and handling cost. Flat rates ignore these two settings.
+4. Set Dispatch Time for preparation after payment, excluding transit. Set service priority, cost and additional cost. Check the domestic minimum and maximum delivery days and free shipping option. For international services, select the destinations under Ship to location.
+5. Choose whether to Send Shipping On Product Update. Choose No to retain existing eBay shipping on revisions. Save changes and check for listing overrides.
+
+WooCommerce checkout. Enable Import eBay Per Product Shipping in General and check that eBay Shipping is enabled. Test an imported product with a destination in its shipping locations. The method adds eligible shipping charges for the package and appears only when the total is positive. If missing, check the saved country and shipping cost.
+
+### 3. Return Policy Settings
+
+Configure the formal return policies required by eBay for merchant listings.
+
+Open Settings → Return. Under Define Return Policy select Unspecified, Returns Accepted or No returns accepted. For accepted returns, select the refund option, including money back or a buyer choice of replacement or exchange when available. Choose 14, 30 or 60 days, one month or custom days under Returns within. Set Pay By to Buyer or Seller for return shipping. Enter instructions in Other Information and save. Check that the marketplace supports the selected terms.
+
+### 4. Price Rules
+
+The Price Rules sub-tab enables automatic markups or discounts on imported or exported products.
+
+1. Select Add Price Rule. Enter the lower and upper limits in Product price From and Product price To.
+2. Under Operation Type, choose Percentage or Fixed. Set Operation to Increase or Decrease. Enter the adjustment in Price. For example, a 10% increase changes a price of 80 to 88.
+3. Set Price Rule Status to Enable. Under Price Rule Applicable For, select Import Product or Export Product. Choose Save Changes and check one product in the range. Use Edit to change a rule or disable it to stop applying it.
+
+### 5. Real-Time Sync Settings
+
+Open Settings → Real Time Sync for the seller. Configure each direction separately and choose Save Changes. Test with one mapped item before enabling updates across your catalog.
+
+| Direction | What to configure |
+| --- | --- |
+| eBay → WooCommerce | Enable Real Time Sync and select events. For example, choose Item Revised to receive changes to existing listings. In Fields To Update, select the details eBay may change. Use Apply When to choose manual updates, automatic sync or both. Empty incoming values preserve saved condition, item specifics, brand and identifiers. |
+| WooCommerce → eBay | Choose the listing fields to send. Select return policy separately. Shipping depends on Send Shipping On Product Update and listing overrides. eBay may restrict duration changes. Enable automatic export separately for newly published products. |
+
+For example, leave description unchecked on incoming updates to keep your store copy. Choose the events that should trigger email alerts. Decide separately whether to end an eBay listing at zero stock and whether to delete the WooCommerce product when its listing ends. New accounts keep ended products by default. Upgrades preserve existing choices.
+
+#### Stock updates from WooCommerce CSV imports
+
+Under WooCommerce to Ebay, set Real Time Sync to Enable and save. When you update stock quantities with the built-in WooCommerce product CSV importer, the connector queues stock updates for linked eBay listings. A variation updates its parent listing.
+
+After the import, check one mapped listing in each seller account. If its quantity has not changed, check that the CSV updated the stock quantity and that the product is not excluded from outbound sync.
+
+### 6. eBay Notifications Event Rules
+
+Open Settings → eBay Notifications for a Production seller. As an administrator, expand [Marketplace Account Deletion](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion) to check the app’s endpoint and last verified delivery. The connector processes these requests even when Real Time Sync is off. For processing results, [review anonymized orders](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#anonymized-ebay-orders) in WooCommerce.
+
+For new paid orders, enable Real Time Sync in the eBay to WooCommerce section and Real-Time Order Import. Open Settings → eBay Notifications and look for Enabled in the Paid order row. Use Manage Real Time Sync to return to the controls for this seller. If confirmation is pending, verify seller permissions and save Real Time Sync again.
+
+Check the row for the change you expect. Listing changes covers selected listings. Order cancellation, Item shipped and Order return update existing orders. To check a particular delivery, open Sync Monitor → Notifications.
+
+Enable Sync updates to imported orders to check every 15 minutes for missed changes and standalone refunds. Real Time Sync also receives shipment, cancellation and return notifications. This check is separate from the schedule for finding new orders.
+
+Use Sync Monitor to distinguish incoming eBay notifications from polling recovery. If listings have missed updates, review recovered changes before manually refreshing the same records.
+
+### 7. Exclude Product Sync
+
+The Exclude Product Sync sub-tab prevents designated catalog items from being synchronized between WooCommerce and eBay.
+
+Search for WooCommerce products to block export and updates to eBay. For the reverse direction, add numeric eBay Item IDs or SKUs and press Enter or comma after each value. Choose Save Exclusion Settings. To restore a product for this account, select the entries and choose Remove Selected / Allow Export or Remove Selected / Allow Import.
+
+### Dashboard and Sync Monitor
+
+Choose Manage Account → Dashboard. Confirm the seller and environment before starting a job. Check the seller connection, both sync directions, active subscriptions and last completed activity. In this Sandbox example, Account health shows a connected seller with both directions on. Catalog and orders shows 21 mapped listings and 5 imported orders. The two records under Needs review still need attention. Open that status to investigate them even when Failed is zero.
+
+Use the catalog shortcuts to open imports, exports or API limits. Compare completed and failed jobs for today, 7 days or 30 days. Select a status card to inspect the matching activity.
+
+#### Find a record and retry a failed job
+
+1. Choose Open Sync Monitor → Activity. Enter an order ID, listing ID, product ID or SKU. Pick a status and expand More filters to narrow by operation, period, direction or source. Choose Apply filters.
+2. Open Details to check attempts, references, the next check and related jobs. For Waiting for product, follow the dependent product import and resolve the missing mapping. For Awaiting eBay or Needs review, verify the remote result before sending another request.
+
+Open Queues and select a workload, such as product imports, listing updates or category imports. Choose Manage queue to pause or resume pending work. If retrieval failed, check permissions and API limits before retrying the fetch. If an individual record failed, correct the product or mapping and choose Retry failed.
+
+#### Check notification delivery
+
+In Notifications, compare the last processed delivery and the next store-wide delivery check. Choose Manage eBay notifications to investigate a missing subscription. Filter by order or listing ID to check whether a notification or a later recovery check processed the change.
+
+#### Find logs and set retention
+
+Open WooCommerce Logs, choose the source and severity, then enter the number of recent days to search. Choose Apply filters. Use Open store logs for older entries that could not be associated with a seller.
+
+Open Log settings. Enter a whole number from 10 to 90 days and choose Save retention. Daily cleanup removes expired seller activity and seller-specific logs. Shared logs follow the store-wide setting. WooCommerce also applies its own retention period to native logs.
+
+For shipment, cancellation and refund permissions, see [Order actions](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#order-actions).
+
+### Next Steps
+
+- Learn how to structure and map catalog taxonomies in [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html).
+- Explore catalog import management in [Product Listing](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html).
+
+## Category Management & Mapping
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html
+
+Before publishing products or synchronizing catalog inventory, you must import eBay categories and link them to your WooCommerce product taxonomy.
+
+### 1. Category Management (`tab=manage-category`)
+
+The Categories tab displays all categories imported from your eBay seller store or eBay marketplace site.
+
+#### Importing eBay Categories
+
+1. Open WC Ebay Connector → Manage Account → Categories.
+2. Choose Create Primary Categories From eBay for marketplace categories or Create StoreFront/Custom Categories From eBay for your store hierarchy. Each has a background queue. Check progress before mapping. If retrieval fails, check permissions and use Retry fetching categories. Cancelling remaining entries lets a category already in progress finish. Clearing finished entries keeps imported WooCommerce categories.
+3. Use Map Categories to select a marketplace leaf category. Review the required aspects, including EAN when the selected category requires it.
+4. Imported categories are indexed in the local database with their unique eBay Category ID, name, parent path, and leaf indicator.
+
+#### Export WooCommerce categories to eBay StoreFront
+
+An active eBay Store subscription and seller authorization for eBay Stores are required. StoreFront categories organize your shop. Marketplace categories determine which listing details eBay requires.
+
+1. Open Categories → Export Categories. Check the seller and filter by Exported or Not exported.
+2. Select WooCommerce categories, choose Export / update on eBay and apply the bulk action.
+3. Review each path, including parents up to three levels deep. Check proposed creations, moves and renames. Use Edit selection to revise the list or Confirm export / update to proceed.
+4. Monitor the queue. Pause and resume when needed, retry corrected errors or choose Cancel remaining to stop pending work. Recheck export status for this seller.
+
+### 2. Category Mapping List (`tab=manage-category-mapping`)
+
+In Map Categories, use Search By Ebay Category to find an existing pair. Before exporting, compare Category Specifications and Category Conditions with the product you plan to list. Use Edit on the store category to correct a mapping.
+
+- Store category shows the WooCommerce category and its ID.
+- eBay Category: Mapped eBay category name and unique eBay Category ID.
+- Category Type: Indicates whether the pairing applies to Primary marketplace categories or eBay StoreFront / Custom categories.
+- Actions: Edit or Delete existing mappings.
+- Map Category Button: Click the primary Map Category button beside the search box to launch the dedicated multi-row mapping workspace (`view=map`).
+
+### 3. The Category Mapping Workspace (`view=map`)
+
+Clicking Map Category opens the full-screen interactive mapping interface.
+
+#### Step-by-Step Category Selection
+
+1. Choose Category Mapping Type: 
+  - Map eBay Primary Categories: Pairs store categories with official eBay marketplace categories. These determine where items appear in eBay search and which item specifics are required.
+  - Map eBay StoreFront / Custom Categories: Pairs store categories with custom departmental categories defined in your eBay Store subscription.
+2. Select the WooCommerce Category: 
+  - Select your store category from the left cascading dropdown. If your WooCommerce taxonomy includes parent-child subcategories, drill down level by level until reaching the target subcategory.
+3. Drill Down to the eBay Leaf Category: 
+  - Select the top-level eBay category (e.g., Collectibles, Computers, Clothing).
+  - Additional dependent dropdown menus automatically load in real time via AJAX as you navigate deeper into eBay's category taxonomy hierarchy.
+  - Continue selecting child categories until you reach a leaf category (a category with no further sub-branches). The connector validates leaf status to ensure eBay accepts product listings in that category.
+
+### 4. Batch Mapping: Mapping Multiple Categories at Once
+
+Merchants with extensive catalogs do not need to save and reload the page for each category pair. The workspace supports mapping several categories simultaneously.
+
+#### How to Map Multiple Categories in One Session
+
+1. Add Additional Rows: 
+  - Click the Add another row (`+`) button beneath the mapping list.
+  - A new numbered row appears immediately with independent cascading selectors.
+2. Configure Each Category Pair: 
+  - In each row, select your WooCommerce category on the left and drill down to the corresponding eBay leaf category on the right.
+3. Row Validation & Duplicate Prevention: 
+  - The connector automatically checks for duplicate WooCommerce category selections across rows. If you accidentally select the same WooCommerce category twice for the same mapping type, a clear field-level error alerts you before saving.
+4. Remove Unneeded Rows: 
+  - Click the remove button (`✕`) on any row to discard an unneeded pairing before saving.
+
+### 5. Saving Mappings & Real-Time Progress Bar
+
+Once all category pairs are configured, click Save Mappings at the bottom of the workspace.
+
+#### What Happens During the Save Process
+
+1. Comprehensive Validation: 
+  - The system validates that both sides of every active row are drilled down to a valid leaf category.
+2. Live Animated Progress Notification: 
+  - An active progress banner (`#fmebay-map-progress`) appears at the top of the workspace.
+  - Progress Counter: Displays `Mapping category X of Y…`.
+  - Active Pair Details: Displays the current WooCommerce category and target eBay category being processed (e.g., `Clothing → Dolls & Bears`).
+  - Progress Bar: An animated bar advances proportionally from 0% to 100% as each row is saved.
+3. Automatic Item Specifics & Terms Import: 
+  - As each eBay category is paired, the connector queries eBay's Taxonomy API for all required and recommended item specifics (attributes and allowed term values) associated with that category.
+  - These attribute terms are automatically imported into WooCommerce in background chunks, saving you from having to manually configure category attributes later.
+4. Row-by-Row Status Indicators: 
+  - Each row transitions dynamically from Saving… (with spinner) to Saved (with a green checkmark badge).
+5. Completion & Redirection: 
+  - Upon completing all rows, the progress bar marks Done!, and the workspace redirects back to the Category Mapping list displaying a success confirmation notice with the total count of newly saved mappings.
+
+### 6. eBay Category Conditions & Specifications
+
+Once a WooCommerce category is mapped to an eBay leaf category, the connector automatically activates category-specific metadata across your store:
+
+#### eBay Category Conditions
+
+On the WooCommerce add/edit product page, products assigned to a mapped category will dynamically display the eBay Category Condition field:
+
+- The condition options (e.g., `New`, `New with tags`, `New without tags`, `Refurbished`, `Used - Excellent`, `For parts or not working`) are fetched directly from the mapped eBay category.
+- Selecting the appropriate condition ensures that exported listings meet eBay's condition requirements for that category.
+
+#### eBay Category Specifications (Global Attributes)
+
+Mapped categories also enable eBay Category Specifications, which are imported as global WooCommerce attributes:
+
+- Navigate to Products → Attributes in your WordPress dashboard to review imported specifications.
+- Attributes follow the standardized nomenclature: `Attribute name [mapped category name]`.
+- Supplying values for mandatory category specifications helps prevent missing attribute errors during export.
+
+### 7. Automatic Category Mapping (`Enable Automapping`)
+
+If the Enable Automapping toggle is activated in [General Settings](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_1-general-settings):
+
+- When importing products from eBay, the connector checks whether the eBay category matches an existing WooCommerce category.
+- If a match is found, products are automatically assigned to that category without requiring manual intervention.
+- This streamlines multi-category catalog imports and keeps incoming inventory organized.
+
+### Next Steps
+
+- Review imported products and sync queues in [Product Listing](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html).
+- Export WooCommerce products to eBay in [Export Products](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html).
+- Customize listing templates in [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html).
+
+## Product Listing & Import Management
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html
+
+The Products tab (WC Ebay Connector → Manage Account → Products) serves as the management center for items imported from your eBay seller account into WooCommerce.
+
+### 1. Product Table Overview
+
+Use Search By Product Name to find a mapped product. Check the row before updating it.
+
+- Match the product image and name to the Ebay Product ID.
+- Read eBay Setup first. Global uses the seller settings. Overrides means this product has custom listing settings for the seller. Choose Edit eBay Listing to review them. Check Sync Status and Sync Time In Woo separately.
+- Use Exclude from Import/Export to pause synchronization for selected products. Choose Include in Import/Export to restore them.
+
+### 2. Importing Products from eBay
+
+Choose an import method in Products for the selected account. Check the import status in General before your first run. Choose Draft if you want to review items before shoppers see them.
+
+1. Import All retrieves active listings for the seller.
+2. Import Date-wise uses the listing start time. Choose a range shorter than 120 days. Enable Create active listing only to exclude ended listings.
+3. Import By ID lets you select an Item ID separator. Enter the IDs with that separator and select Import From eBay.
+
+Track the queue after starting the import. Use Retry fetching listings if the initial retrieval fails. If individual items fail, correct the reported issue and retry failed items. For an authorization pause, reconnect the seller and choose Resume now. If you chose background images, allow the image queue to finish before checking galleries.
+
+#### Category Assignment Rules During Import
+
+When an eBay listing is imported, the connector determines its WooCommerce category using the following priority hierarchy:
+
+1. Existing Category Mapping: If the eBay category has been mapped in [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html), the item is placed into the corresponding WooCommerce category.
+2. Automapping: If Enable Automapping is active in [General Settings](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_1-general-settings), the connector assigns the item to a WooCommerce category sharing the same name as the eBay category.
+3. Default Category Fallback: If no mapping or matching category exists, the item is placed into the store's Choose Default Category configured under settings.
+
+### 3. Updating Products from eBay
+
+Select the mapped products, choose Update From Ebay Store and click Apply to bring changes into WooCommerce. Choose Update to ebay Store for the opposite direction. Check Settings → Real Time Sync → Fields To Update and Apply When before starting a manual update.
+
+### 4. Rate-Limit Auto-Pause & Resume
+
+To protect your eBay seller account from API throttling:
+
+- The connector actively monitors daily API consumption (`RemainingCallCount`).
+- If call limits approach threshold boundaries, the background import queue automatically pauses.
+- An administrative banner notifies you of the reset window and provides a Resume Now override button once new calls become available.
+- You can inspect your live API usage, tracked calls, and reset timers at any time via the [Real-Time eBay API Limits Monitor](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_4-real-time-ebay-api-limits-monitor) on your account card.
+
+### 5. Supported Product Types & Compatibility Matrix
+
+WooCommerce eBay Connector supports full bidirectional synchronization for standard and complex product types:
+
+| Product Type | Import (eBay → WooCommerce) | Export (WooCommerce → eBay) | Notes |
+| --- | --- | --- | --- |
+| Simple Products | ✅ | ✅ | Standard single-SKU catalog items. |
+| Variable Products | ✅ | ✅ | Multi-variation items with per-variation SKUs, attributes, stock, prices, and images. |
+| Auction-Type Products | ✅ | ❌ | Imported into WooCommerce as Simple products. Creating or bidding on auctions from WooCommerce is not supported. |
+| Virtual / Downloadable Products | ❌ | ❌ | eBay requires physical shipping tracking for consumer seller protections. |
+
+### 6. Synchronized Product Information
+
+The following catalog attributes are synchronized between WooCommerce and eBay:
+
+- SKU & Product Identifiers: Store SKU, UPC, EAN, ISBN, and MPN.
+- Product Title & Subtitle: Main listing title and promotional subtitles.
+- Description & HTML Templates: Standard description or rendered visual listing template.
+- Inventory & Stock Levels: Stock updates follow your sync settings and listing quantity mode.
+- Product Images & Galleries: Featured thumbnail and full gallery photo carousels.
+- Taxonomy Categories: Primary category and eBay StoreFront / custom categories.
+- Prices & Currency: Base prices, price markup/markdown rules, and listing currency.
+- eBay Conditions & Specifics: Item condition ID, condition notes, and leaf category attributes.
+
+### Show item specifics on the product page
+
+Imports create global WooCommerce attributes or reuse matching ones. Check Products → Attributes and verify variation SKUs before importing another copy. The connector can reuse matching variable products and variations.
+
+1. In Settings → General, find eBay Item Specifics in WooCommerce Additional information. Choose Show or Hide. The initial setting is Hide.
+2. Open Edit eBay Listing → Item Specifics. Override individual details, such as showing Material while hiding an internal reference. Save the listing.
+3. Visit the product as a shopper and open Additional information. If several sellers share a product, the first seller showing a given name supplies its distinct values.
+
+### Next Steps
+
+- Learn how to export products to eBay in [Export Products](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html).
+- Design customized listing descriptions in [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html).
+
+## Export Products & Edit eBay Listing Workspace
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html
+
+The Export Products tab (WC Ebay Connector → Manage Account → Export Products) allows you to publish simple and variable WooCommerce catalog items to your connected eBay marketplace account.
+
+### 1. Catalog Export Table
+
+The export table lists all eligible products in your WooCommerce catalog:
+
+- Search by product name. Check the product ID, category and type to confirm the selection.
+- In eBay Setup, Global identifies account settings and Overrides indicates product-specific settings. Choose Edit eBay Listing under the product name to review them.
+- Check Exclude to Export before queueing products. Use the switch or the Exclude from Export and Include in Export bulk actions to change eligibility.
+
+### 2. Export Actions
+
+#### Export Selected Products
+
+1. Select the desired items using the checkboxes.
+2. Select Export to eBay from the bulk actions dropdown and click Apply.
+3. Review queue results and confirm the listing ID before updating the item.
+
+#### Export All
+
+Click the Export All button to queue the entire eligible WooCommerce catalog for export. Products configured in the [Exclude Products Registry](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_7-exclude-product-sync) are automatically filtered out.
+
+#### Export from the WooCommerce product list
+
+Go to Products → All Products, select the products and choose Export/Update on eBay. With several accounts, choose the action labeled with the correct store name. Click Apply and review queued, skipped and invalid items. Open the export queue to check progress. Correct failed records before choosing Retry failed. Cancelling pending work leaves completed listings on eBay.
+
+#### Export newly published products automatically
+
+For each seller, open Settings → Real Time Sync → WooCommerce to Ebay. Enable Automatically export new products and save. First publication queues eligible public, unprotected simple or variable products. Configure category mapping, required specifics, variations and exclusions before publishing. For an existing product, use bulk export. Republishing does not repeat first publication.
+
+Review Prevent Duplicate Products before connecting an existing catalog. The option to update an unsynced matching SKU can link an existing listing and fill missing attributes, weight and dimensions. Resolve conflicting mappings before retrying. Check any separate listing quantity or allocated WooCommerce stock before comparing availability. A listing refresh keeps saved return policies when eBay omits them.
+
+### 3. The Edit eBay Listing Workspace
+
+Merchants can fine-tune listing details on a per-product basis before exporting to eBay. Click the Edit eBay Listing action on any product row in the Export Products table to open the dedicated workspace (`action=edit-listing&product_id=N`).
+
+The workspace is organized into focused sub-tabs:
+
+#### General Settings
+
+Configure core listing metadata, condition, custom pricing, and item identifiers.
+
+Enter a listing title, optional subtitle and custom SKU. Check the duration, condition and condition note. Choose the WooCommerce price, a fixed override, a percentage adjustment or a fixed adjustment. Review Global Price Rules before combining an adjustment with a seller rule.
+
+- Follow WooCommerce stock uses store inventory.
+- Allocate part of WooCommerce stock to eBay reserves up to the managed stock on hand. An eBay sale reduces both quantities. A store sale lowers the allocation if it would exceed the remaining stock.
+- Custom quantity keeps eBay inventory separate. An eBay sale in this mode leaves WooCommerce stock unchanged.
+
+Select a brand or enter a custom one. Check MPN, EAN, UPC and ISBN where applicable. Leaving an identifier blank during an update preserves the existing value on eBay. Use the WooCommerce gallery or select and reorder up to 12 custom images.
+
+#### Set variation prices, quantities and photos
+
+For a variable product, open Variations. Expand an option such as Navy to override its SKU, price strategy, quantity and item specifics. Unchanged fields use WooCommerce values. Use the same specific names on every variation. Only names with a value for every variation are sent, up to five names in total.
+
+Choose the single attribute that changes the photos, such as Colour. Add up to 12 photos per value and drag the main photo first. Without custom photos, the connector uses the first variation image for that value or falls back to listing photos. Select Images in Fields To Update to send photo changes.
+
+#### Item Specifics
+
+Tailor category-required and recommended item specifics to maximize eBay search visibility and filter match rates.
+
+- Category Attributes: Automatically pulls required and recommended specifics from eBay's taxonomy for the mapped primary category (e.g., Brand, MPN, Model, Product Type, HS Code).
+- Custom Item Specifics: Click Add Specific to define custom attribute-value pairs required by niche categories or buyer search habits.
+- Validation: Enforces eBay attribute limits and prevents invalid formatting before submitting to the API.
+
+Set Additional information to Show, Hide or Use account setting for each specific. Choose Save eBay Item and check [the shopper’s product page](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html#item-specifics).
+
+#### Shipping & Return Policies
+
+Override account-level default business policies for individual products that have unique handling requirements.
+
+- Shipping Policy Override: Select a custom shipping profile or configure dedicated domestic and international shipping services, handling dispatch times, and postal code origins.
+- Return Policy Override: Customize return acceptance (`Returns Accepted` or `Returns Not Accepted`), return window (`14 Days`, `30 Days`, `60 Days`), refund method, and return shipping payer (`Buyer` or `Seller / Free Returns`).
+- Package Dimensions & Weight: Override package weight and dimensions specifically for eBay calculated shipping rates without altering WooCommerce shipping classes.
+
+Under Shipping on Update to eBay, choose the account setting, Always send or Don’t send. For calculated services, verify the package type, handling cost, weight units and dimensions.
+
+#### Set payment requirements
+
+Open Payments. Turn on Require Immediate Payment on Buy It Now when appropriate for the listing. Enter buyer instructions in Payment Instructions Note and choose Save eBay Item.
+
+#### Template Studio
+
+Choose the account default, a saved template, a custom template for this product only, or None to send the plain product description. A listing that follows the account default inherits later changes to that choice.
+
+- Template Assignment: Choose whether this product uses the account default template or a dedicated listing design selected from your [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html) library.
+- Live Preview: Review the rendered description with real product attributes and images populated before committing to eBay.
+
+### 4. Native WooCommerce Product Editor Meta Box
+
+For day-to-day catalog maintenance, merchants do not need to navigate into the connector's menus to review or adjust basic listing parameters for individual products.
+
+The connector registers an eBay Details meta box directly on the standard WooCommerce single product editor (`post.php?post=N&action=edit`):
+
+- eBay Condition: Choose the eBay item condition (`New`, `Used`, `Refurbished`, etc.) directly from a dropdown on the product page.
+- Mapped Categories Overview: Displays the primary and storefront eBay categories currently mapped to this product's WooCommerce category.
+- Condition Description: Enter custom condition notes visible to eBay buyers.
+- eBay Product ID Reference: Displays the active eBay Item ID if the item is already exported, confirming synchronization.
+- Shipping & Return Snapshot: Displays the assigned shipping service, calculated/flat pricing type, and return acceptance terms currently governing the item.
+
+### 5. Pre-Export Verification & Resolving Common Errors
+
+Before exporting catalog products to eBay, ensure your product data complies with eBay listing standards:
+
+#### Pre-Export Checklist
+
+- Inventory & Stock: Ensure the product has managed stock with quantity greater than zero (or a default quantity configured in settings).
+- Item Condition: Select an appropriate condition (`New`, `Used`, etc.) either in the product meta box or in the Edit Listing workspace.
+- Product Images: Upload high-resolution product photography (minimum 500px, preferably 1000px+ for eBay zoom).
+- Mapped Category: Verify that the product's assigned WooCommerce category is mapped to an active eBay leaf category.
+
+#### Resolving Error: "The product category is not mapped with the eBay category"
+
+If an administrative error notice appears stating that the category is unmapped:
+
+1. Navigate to WC Ebay Connector → Manage Account → Category Mapping.
+2. Click Map Category and map your store category to the target eBay leaf node.
+3. Once saved, return to the product edit page and confirm the product is assigned to the mapped category.
+4. Retry the export action.
+
+#### Resolving Missing Attribute / Item Specifics Errors
+
+If mandatory eBay specifications are missing, eBay will reject the listing payload with an attribute validation error:
+
+1. Open the WooCommerce product editor and navigate to Product Data → Attributes (or use the Item Specifics tab in the Edit eBay Listing workspace).
+2. Enter values for all required attributes (such as `Brand`, `MPN`, `Size`, or `Model`).
+3. Save the attributes and update the product.
+
+4. Once the mandatory attributes are populated, re-export the item to eBay.
+
+### 6. Verifying Live Listings on eBay
+
+Once products are exported successfully, the connector updates their status to `Exported` and records the 12-digit eBay Item ID.
+
+You can verify published items directly in your eBay Seller Hub under Listings → Active:
+
+- Review the live listing title, image gallery, condition description, and price.
+- Confirm that your visual description template renders cleanly on desktop and mobile browsers.
+
+### Next Steps
+
+- Explore how to design listing description layouts in [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html).
+- Learn how customer orders import automatically in [Order Management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html).
+- Review category mapping rules in [Category Management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html).
+
+## Visual Listing Template Builder
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html
+
+Introduced in version 5.0.0, the Visual Listing Template Builder allows merchants to design professional, mobile-responsive eBay product listing descriptions without writing HTML or CSS.
+
+### 1. Templates Management (`tab=manage-template`)
+
+Access your template library via WC Ebay Connector → Manage Account → Listing Templates.
+
+- Template Name: Descriptive title for your design (e.g., "Minimal Electronics Layout", "Modern Apparel Theme").
+- Account Default: Choose Set as Default on a published template for the selected seller.
+- Actions: Choose Edit to open the builder or Duplicate to start from a copy. Use Publish or Move to Draft to change availability. Check Products Using before deleting a template.
+
+### 2. Starter Layout Selection
+
+Choose Add New Template. In the new tab, select a starting layout to edit its elements and colours.
+
+The starter layout library provides ready-to-use eCommerce themes:
+
+- Showcase combines a header, feature list, specifications, photos and policies.
+- Precision emphasizes specifications for electronics and parts.
+- Atelier features a gallery and description for fashion and homeware.
+- Direct puts reassurance and key details first for repeat purchases.
+- Storefront includes branding, pricing, gallery, policies and FAQs.
+- Empty template starts with a blank page.
+
+### 3. The Visual Builder Workspace
+
+Click Add New Template or Edit to enter the full-screen visual builder workspace (`admin.php?page=fmebay-template-editor`).
+
+#### Key Workspace Modules
+
+1. Starter Layout Picker: 
+  - Choose or switch starter themes to rapidly scaffold proven layout structures.
+2. Interactive Canvas: 
+  - Real-time WYSIWYG preview of your listing description rendered with actual WooCommerce product data. Click any block on the canvas to select it and edit its styling or content in the Style Inspector.
+3. Section Palette: 
+  - Drag and insert modular components into your listing: 
+    - Header / Brand Banner: Store logo, brand slogan, and trust badges.
+    - Product Gallery: High-resolution image carousel and thumbnail strip.
+    - Key Features Strip: Highlight bullets, guarantee badges, and shipping highlights.
+    - Specifications Table: Technical details table dynamically populated from item specifics.
+    - Policy Tabs: Tabbed interface for Shipping, Returns, Payment, and About Us.
+    - Description Body: Rich text area supporting dynamic placeholders.
+    - Footer: Support contact info, copyright notice, and social links.
+4. Style Inspector: 
+  - Customize fonts, font sizes, heading hierarchies, color accents, borders, margins, and column layouts.
+5. Responsive Viewport Controls: 
+  - Toggle between Desktop, Tablet, and Mobile views to verify responsive presentation across all devices.
+
+### 4. Code View & eBay Policy Compliance
+
+Click Code View to review the compiled HTML markup and verify compliance before publishing.
+
+- Dynamic Merge Tags: Uses dynamic tags like `{{product_title}}`, `{{product_description}}`, `{{product_images}}`, `{{item_specifics}}`, and `{{shipping_summary}}` that resolve automatically upon product export.
+- Active-Content Policy Enforcement: 
+  - Automatically disallows and strips JavaScript (`<script>`), Flash (`<object>`, `<embed>`), form elements, and external CSS style sheets that violate eBay listing policies.
+  - Enforces HTTPS on all embedded media assets to prevent mixed-content security warnings.
+  - Injects mobile-friendly viewport metadata for optimal eBay mobile app and mobile browser rendering.
+
+### 5. Applying Templates to Products
+
+Templates can be assigned at two levels:
+
+- Account Default: Assigned in Listing Templates tab. Automatically applied to all exported products unless overridden.
+- Product-Level Choice: In the [Edit eBay Listing Workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace), merchants can override the default and choose a specialized template tailored for that specific product line under the Template Studio tab.
+
+### Next Steps
+
+- Learn how to customize per-product listings in [Export Products & Edit eBay Listing Workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html).
+- Learn how orders import and sync in [Order Management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html).
+- Find answers to common questions in [FAQs & Troubleshooting](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html).
+
+## Order Management & Real-Time Synchronization
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html
+
+The Orders tab (WC Ebay Connector → Manage Account → Orders) enables store owners to centralize fulfillment by synchronizing customer orders placed on eBay directly into WooCommerce.
+
+### 1. Orders Management Table
+
+Enter the marketplace order number in Search By Ebay Order ID. Match the result to the store order before importing the sale again.
+
+The example hides both order IDs. Each sale shows Completed under Ebay Order Status and Processing under WC Order Status. Open the Store Order ID and check fulfillment before marking a WooCommerce order complete. Use View activity to check earlier actions before sending another request.
+
+- Ebay Order ID: Global alphanumeric eBay sales record identifier.
+- Store Order ID: Local WooCommerce order ID linking directly to the native WooCommerce Order edit page.
+- Ebay Order Status: Status reported from eBay (e.g., `Completed`, `Active`, `Cancelled`).
+- WC Order Status: Current WooCommerce order status badge (`Pending payment`, `Processing`, `Completed`, `Cancelled`).
+- Created At On Ebay: Timestamp recording when the order was originally placed on eBay.
+
+### 2. Order Import Methods
+
+#### Automated Scheduled Import
+
+First open Seller authorization → Refresh permissions. Paid order imports require Seller OAuth with Fulfillment access. If imports are paused, reconnect the same seller.
+
+Under Settings → General, set Scheduled Order Import to 15, 30 or 60 minutes. Use this as a backup for missed paid order notifications. Selecting Disabled stops scheduled discovery for that seller. Real-time import and updates to existing orders can still run.
+
+#### Manual Order Import
+
+1. Open Manage Account → Orders. Choose Import By Date for a range of UTC creation dates up to 120 days within available history.
+2. For specific sales, choose Import By Order Ids. Select comma, semicolon, colon or vertical bar and use that separator between IDs.
+3. Choose Import From eBay. Check the order queue. Use Retry fetching orders for retrieval failures. If a fetched order is waiting for a product, import or map the item. The order resumes automatically.
+
+Order Sync Safeguard
+
+Map products before importing orders. If an order includes items not yet present in WooCommerce, ensure that Auto Create Missing Order Products is enabled under [General Settings](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_1-general-settings).
+
+### 3. Order Processing & Inventory Flow
+
+On import, the connector links the order to an existing WordPress account if the billing email matches. Otherwise, WooCommerce records a guest order.
+
+1. Order Capture: When a buyer completes checkout and payment on eBay, the order is detected during the next sync run or incoming webhook.
+2. Product Matching: The connector checks order line items against mapped WooCommerce products.
+3. Missing Product Creation: If Auto Create Missing Order Products is enabled, any item sold on eBay that does not yet exist in WooCommerce is automatically created in your catalog with proper titles, prices, and SKU records.
+4. Order Status Assignment: The imported transaction is assigned the store's Default Order Status (`Processing`, `Completed`, or `On hold`) configured under General Settings.
+5. Stock Deduction: Check stock against the listing’s shared, independent or allocated quantity. The connector verifies stock changes during import and protects against duplicate deductions.
+6. Customer Notifications Suppressed: Standard WooCommerce order emails (new order, customer processing, customer completed) are automatically suppressed for imported eBay orders to avoid duplicate messages, as eBay sends buyer transactional notifications directly.
+7. Stock Synchronization: When order statuses change or inventory adjusts in WooCommerce, stock levels synchronize back across connected eBay listings in real time to prevent overselling.
+
+#### Review anonymized eBay orders
+
+When the connector verifies an eBay [Marketplace Account Deletion](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion) request, the connector checks for matching Production orders in the background, even if Real Time Sync is off.
+
+WooCommerce removes buyer contact details and existing order notes, then records the sale as a guest order. Products, totals, order status and the link to the eBay order remain intact. The buyer’s WordPress account and unrelated purchases stay unchanged. For 90 days, the connector uses a protected buyer identifier to prevent matching late imports from restoring contact details.
+
+Check open orders before shipping
+
+Open orders can lose their shipping address while their status stays the same. Check the new fulfillment note under WooCommerce → Orders before dispatching the order.
+
+Go to WooCommerce → Status → Logs and select `fmebay-privacy`. Use the log to identify orders or accounts that need your attention.
+
+- Older imports or no match — Version 5.0.0 did not always save a buyer identifier. Check older imports, conflicting order links and linked WordPress profiles. Check separately retained records and any orders flagged for manual review.
+- Closed seller account — Review outstanding orders and retained records before disconnecting the seller.
+- Failed processing — The connector retries interrupted jobs automatically. If the log reports a final failure, open WooCommerce → Status → Scheduled Actions, find `fmebay_process_account_deletion`, resolve the reported issue and retry the failed action.
+
+### 4. High-Performance Order Storage (HPOS) & Native Order Source Column
+
+WooCommerce eBay Connector is compatible with WooCommerce High-Performance Order Storage (HPOS / Custom Order Tables) and legacy post-based order storage:
+
+- Direct CRUD API Support: Database operations use native WooCommerce CRUD APIs (`wc_get_order()`, `$order->save()`).
+- Unified HPOS Links: Order links generated in the connector's table direct merchants automatically to the appropriate HPOS editor (`admin.php?page=wc-orders` or `post.php`).
+- Native "Order Source" Column: Across WooCommerce's main order list (WooCommerce → Orders under both HPOS and legacy table views), the connector registers an Order Source column that identifies whether each transaction originated from Ebay or WooCommerce, allowing fulfillment teams to identify marketplace sales immediately.
+- Block Checkout Compatibility: Fully compatible with modern WooCommerce checkout blocks and order attribute extensions.
+
+### Manage an imported order
+
+Open Manage Account → Settings → Order actions. Select the operations you allow for this seller and choose Save order action settings. Each shipment, refund or cancellation needs separate confirmation.
+
+Check the Status column after saving. Full and partial refunds have separate permissions. Cancel order on eBay lets the seller start a cancellation. Respond to buyer cancellation requests controls replies to requests the buyer started.
+
+To complete orders in the background after full shipment, enable both Automatically refresh changes made on eBay and Mark WooCommerce orders as Completed when fully shipped on eBay.
+
+| Setup message | What to do |
+| --- | --- |
+| Seller authorization required | Reconnect the seller who owns the order. Grant access and refresh permissions. |
+| Signing setup required | In Financial action signatures, select Create signing key for the application and environment. Check the UTC expiry and use Rotate signing key before expiration. Ask your administrator to rotate a server-managed key. Signatures apply to refunds and cancellations for EU, UK and unknown seller locations. |
+| Sandbox verification required | Complete the operation on a test order with the corresponding Sandbox application. Select its confirmed result in Sandbox cancellation verification and choose Link Sandbox evidence. Verify seller cancellation, approval and decline separately. |
+
+#### Check the original sale
+
+Follow the Store Order ID to WooCommerce → Orders. In the eBay panel, select Refresh from eBay. Compare the original buyer total and currency with Seller Hub. Expand line details for quantity, discounts, shipping, buyer fees, price adjustments and tax collected by the seller or eBay. Some taxes are only available at order level. Keep the original sale intact and record later adjustments separately.
+
+Select the action button in the eBay panel, enter the details and choose Review action. If JavaScript is disabled, follow View available eBay order actions to reach the actions page. Review the order ID and amounts, then choose Confirm and send to eBay only when the preview is correct. If the order changes, discard the preview and review the latest details.
+
+#### Send shipping fulfillment
+
+1. Check existing packages and remaining units. Choose Send shipping fulfillment and select the items and quantities in this package.
+2. Enter the actual ship date and time in UTC, between purchase and now. Enter both the eBay carrier code and tracking number, or leave both blank.
+3. Choose Review shipment, confirm the package and check the fulfillment ID. Repeat for remaining items only.
+
+To complete fully shipped orders automatically, enable automatic refresh and Mark WooCommerce orders as Completed when fully shipped on eBay. Only Processing orders qualify, and eBay must confirm every line.
+
+#### Issue a full or partial refund
+
+1. Choose Issue a refund. Compare the original amount, eBay-collected amounts, confirmed and pending refunds and remaining seller balance. Check any local-only refund in Seller Hub before proceeding.
+2. Choose a full refund or a partial refund By order amount, By item or By quantity. For item amounts, leave unaffected lines blank. Quantity refunds divide discounted item value and seller-collected item tax across units. Shipping and fees are separate. Use an amount if quantities cannot be verified.
+3. Select a reason, review the amount and confirm. Check settlement before issuing another refund. For an open case, follow the repayment instructions in Seller Hub.
+
+#### Cancel an order or respond to a buyer
+
+Refresh payment, shipment and request status first. For an eligible whole order choose Cancel order on eBay, select the actual reason and check all quantities. For a pending buyer request, verify the response deadline and choose Approve buyer cancellation or Decline buyer cancellation. Review and confirm the decision. For paid cancellations eBay handles repayment. Check settlement and inventory separately before refunding or restocking.
+
+#### Check action history
+
+Choose View activity and open the last result. Queued or awaiting confirmation means the outcome is still pending. Use Refresh status instead of sending again. For Needs review, compare Seller Hub and use Verify reference when offered. For a failed action, fix the reported issue and review a fresh preview.
+
+### 5. Support & Quick Resources
+
+- [Interactive Admin Demo](https://wpdemo.webkul.com/woocommerce-ebay-connector/) – Test order fulfillment and synchronization live.
+- [Official Webkul Store Product Page](https://store.webkul.com/WooCommerce-eBay-Connector.html) – Purchase licenses and view extension details.
+- [License Activation Guide](https://wpdoc.webkul.com/license-validator/) – Instructions on activating and managing your plugin license.
+- [Webkul UVdesk Support Portal](https://webkul.uvdesk.com/en/customer/create-ticket/) – Open a support ticket with our engineering team.
+
+### Next Steps
+
+- Explore troubleshooting solutions in [FAQs & Troubleshooting](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html).
+- Compare Webkul's solution with alternatives in [Competitive Comparison](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/comparison.html).
+
+## FAQs & Troubleshooting
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html
+
+Find answers to common questions and solutions to frequent setup or synchronization issues.
+
+[!TIP] Interactive Help Center For task-oriented recipes, role-based workflows, an interactive error diagnostic directory, and marketplace limitation tables, visit the [eBay Connector Help Center](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html).
+
+### Frequently Asked Questions
+
+#### Does the connector support variable products?
+
+Yes. Both simple and variable products can be imported from eBay into WooCommerce and exported from WooCommerce to eBay, including variations, specific SKUs, prices, stock counts, and variation-level image sets.
+
+#### Can I connect multiple eBay seller accounts?
+
+Yes. The connector includes a multi-account hub. You can connect multiple eBay accounts across different international marketplace sites (e.g., US, UK, Australia, Germany) and manage their settings, categories, and orders independently from a single WordPress dashboard.
+
+#### Why is Marketplace Account Deletion still unverified?
+
+Open Settings → eBay Notifications for the Production seller. Select the [Marketplace Account Deletion](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion) heading to expand the panel.
+
+- Setup Required — The panel needs a signed notification, even if eBay has already confirmed the endpoint. Check that the Production keys are saved, then select Send Test Notification on eBay. Return to the tab to refresh the status.
+- Verification Failed — The connector could not verify the notification signature. Check the App ID and copy its endpoint and token again. Save both on eBay and send another test.
+- Verified — The connector accepted a signed notification for this app. On your next visit, the collapsed panel shows the last verified delivery time. To check whether processing finished, [review anonymized orders](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#anonymized-ebay-orders) and the privacy log.
+
+#### How does the connector handle eBay API rate limits?
+
+The connector actively monitors remaining API calls. If the daily threshold approaches limit boundaries, import tasks pause automatically to protect your account. The queue displays remaining calls and reset time, and resumes automatically once calls reset (with a manual Resume Now button).
+
+#### Do I need the PHP SOAP extension installed on my server?
+
+No. While earlier versions required `php-soap`, the connector includes a native HTTP transport fallback. The plugin runs seamlessly on cloud hosting or shared servers where `SoapClient` and `SoapServer` are not enabled.
+
+#### Will imported eBay orders deduct inventory in WooCommerce?
+
+Yes. When an order is pulled from eBay, WooCommerce decrements the inventory for each matching product line item, ensuring stock remains uniform across both WooCommerce and eBay.
+
+#### Why are my product images not showing on eBay?
+
+eBay enforces strict image hosting requirements. If images fail to display on eBay:
+
+1. Resolution: Images must be at least 500 pixels on the longest side (at least 1000px recommended for eBay's zoom feature).
+2. Format: eBay accepts `JPEG`, `PNG`, `TIFF`, `BMP`, and `GIF` formats.
+3. HTTPS Accessibility: Product image URLs must be publicly accessible over secure HTTPS. Staging sites behind basic authentication or firewalls cannot deliver images to eBay.
+4. Gallery Limit: eBay allows up to 12 images per listing.
+
+#### Can I set custom prices for eBay that differ from my WooCommerce store?
+
+Yes. You have two flexible options:
+
+- Price Rules: Set automatic percentage or fixed markups/markdowns under WC Ebay Connector → Manage Account → Settings → Price Rules (e.g., +15% to offset eBay selling fees).
+- Per-Product Price Overrides: Set a custom price directly for any individual item in the [Edit eBay Listing workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace).
+
+#### How do order statuses map between eBay and WooCommerce?
+
+New paid orders use the seller’s Default Order Status in General. Processing is the initial selection. To complete Processing orders automatically, enable automatic refresh and completion on full shipment under Order actions. A partial shipment does not trigger completion. Check cancellation and refund settlement separately in the order’s eBay activity.
+
+#### Can I connect a single eBay account to multiple WooCommerce stores?
+
+No. An eBay account should only be connected to one WooCommerce installation. Connecting a single eBay seller account to multiple independent stores causes webhook conflicts, duplicated order imports, and stock collisions. However, you can connect multiple eBay accounts to a single WooCommerce store using the multi-account hub.
+
+#### How is the plugin licensed and what happens when support expires?
+
+The plugin is sold as a one-time purchase lifetime license for a single WordPress installation with no monthly subscription or per-order transaction fees. Your license includes free lifetime minor updates and 3 months of technical support. If the support period ends, the plugin remains 100% functional on your store indefinitely.
+
+#### Where can I find error logs and debug information?
+
+- Action Scheduler Queues: Navigate to Tools → Scheduled Actions (or WooCommerce → Status → Scheduled Actions) and filter by group `fmebay`.
+- System Logs: Navigate to WooCommerce → Status → Logs and select `fmebay-*` log files from the dropdown to review API payloads, HTTP status codes, and error traces.
+
+### Common Issues & Troubleshooting
+
+#### 1. "eBay API error: Invalid credentials or token expired"
+
+- Cause: The seller grant has expired or the selected environment and keys do not match.
+- Resolution
+  1. Check Sandbox or Production and the application keys for this seller.
+  2. Open Seller authorization and choose Reconnect to eBay. Sign in as the original seller.
+  3. Refresh permissions and confirm Fulfillment access for order imports.
+
+#### 2. "Required item specifics missing for category"
+
+- Cause: eBay mandates certain attributes (such as Brand, Size, or MPN) for specific leaf categories before accepting a listing.
+- Resolution: 
+  1. Ensure the store category is mapped to a valid eBay leaf category in [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html), which automatically imports required category attribute terms.
+  2. Navigate to WC Ebay Connector → Manage Account → Export Products.
+  3. Click eBay Setup on the product row and open the Item Specifics tab.
+  4. Enter the required attribute values (e.g., Brand, MPN) or click Add Specific to supply custom attributes before queueing the item for export.
+
+#### 3. Orders not importing automatically
+
+- Cause: Seller access, delivery settings or scheduled processing may need attention.
+- Resolution: 
+  1. Check WooCommerce → Status → Scheduled Actions.
+  2. Verify Fulfillment access and the seller’s Scheduled Order Import interval. For immediate imports check the Paid order subscription. Search Sync Monitor for the order ID and resolve any missing product mapping.
+  3. Ensure your server has a native system cron job configured (calling `wp-cron.php` every 5–15 minutes) rather than relying exclusively on WordPress page visitor traffic.
+
+#### 4. Background image import paused or slow
+
+- Cause: Large image sizes or slow eBay image server responses.
+- Resolution: 
+  1. The connector handles product data first and image processing in a dedicated background queue.
+  2. Check the administrative notification banner at the top of the account screen to see remaining image counts.
+  3. If paused, click Resume Background Process.
+
+#### How can my site administrator investigate discrepancies?
+
+With WP-CLI access, run `wp fmebay pilot-status 1` for seller 1, replacing 1 with the account ID. Use `wp fmebay compare-orders 1 2026-12-01 2026-12-02` to compare historical sales over a short UTC date range. An exit code of 2 indicates discrepancies. Check the affected records before taking action.
+
+Use `compare-active-listings` and `compare-shipping` with the same command prefix and seller ID. For one listing use `wp fmebay listing-compare 1 123456789012` with your own IDs. Use `wp help fmebay` to inspect migration, legacy usage, notification retry and listing reconciliation commands. Verify the remote result before any recovery operation.
+
+### Next Steps
+
+- Explore quick solutions in the [eBay Connector Help Center](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html).
+- Review our competitive advantages in [Competitive Comparison](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/comparison.html).
+- For further assistance, contact our team in [Support](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html).
+
+## WooCommerce eBay Connector Help Center
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html
+
+Fast answers, step-by-step setup recipes, error diagnostics, and marketplace constraints for WooCommerce eBay Connector.
+
+Popular:[Category Not Mapped](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#_1-the-product-category-is-not-mapped-with-the-ebay-category)
+[Item Country Code](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#_2-input-data-for-tag-item-country-is-invalid-or-missing)
+[Item Specifics](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#_3-required-item-specifics-missing-for-category)
+[API Limits](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#ebay-listing-rules-limits-at-a-glance)
+[Product Export](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#what-are-you-trying-to-do)
+[HPOS Orders](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#frequently-asked-questions)
+[Price Rules](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#frequently-asked-questions)
+
+### What Are You Trying to Do?
+
+Jump directly to common tasks, step-by-step walkthroughs, and setup recipes:
+
+[Connect eBay account for the first time](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#option-a-the-interactive-setup-wizard)
+[Map store categories to eBay leaf categories](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html#_3-the-category-mapping-workspace-view-map)
+[Export products to eBay](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_2-export-actions)
+[Resolve missing item specifics](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace)
+[Design custom HTML listing templates](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html#_3-the-visual-builder-workspace)
+[Set price markups to offset eBay fees](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_4-price-rules)
+[Automate order import & stock sync](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#automated-scheduled-import)
+[Fix an error message or API issue](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html#common-error-code-diagnostic-directory)
+
+### I Need Help As…
+
+Role-based navigation tailored for your daily responsibilities:
+
+#### Store Owner & Catalog Manager
+
+Configure stores, map categories, set pricing margins, and export items to eBay.
+
+[Installation and activation](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html)
+[Connect multiple eBay accounts](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_3-multi-account-management)
+[Category and store category mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html)
+[Price markup and margin rules](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_4-price-rules)
+[Batch and individual product export](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html)
+[Visual description template builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html)
+[Exclude specific products from sync](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_7-exclude-product-sync)
+
+#### Fulfillment & Operations Team
+
+Manage marketplace sales, order status transitions, tracking numbers, and live stock.
+
+[Orders management table & audit log](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_1-orders-management-table)
+[Automated 15-minute order cron](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#automated-scheduled-import)
+[Manual order fetch by date or ID](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#manual-order-import)
+[HPOS Order Source column & badges](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_4-high-performance-order-storage-hpos-native-order-source-column)
+[Order processing & status workflow](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_3-order-processing-inventory-flow)
+[Real-time inventory & stock synchronization](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_3-order-processing-inventory-flow)
+[Auto-create missing products during import](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#product-export-fulfillment-settings)
+
+#### Technical & System Administrator
+
+Maintain API tokens, monitor call thresholds, inspect queues, and review system logs.
+
+[System prerequisites & PHP requirements](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html#system-requirements)
+[OAuth 2.0 user token & account consent](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#step-3-generate-user-token-grant-consent)
+[Trading API rate limits & auto-pause](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_4-real-time-ebay-api-limits-monitor)
+[Sandbox mode testing environment](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#step-4-optional-sandbox-account-setup)
+[Action Scheduler background queues](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html#where-can-i-find-error-logs-and-debug-information)
+[WooCommerce debug logs (fmebay-*)](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html#where-can-i-find-error-logs-and-debug-information)
+[Submit a technical support ticket](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html#webkul-helpdesk-ticket-system)
+
+### Browse Help Topics
+
+Explore all merchant guides, configuration tutorials, and architectural overviews:
+
+[Getting Started & OverviewPlugin introduction, architectural workflow, and key system concepts.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/index.html)
+[Features InventoryComplete inventory of sync capabilities, multi-account hubs, and template tools.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html)
+[Installation & RequirementsServer requirements, module upload, licensing, and update setup.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html)
+[eBay Account Setup & OAuthConnecting eBay accounts, API credentials, Sandbox mode, and rate monitors.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html)
+[Configuration & SettingsGlobal defaults, price rules, sync intervals, and exclusion blacklists.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html)
+[Category & Specifics MappingMap store categories to eBay leaf nodes and configure category attributes.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html)
+[Product Import from eBayImport active eBay listings into WooCommerce with stock, images, and variations.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html)
+[Export Product & WorkspaceBatch export queues, listing previews, and per-product listing customization.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html)
+[Visual Listing TemplatesDrag-and-drop HTML description builder with live compliance validation.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html)
+[Orders & Stock ControlReal-time inventory deduction, HPOS order source badges, and cron sync.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html)
+[Competitive ComparisonHead-to-head comparison against competing marketplace integrations.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/comparison.html)
+[Support & ResourcesPre-ticket diagnostics, Webkul HelpDesk tickets, live demos, and store links.](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html)
+
+### Requirements and Compatibility
+
+| Component | Minimum Supported | Recommended / Tested | Notes |
+| --- | --- | --- | --- |
+| WordPress | 6.0 | 6.5 – 6.8+ | Standard single-site and WordPress Multisite supported. |
+| WooCommerce | 8.0 | 9.0 – 9.8+ | Compatible with Cart/Checkout Blocks. |
+| PHP | 7.4 | 8.1 – 8.3+ | Compatible with modern PHP 8 strict types and JIT. |
+| Order Storage | Post-based (`wp_posts`) | HPOS (`Custom Order Tables`) | Compatible with HPOS; renders native Order Source column. |
+| PHP Extensions | `curl`, `json`, `openssl` | `curl`, `mbstring`, `gd` / `imagick` | `php-soap` is optional. The connector includes a native HTTP fallback. |
+| eBay APIs | Trading API (REST/XML) | Latest eBay API schema | Supports production marketplaces and eBay Sandbox. |
+| SSL / HTTPS | TLS 1.2+ required | TLS 1.3 | eBay strictly requires public HTTPS image URLs and webhook endpoints. |
+
+### eBay Listing Rules & Limits at a Glance
+
+Marketplaces enforce strict listing rules. Keeping these limits in mind prevents export failures before queueing items:
+
+| Listing Parameter | eBay Platform Limit | Plugin Behavior & Solution |
+| --- | --- | --- |
+| Product Title | Max 80 characters | If your WooCommerce product title is longer, use the Edit eBay Listing workspace to define an optimized 80-character marketplace title without altering your WooCommerce product title. |
+| Product Images | Min 500px, max 12 images | eBay recommends 1000px+ for zoom. Images must be served over public HTTPS. The connector exports up to 12 gallery images. |
+| Category Selection | Leaf categories only | eBay rejects items mapped to top-level or branch categories. Use the Category Mapper to drill down to terminal leaf nodes. |
+| Daily API Quota | 5,000 calls / 24 hours (default Trading API quota) | The connector actively monitors remaining API calls. If the limit boundary is reached, sync tasks pause automatically to protect your account. |
+| Item Location & Country | ISO Country Code & Postal Code | Configured in WC Ebay Connector → Manage Account → Settings → Shipping Settings (Default Country Code Type) and Settings → General Settings (Pin code of item location). |
+| Transaction Fees / Markups | Variable eBay category fees (8% – 15%) | Configure Price Rules to apply percentage or fixed markups to offset marketplace selling fees automatically. |
+
+### Frequently Asked Questions
+
+#### How does the connector prevent duplicate product listings on eBay?
+
+The connector links exported products to their corresponding eBay Item ID so that subsequent export actions update the existing listing rather than creating a duplicate:
+
+- Unique Catalog SKUs: Ensure each WooCommerce product has a distinct, valid SKU.
+- Duplicate SKU Guard: In WC Ebay Connector → Manage Account → Settings → General Settings, enable the Prevent Duplicate Product setting so imported products matching existing store SKUs are not duplicated.
+- Automatic Listing Tracking: Once an item has been exported, WooCommerce stores its assigned eBay Item ID. Re-queueing that product automatically updates the live eBay listing rather than creating a new one.
+
+#### Why do I see "Product category is not mapped with Ebay category"?
+
+eBay requires every listing to be assigned to an active eBay leaf category (a bottom-level category that has no child sub-categories). If the product's assigned WooCommerce category has not yet been mapped, or was mapped to a parent category, eBay rejects the export.
+
+Solution: Navigate to WC Ebay Connector → Manage Account → Category Mapping, click Map Category, select your WooCommerce category, drill down to the terminal eBay leaf node, and save.
+
+#### What causes "Input data for tag <Item.Country> is invalid or missing"?
+
+eBay requires an ISO country code and item postal location for all exported listings. This error appears when the country code has not been selected in account settings.
+
+Solution: Navigate to WC Ebay Connector → Manage Account → Settings → Shipping Settings. Under the Listing Options section, select your country in the Default Country Code Type dropdown. Also verify that Pin code of item location is configured under Settings → General Settings.
+
+#### Can I connect multiple eBay seller accounts?
+
+Yes. WooCommerce eBay Connector includes a multi-account hub. You can link multiple eBay accounts across different international marketplaces (such as US, UK, Australia, Germany) and manage their individual settings, category mappings, and order queues independently from a single WordPress dashboard.
+
+#### Does the connector require the PHP SOAP extension?
+
+No. The connector includes a native HTTP transport fallback. While servers with `php-soap` continue to use it seamlessly, cloud environments and shared hosts without `SoapClient` run all eBay Trading API calls via standard cURL HTTP transport.
+
+#### Will imported eBay orders trigger customer emails from WooCommerce?
+
+No. The connector automatically suppresses standard WooCommerce buyer transactional emails (such as New Order, Processing Order, and Completed Order) for orders imported from eBay. This prevents buyers from receiving confusing duplicate notifications, as eBay communicates transactional updates directly.
+
+#### Is the connector compatible with WooCommerce High-Performance Order Storage (HPOS)?
+
+Yes. WooCommerce eBay Connector is compatible with WooCommerce High-Performance Order Storage (HPOS / Custom Order Tables) as well as legacy post-based storage. It registers a native Order Source column across the main Orders list (WooCommerce → Orders) with clear badges indicating whether each order originated from Ebay or WooCommerce.
+
+#### Can I set custom prices for eBay without altering my WooCommerce prices?
+
+Yes. You have two flexible methods:
+
+- Automated Price Rules: Define percentage or fixed markups (e.g., +12% to cover eBay final value fees) under WC Ebay Connector → Settings → Price Rules.
+- Per-Product Price Overrides: Enter a specific marketplace price for any item in the [Edit eBay Listing workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace) prior to export.
+
+#### How do I restore seller access?
+
+Open Seller authorization for the affected seller, reconnect with Seller OAuth and refresh permissions. Confirm Fulfillment access before retrying an order import.
+
+#### Where can I find connector error logs and Action Scheduler tasks?
+
+The connector logs events and background tasks across two native tools:
+
+- Scheduled Queues: Go to Tools → Scheduled Actions (or WooCommerce → Status → Scheduled Actions) and filter by group `fmebay`.
+- System Logs: Go to WooCommerce → Status → Logs and select the latest `fmebay-*` log file from the dropdown to review API payloads, HTTP status codes, and trace details.
+
+### Known Marketplace Limitations & Official Workarounds
+
+Marketplace integrations operate within eBay's API specifications. The table below lists these platform rules and the connector's built-in workarounds:
+
+| Platform Limitation | Root Cause | Official Workaround |
+| --- | --- | --- |
+| Parent Categories Rejected | eBay will not accept product listings mapped to non-leaf categories. | Use the interactive Category Mapper to drill down through parent levels until you reach an active leaf node (level 3–5). |
+| 80-Character Title Limit | eBay strictly caps listing titles at 80 characters. | Open the Edit eBay Listing workspace before export and craft a concise, keyword-rich 80-character marketplace title without altering your WooCommerce product title. |
+| Image URLs Behind Firewalls | eBay EPS (eBay Picture Services) must fetch images directly over public HTTPS. | Ensure staging sites or password-protected stores allow public HTTP access for `/wp-content/uploads/`, or export from a live environment. |
+| Trading API Call Boundaries | Standard developer accounts receive 5,000 API calls per 24 hours. | The connector features real-time quota tracking that automatically pauses export and import queues as boundaries approach, resuming once calls reset. |
+| Transactional Email Collisions | WooCommerce default templates would notify eBay buyers twice. | The connector hooks directly into WooCommerce email dispatchers and automatically suppresses customer notifications on imported eBay sales. |
+
+### Common Error Code Diagnostic Directory
+
+Search or browse literal error strings returned by the eBay API or export queue:
+
+| Exact Error String | Why It Occurs | Fast Resolution Steps |
+| --- | --- | --- |
+| `Product category is not mapped with Ebay category` | The product's WooCommerce category has not been mapped to an active eBay leaf category. | 1. Go to Category Mapping. 2. Click Map Category. 3. Map your store category to the target eBay leaf node and save. 4. Re-queue the product for export. |
+| `Input data for tag <Item.Country> is invalid or missing` | The listing payload is missing the country code or item postal location from account settings. | 1. Navigate to WC Ebay Connector → Manage Account → Settings → Shipping Settings. 2. Under the Listing Options section, select your country from Default Country Code Type. 3. Go to Settings → General Settings and ensure Pin code of item location is filled. 4. Re-export the product. |
+| `Required item specifics missing for category` | The selected eBay category mandates attributes (e.g., Brand, MPN, Size) that are empty. | 1. Open Export Products and click eBay Setup on the product row. 2. Switch to the Item Specifics tab. 3. Enter required values or click Add Specific. 4. Save and export. |
+| `eBay API error: Invalid credentials or token expired` | The seller grant or application keys need attention. | Check the environment, reconnect the original seller and refresh permissions. |
+| `Duplicate SKU detected` | A product with the same SKU already exists in WooCommerce. | 1. Ensure unique SKUs across your catalog. 2. Enable Prevent Duplicate Product in Settings → General Settings. 3. Re-queue the sync task. |
+| `Image URL is not accessible over HTTPS` | The product image is hosted on HTTP or is blocked by basic auth / firewall. | 1. Verify your WordPress site has an active SSL certificate. 2. Confirm image URL opens in an incognito browser without login. 3. Re-queue the export action. |
+
+### Search Tips & Marketplace Vocabulary Bridge
+
+The documentation bridges terminology between WooCommerce and eBay. Searching either phrase will surface the relevant guides:
+
+| If You Call It… (WooCommerce Store) | eBay Calls It… | Where It Is Configured |
+| --- | --- | --- |
+| Product Attributes (Brand, Material, Size) | Item Specifics | [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html)
+ & [Listing Workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace) |
+| Sub-category / Terminal Category | Leaf Category | [Category Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html) |
+| Shipping Methods (Flat rate, Free shipping) | Shipping Business Policy | [Account Defaults](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_2-shipping-listing-policies) |
+| Store Refund & Return Policy | Return Business Policy | [Return Settings](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_3-return-policy-settings) |
+| Store Payment Gateways | Payment Business Policy | [General Settings](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_1-general-settings) |
+| Product Price Markup / Margin | Price Rules | [Price Rules Configuration](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_4-price-rules) |
+| Vehicle Fitment / Compatibility | eBay Item Compatibility (ePID) | [eBay Compatibility Extension](https://store.webkul.com/woocommerce-ebay-item-compatibility.html) |
+| Order Origin Flag | Order Source Column | [Order Management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_4-high-performance-order-storage-hpos-native-order-source-column) |
+
+### Still Need Help?
+
+### Talk to the Webkul Support Team
+
+If the guides and diagnostic tables above did not resolve your issue, our marketplace integration engineering team is ready to assist.
+
+[Submit a Ticket ↗](https://webkul.uvdesk.com/en/customer/create-ticket/)
+[Explore Live Demo ↗](https://wpdemo.webkul.com/woocommerce-ebay-connector/)
+[Email Support](mailto:support@webkul.com)
+
+Support portal: [webkul.uvdesk.com](https://webkul.uvdesk.com)
+ · Email: [support@webkul.com](mailto:support@webkul.com)
+
+## Support & Assistance
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html
+
+We are dedicated to ensuring your WooCommerce and eBay integration runs smoothly and reliably.
+
+### Webkul Helpdesk & Ticket System
+
+For technical assistance, bug reports, or integration questions regarding WooCommerce eBay Connector:
+
+- Official Support Portal: Visit the [Webkul Helpdesk](https://webkul.uvdesk.com/)
+ or [Webkul Ticket System](https://webkul.com/ticket/).
+- Submit a Ticket: Provide your order ID, WordPress/WooCommerce version numbers, PHP error logs, and detailed steps to reproduce the issue.
+- Direct Email: [support@webkul.com](mailto:support@webkul.com)
+- Response Window: Our dedicated support engineers typically respond within 24–48 business hours (Monday through Friday).
+
+### Before Contacting Support
+
+To help our technical team diagnose and resolve your inquiry as quickly as possible, please gather the following store information:
+
+#### Required Information Checklist
+
+| Information | Where to Find It |
+| --- | --- |
+| WordPress Version | WordPress Dashboard → Updates |
+| WooCommerce Version | WooCommerce → Status → System Status |
+| Plugin Version | Plugins → Installed Plugins (`WooCommerce eBay Connector`) |
+| PHP Version | WooCommerce → Status → System Status |
+| Active eBay Marketplace Site | WC Ebay Connector → Manage Account → Settings (`US`, `UK`, `DE`, etc.) |
+| Server Error Logs | `/wp-content/debug.log` or WooCommerce → Status → Logs |
+
+#### How to Enable WordPress Debug Mode
+
+If you encounter a blank screen, 500 server error, or unexpected sync termination, temporarily enable debugging in your `wp-config.php` file:
+
+`// Add to wp-config.php before "/* That's all, stop editing! */" define( 'WP_DEBUG', true ); define( 'WP_DEBUG_LOG', true ); define( 'WP_DEBUG_DISPLAY', false ); `
+
+Error entries will be appended to `/wp-content/debug.log`, which you can attach securely to your support ticket.
+
+### Reporting Bugs
+
+Found an unexpected issue? Submit a ticket using the following structured format to expedite review:
+
+`**Summary:** Brief description of the issue  **Steps to Reproduce:** 1. Navigate to WC Ebay Connector → ... 2. Select ... 3. Click ...  **Expected Result:** What should happen **Actual Result:** What happens instead (include exact error message)  **Environment:** - WordPress: 6.8 - WooCommerce: 10.5 - Plugin Version: 5.0.0 - PHP: 8.2 `
+
+### Support Coverage & Policies
+
+#### What Is Covered Under Included Support
+
+- ✅ Bug fixes, patches, and verified defect resolutions.
+- ✅ Assistance with module installation, activation, and initial setup.
+- ✅ Explanations regarding connector settings, mapping rules, and workflows.
+- ✅ Compatibility updates for major WordPress and WooCommerce releases.
+
+#### What Is Not Covered
+
+- ❌ Custom theme styling or third-party checkout/multivendor plugin conflicts.
+- ❌ Web server administration, PHP compilation, or reverse-proxy server misconfigurations.
+- ❌ Custom code modifications or feature development beyond the core plugin.
+
+### Customization & Custom Development
+
+Need specialized functionality tailored to your unique catalog structure or bespoke business processes?
+
+- Custom eBay marketplace API integrations.
+- Tailored inventory synchronization logic with ERP or warehouse management systems.
+- Customized visual listing template blocks or automated repricing algorithms.
+
+To request a consultation or custom quote, contact our enterprise services team at [sales@webkul.com](mailto:sales@webkul.com)
+ or submit an inquiry through the [Webkul Custom Development](https://webkul.com/custom-development/) page.
+
+### Useful Resources
+
+- [Official Webkul Store Product Page](https://store.webkul.com/WooCommerce-eBay-Connector.html)
+- [Interactive Admin Demo](https://wpdemo.webkul.com/woocommerce-ebay-connector/)
+- [CodeCanyon Product Page](https://codecanyon.net/item/wordpress-woocommerce-ebay-connector-plugin/21129861)
+- [Webkul WordPress & WooCommerce Documentation Hub](https://wpdoc.webkul.com/)
+
+## WooCommerce eBay Plugin Comparison
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/comparison.html
+
+Selling on eBay from WooCommerce is a strategic long-term decision: the connector you pick decides how listings are published, how stock stays accurate across two dynamic catalogs, and whether daily operations run automatically or demand constant manual attention. This WooCommerce eBay plugin comparison puts the Webkul WooCommerce eBay Connector side by side with three widely used alternatives — CedCommerce eBay Integration, WP-Lister for eBay, and Codisto (ChannelEngine) — so you can evaluate each solution on the capabilities that matter in day-to-day eBay selling and operations.
+
+The Webkul connector is a native WooCommerce integration that runs [two-way product synchronization](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html)
+ for simple and variable items, [imports eBay orders directly into the WooCommerce dashboard](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html)
+, [maps eBay categories and store categories](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html)
+, provides a built-in [visual listing template builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html)
+ and [per-product listing workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace)
+, and automates inventory and price rules across multiple eBay accounts and global marketplaces from a single unified admin. For the complete inventory of capabilities, explore the full [Features](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html) guide.
+
+How this comparison was prepared
+
+Competitor capabilities below are taken from each vendor's own public website, marketplace listing, or documentation as of October 2026. Where a vendor does not document a capability, the table notes Not documented rather than assuming it is missing. Because marketplace APIs, features, and subscription pricing change frequently, treat this comparison as an architectural guide and verify before purchase with each respective vendor.
+
+### WooCommerce eBay Plugin Comparison Table
+
+The table below contrasts native WordPress integrations and cloud middleware across core eBay integration capabilities. Every claim for Webkul links directly to the corresponding documentation page.
+
+| Capability | Webkul eBay Connector | CedCommerce eBay Integration | WP-Lister for eBay | Codisto (ChannelEngine) |
+| --- | --- | --- | --- | --- |
+| Architecture & hosting | Native WordPress plugin, 100% self-hosted on your server ([Features](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html)) | Native WooCommerce plugin paired with CedCommerce cloud services | Native WordPress plugin running on your server | Hosted cloud SaaS application connected via bridge plugin |
+| Pricing & licensing model | One-time purchase, lifetime license, zero recurring order fees ([Store Page](https://store.webkul.com/WooCommerce-eBay-Connector.html)) | Annual recurring subscription ($149+/year) | Free Lite tier; Pro requires annual subscription or developer license | Monthly subscription based on order tiers + potential overages |
+| Order volume limits | Unlimited orders and catalog volume with zero per-transaction fees | Unlimited orders under active subscription | Not documented on Lite tier; store volume on Pro | Capped monthly order tiers with overage fees |
+| Two-way product sync | [Import eBay products to WooCommerce and export WooCommerce products to eBay](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html) | Product upload to eBay plus automatic import of eBay listings | Lists WooCommerce products to eBay; importing existing listings not documented on Lite page | Real-time listing sync driven from WooCommerce |
+| Simple & variable products | [Simple and variable products supported bidirectionally with variation image sets](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html#_1-product-table-overview) | Variable products supported; variations documented | Variable products supported; Pro can split variations into single listings | Simple and multi-variation products supported |
+| Order import & management | [Paid eBay orders imported into WooCommerce dashboard with real-time stock sync](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html) | Fulfil and ship eBay orders from WooCommerce dashboard | Not documented on Lite tier; order creation included in Pro | Integrated marketplace order flow in WooCommerce |
+| Auto-create missing order products | [Creates WooCommerce product automatically if an imported order item is not in store catalog](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#_3-order-processing-inventory-flow) | Not documented | Not documented | Not documented |
+| Inventory synchronization | [Real-time bidirectional stock sync with out-of-stock threshold protections](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_5-real-time-sync-settings) | Live inventory, pricing, and order sync | Documented on Pro tier; not documented on Lite tier | Real-time inventory counts updated on connected marketplace listings |
+| Real-time sync events | [Automatic creation, revision, and listing deletion triggered by eBay events](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_5-real-time-sync-settings) | Live event data sync documented | Not documented on Lite tier | Real-time marketplace sync for product updates |
+| Visual Listing Template Builder | [Built-in drag-and-drop designer with starter layouts, section palettes, and live mobile preview](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html) | Not documented; uses standard listing description template | Listing profiles with HTML and CSS editor; visual drag-and-drop not documented | Template customization via listing grid; visual block builder not documented |
+| eBay Policy Compliance Check | [Real-time scanner disallowing active content, non-HTTPS links, and invalid viewport tags](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html#_4-code-view-ebay-policy-compliance) | Not documented on extension page | Item verification with listing fee preview before publishing | Marketplace listing validation prior to publish |
+| Edit eBay Listing Workspace | [Per-product workspace to override title, subtitle, price, quantity, condition, and template](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace) | Not documented on extension page | Listing profile overrides per product | Inline field edits in XpressGrid spreadsheet |
+| Category & Store Category Mapping | [Interactive category mapper for eBay categories, store categories, and required item specifics](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html) | Category mapping supported in setup | eBay category selection and custom store categories | Marketplace categorization managed in grid view |
+| Price rule automation | [Fixed or percentage markup/markdown rules applied during import or export](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#_4-price-rules) | Not documented on extension page | Not documented on Lite tier | Marketplace-specific pricing rules configurable per site |
+| Multi-account management | [Connect and manage multiple eBay accounts and international sites from one WooCommerce backend](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_3-multi-account-management) | Not documented on extension page | Not documented on Lite tier; multi-account setup requires Pro | Multiple accounts managed from one dashboard |
+| Automotive parts compatibility | [Vehicle fitment / ePIDs compatibility supported via companion eBay Item Compatibility extension](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html#_2-catalog-listing-management) | Not documented on extension page | Requires custom attributes or separate fitment add-on | Not documented |
+| Background processing & rate limits | [Action Scheduler queues with rate-limit auto-pause and on-demand API limits monitor](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_4-real-time-ebay-api-limits-monitor) | Cloud server infrastructure manages call volume | Basic background cron; automated rate-limit pause not documented | Managed within hosted cloud architecture |
+| High-Performance Order Storage (HPOS) | [Compatible with WooCommerce HPOS and Custom Order Tables](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html#_4-order-management-stock-control) | Not documented on extension page | HPOS compatibility declared for Pro version | N/A (Connects via WooCommerce REST API) |
+| Sandbox testing mode | [Full eBay Sandbox environment integration for pre-production testing](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#option-a-the-interactive-setup-wizard) | Not documented on extension page | Verification mode before listing | 14-day free trial on cloud platform |
+| Activity logs & audit trail | [Detailed automated sync logs, webhook events, and Action Scheduler task traces](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html) | Not documented on extension page | Error log viewer documented in Pro | Activity history logged on cloud platform |
+| Documentation & technical support | [Comprehensive merchant documentation guide plus direct Webkul HelpDesk ticket support](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html) | Product updates and customer support included with active subscription | WordPress.org community forum for Lite; ticket support for Pro | In-app support and customer success team |
+
+### Key Advantages of the Webkul eBay Connector
+
+Genuine two-way synchronization, not one-way export. Many eBay tools are simple listers: they push WooCommerce products out to the marketplace and stop there. Webkul's connector provides [complete two-way synchronization](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html): you can import your existing eBay catalog (including variation combinations, item specifics, and high-resolution image galleries) into WooCommerce, or export your WooCommerce store products to eBay. Either WooCommerce or eBay can be where your product data originates.
+
+Built-in Visual Listing Template Builder. Writing raw HTML and CSS into tiny textarea boxes is error-prone and tedious. Version 5.0.0 of Webkul WooCommerce eBay Connector includes a dedicated, full-screen [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html). Merchants can select proven layout starters (Showcase, Precision, Atelier, Direct, Storefront), drag and drop modular section components (brand header, gallery carousel, specifications matrix, policy tabs), preview responsiveness on mobile viewports, and verify active-content compliance before publishing.
+
+Edit eBay Listing workspace for per-product control. Merchandising on eBay requires different tactics than selling on your own eCommerce store. The [Edit eBay Listing workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#_3-the-edit-ebay-listing-workspace) gives merchants surgical control: adjust listing titles (optimizing up to eBay's 80-character limit), add promotional subtitles, specify listing duration (30-day or Good 'Til Cancelled), select condition details, assign custom price or inventory overrides, and link dedicated listing templates on a product-by-product basis.
+
+Zero recurring transaction fees or volume caps. SaaS middleware platforms typically charge a monthly subscription fee combined with a percentage take on every marketplace order. As your sales grow, your software costs multiply. Webkul's connector is a one-time purchase self-hosted plugin: whether your store processes 50 orders or 50,000 orders each month, you pay zero per-order fees or monthly software commissions.
+
+Fault-tolerant background queues with rate-limit protection. Large catalogs with thousands of items and multi-megabyte image galleries can exhaust server resources and trigger eBay API call limits. Webkul uses WordPress Action Scheduler to process catalog imports, exports, and updates in resilient background batches. If your store approaches eBay's daily API call quota (`RemainingCallCount`), the system [automatically pauses the queue](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html#_4-rate-limit-auto-pause-resume) and resumes operations once the quota resets.
+
+Centralized multi-account hub. Managing multiple eBay brands or international storefronts shouldn't require separate WordPress installations. Webkul's [multi-account management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#_3-multi-account-management) allows you to connect several eBay seller accounts (across US, UK, Germany, Australia, and other global sites) and manage catalog listings, category mappings, and order imports from a single WooCommerce admin.
+
+### Which Businesses Should Choose Webkul eBay Connector
+
+The Webkul WooCommerce eBay Connector is purpose-built for merchants who demand enterprise-grade eBay integration without monthly subscription overhead:
+
+- Established WooCommerce brands expanding into eBay: Merchants who want their WordPress store to remain the master source of truth, centralizing catalog management and fulfillment in one place.
+- Experienced eBay power sellers launching WooCommerce: Sellers with substantial existing eBay catalogs who need to import thousands of active listings, variations, and images directly into WooCommerce without re-entering data.
+- High-SKU retailers and distributors: Catalogs with large numbers of simple and variable items that benefit from automated category mapping, bulk export queues, and price markup rules.
+- Multi-brand and international retailers: Businesses operating multiple eBay seller identities across different regional marketplaces (such as US, UK, Australia, and Germany) managed from a single admin.
+- Automotive parts and accessories merchants: Sellers who require vehicle fitment and compatibility listings on eBay Motors via the companion eBay Item Compatibility extension.
+- Cost-conscious, scale-focused merchants: Store owners who refuse to pay recurring monthly SaaS subscriptions or give away a percentage of every marketplace transaction.
+
+### Pricing and Licensing Comparison
+
+- Webkul WooCommerce eBay Connector: Sold on the [Webkul Store](https://store.webkul.com/WooCommerce-eBay-Connector.html) as a one-time purchase lifetime license for a single WordPress installation. Includes all core modules (two-way sync, visual template builder, edit listing workspace, multi-account hub, rate-limit queues, and order routing) with three months of included support and free lifetime access to minor updates. No per-order transaction fees or monthly subscriptions.
+- CedCommerce eBay Integration: Sold on the WooCommerce Marketplace as an annual subscription (typically $149/year, subject to change) requiring continuous yearly renewal for plugin updates and customer support.
+- WP-Lister for eBay: Offered as a limited free Lite version on WordPress.org. The Pro edition requires an annual subscription (starting at $49–$149/year depending on site tier) to access order import, inventory sync, and premium support.
+- Codisto (ChannelEngine): Priced on recurring monthly subscription tiers (typically $29 to $99+/month), scaling upwards based on monthly order volumes and connected marketplaces.
+
+Note: Pricing and licensing terms are subject to change by respective vendors. Always verify current prices and plan terms directly on each vendor's official website prior to purchasing.
+
+### Get Started with the WooCommerce eBay Connector
+
+Ready to automate your eBay marketplace operations? Start by reviewing server prerequisites in the [Installation Guide](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html)
+, then connect your seller account using the [Interactive Setup Wizard](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html).
+
+#### Ready to Connect Your WooCommerce Store with eBay?
+
+Install the connector once, then import products, export your catalog with visual templates, and process eBay orders directly inside your WooCommerce dashboard with zero recurring order fees.
+
+[Installation Guide](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html)
+[Help Center](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html)
+[View Live Demo ↗](https://wpdemo.webkul.com/woocommerce-ebay-connector/)
+[Buy Now ↗](https://store.webkul.com/WooCommerce-eBay-Connector.html)
+
+For additional guidance, visit the [eBay Connector Help Center](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html)
+, explore the complete [Features Inventory](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html)
+, read our [Frequently Asked Questions](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html)
+, or reach out to our dedicated support specialists via the [Webkul Support Desk](https://webkul.uvdesk.com/).
+
+Disclaimer: All product names, logos, brands, and registered trademarks mentioned on this page belong to their respective owners. Comparison data was compiled in October 2026 from publicly available vendor documentation, extension manuals, and marketplace listings. Software features, pricing, and API capabilities evolve over time; merchants are strongly advised to verify current terms and specifications directly with each vendor prior to purchase.
+
+## Changelog & Version History
+
+Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/changelog.html
+
+### v5.1.0 (2026-12-17)
+
+- Added — Seller OAuth sign-in, permission checks and API usage reports for each eBay account.
+- Added — Marketplace Account Deletion setup for Production apps. The panel shows the last verified notification. Verified requests anonymize matching orders while preserving totals and WordPress accounts.
+- Added — A seller dashboard and Sync Monitor with queue controls, product details, log retention and separate retries for fetching and importing records.
+- Added — Automatic export of eligible WooCommerce products on first publication.
+- Added — Controls for the product fields to sync and the item specifics to show under Additional information.
+- Added — Background category imports, bulk export and updates for StoreFront categories, and export status filters by seller.
+- Added — An eBay panel on WooCommerce orders to refresh details, review actions and check their history.
+- Added — Shipment tracking, seller cancellations, responses to buyer cancellation requests and full or partial refunds for eligible orders.
+- Added — Signing key creation and rotation for refunds and cancellations that require a digital signature.
+- Added — A breakdown of the original sale, including taxes, discounts, shipping and fees. You can compare historical WooCommerce orders with eBay.
+- Added — An option to complete Processing orders once eBay confirms shipment of all items.
+- Added — Order import schedules for each seller, notification setup alerts and recovery of missed listing updates.
+- Added — WP-CLI commands for comparing API results, monitoring seller migrations and recovering interrupted sync operations.
+- Improved — New order imports require Fulfillment permission through Seller OAuth. Reconnect the original seller if imports are paused.
+- Improved — Supported listing, order, store category and notification operations now use eBay’s GraphQL and REST APIs.
+- Improved — Order imports link buyers to existing WordPress accounts by email. Orders without a matching account are recorded as guest orders.
+- Improved — Category checks use eBay’s Taxonomy API to determine whether a listing requires an EAN.
+- Improved — Product imports reuse or create global WooCommerce attributes. Refreshes retain saved return policies when eBay omits them.
+- Improved — Duplicate prevention can link an existing listing by SKU and fill in missing attributes, package weight and dimensions.
+- Improved — Order imports protect original sale amounts from accidental edits and resume after missing products are mapped.
+- Improved — Scheduled imports recover missed paid orders. Reconnecting a seller resumes paused imports and retries notification setup.
+- Improved — Stock updates respect independent eBay quantities and stock allocated from WooCommerce.
+- Improved — New seller accounts keep WooCommerce products when eBay listings end. Existing settings stay unchanged.
+- Optimized — Database upgrades retry unfinished steps and preserve pending work and legacy variation IDs. Upgrades from 5.0.0 skip the legacy product scan.
+- Fixed — Stock changes from the WooCommerce CSV importer now reach linked eBay listings, including variations on their parent listing.
+- Fixed — Interrupted automatic exports resume for sellers still waiting for the product.
+- Fixed — Imports reuse matching variable products and variations to avoid duplicates.
+- Fixed — Single-SKU updates target the mapped listing. Conflicting mappings cannot update the same seller listing.
+- Fixed — Imports verify stock changes before completing. Simultaneous order and listing updates no longer deduct stock twice.
+- Optimized — Repeated pending revisions for the same seller and listing now share one update.
+- Fixed — Corrected seller reconnection errors, notification version handling and shipping policy queries across GraphQL field names.
+- Fixed — Corrected validation of stock, international shipping costs, listing duration, return periods and sync report email addresses.
+- Fixed — Failed account edits and invalid default template changes now preserve previous settings.
+- Fixed — Resolved a startup error when the Webkul Plugin Updates module is missing.
+- Fixed — Restored missing order management scripts and styles in the release ZIP.
+
+### v5.0.0 (2026-10-14)
+
+- Added — A visual listing template builder with reusable designs, starter layouts, previews and responsive styling.
+- Added — Account defaults and product-specific templates, including designs for a single product.
+- Added — Listing description checks, HTML cleanup and mobile summaries.
+- Added — An Edit eBay Listing workspace for titles, subtitles, SKUs, duration, condition, prices, stock, shipping, returns, payments and templates.
+- Added — A per-listing choice to send or retain shipping details when updating eBay, with an account default.
+- Added — Background product export, update and import queues with progress, failure details, retry and cancel controls.
+- Added — Background order imports by date or order ID, with progress and duplicate checks.
+- Added — Real-time imports after eBay confirms payment.
+- Added — Variation-specific SKUs, pricing, stock, item specifics and photos by option value.
+- Added — An interactive category mapper with eBay category browsing and required item specifics.
+- Added — Credential checks during setup. Editing an account preserves saved secrets.
+- Added — Export All for the selected seller, with confirmation and automatic exclusion of ineligible products.
+- Improved — Imports pause at API limits and resume when calls become available. The queue shows remaining calls, reset times, errors and a Resume Now control.
+- Optimized — Refresh Products runs in the background with live progress and prevents overlapping runs.
+- Improved — Admin actions verify requests and category mappings stay separate for each seller.
+- Improved — Updates from eBay now sync variation details and photos and create newly listed variations in WooCommerce.
+- Fixed — Updates from eBay preserve free shipping services.
+
+### v4.1.1 (2026-09-15)
+
+- Fixed — Corrected calculated shipping settings and package details on export.
+- Fixed — Kept Local Pickup available for products using eBay shipping.
+- Fixed — Corrected custom category creation and category mapping.
+
+### v4.1.0 (2026-08-10)
+
+- Added — Seller-specific exclusions for products and eBay items during import, export and updates.
+- Added — A product image column in Export Products.
+- Added — Support for API calls and incoming real-time updates on servers without PHP SOAP.
+- Added — A setting to prevent duplicate products when a matching SKU exists.
+- Optimized — Background tasks and automatic order imports use Action Scheduler when available, with WP-Cron as a fallback. Existing schedules migrate on upgrade.
+- Fixed — Corrected the Order Source column and order edit links under HPOS.
+- Fixed — Resolved stock sync errors when the related order could not load.
+- Fixed — Corrected translation of the background schedule label.
+- Fixed — Restored WooCommerce shipping rates when eBay per-product shipping is disabled.
+
+### v4.0.0 (2026-07-16)
+
+- Added — An interactive setup wizard for credentials and initial settings.
+- Improved — Updated the admin screens, activity logs, default settings, automatic sync and bundled modules.
+- Fixed — Resolved category mapping timeouts and multi-account mapping and product refresh issues.
+- Fixed — Corrected fixed-price listing creation and status messages during imports and updates.
+
+### v3.6.1 (2026-06-08)
+
+- Added — Skip Zero Quantity Products can exclude out-of-stock eBay listings from import.
+- Added — Imported item condition descriptions appear in the product editor.
+- Improved — Compatibility with WordPress 7.0 and WooCommerce 10.8.
+- Fixed — Corrected eBay category imports.
+
+### v3.6.0 (2026-06-02)
+
+- Added — The eBay Notifications tab shows whether real-time sync events are active.
+- Added — Product and order imports accept eBay IDs separated by your chosen delimiter.
+- Added — Auto Create Missing Order Products creates missing catalog items during order imports.
+- Added — Item condition descriptions are available on imported products.
+
+### v3.5.1 (2026-05-04)
+
+- Fixed — Resolved SOAP parsing failures caused by outdated or unreachable eBay WSDL addresses.
+- Improved — The connector can load the latest available eBay service description.
+- Fixed — Per-product shipping now respects its enable or disable setting.
+- Fixed — Products without eBay shipping data fall back to WooCommerce methods. Corrected misleading shipping availability messages.
+
+### v3.5.0 (2026-04-16)
+
+- Added — Imported shipping details and eBay condition descriptions appear in the product editor.
+- Added — A setting to enable or disable product shipping imports.
+- Improved — Updated the plugin tabs and compatibility with WooCommerce 10.7 and WordPress 7.0.
+- Fixed — Prevented duplicate product images.
+
+### v3.4.1 (2026-01-14)
+
+- Improved — Compatibility with WooCommerce 10.4 and WordPress 6.9.
+- Fixed — Resolved minor issues.
+
+### v3.4.0 (2025-12-10)
+
+- Added — Product images in the Manage Products tab.
+- Improved — Shipping costs refresh when a WooCommerce product changes.
+- Improved — Compatibility with WooCommerce 10.3 and WordPress 6.9.
+- Fixed — Corrected variation images and custom order statuses.
+
+### v3.3.0 (2025-08-07)
+
+- Added — Optional deletion of a WooCommerce product when its eBay listing ends.
+- Added — An option to end an eBay listing when its WooCommerce product is deleted.
+- Improved — Compatibility with WooCommerce 10.0 and WordPress 6.8.
+- Fixed — Restored automatic order imports, two-way syncing and manual imports of orders with variations.
+
+### v3.2.0 (2025-03-13)
+
+- Added — Automatic order imports and bulk actions in Manage Orders.
+- Improved — Compatibility with WooCommerce 9.8 and WordPress 6.7.
+- Optimized — Reduced script and stylesheet loading time.
+
+### v3.1.2 (2025-01-20)
+
+- Added — Custom condition IDs, live product counts during refresh and module licensing.
+- Improved — Support for WooCommerce cart and checkout blocks, WooCommerce 9.5 and WordPress 6.7.
+- Optimized — Improved loading times for scripts and styles.
+- Fixed — Corrected product image exports.
+
+### v3.1.1 (2024-12-30)
+
+- Added — A Refresh Products button for background updates from eBay.
+- Added — A setting to control sync from WooCommerce to eBay.
+- Improved — Clarified which settings apply to outgoing changes and updated real-time sync controls.
+
+### v3.1.0 (2024-08-29)
+
+- Added — Separate logs for real-time sync events, pending action counts and controls to stop or resume background work.
+- Improved — Individual removal of imported products, categories, category mappings and exported order entries.
+- Improved — All default categories appear in General settings.
+- Fixed — Resolved stalled background jobs and attached variation images to the correct options.
+- Fixed — Corrected search results and counts for categories and products.
+- Fixed — Corrected price rule placement and validation of minimum and maximum shipping times.
+
+### v3.0.1 (2024-07-09)
+
+- Fixed — Resolved a database upgrade problem on stores running an older schema.
+
+### v3.0.0 (2024-06-28)
+
+- Added — Sale price exports and status messages for real-time product updates.
+- Added — Mapping from one WooCommerce category to both a store and a primary category, and from multiple WooCommerce categories to one eBay category.
+- Added — Sorting and bulk enable or disable controls for price rules.
+- Added — Support for WooCommerce High-Performance Order Storage (HPOS).
+- Added — A category column for exports, a source column and links to both product pages in Manage Products.
+- Added — Controls for product update fields, marketplace site restrictions and image import timing.
+- Added — Product creation locks to prevent duplicates, a Back button during account setup and progress indicators.
+- Added — Mapping details in the product editor and store categories in category mapping actions.
+- Optimized — Background processing for automatic sync and image imports, with faster loading of the account list.
+- Improved — Updated tab feedback, import messages, settings defaults and the automatic sync workflow.
+- Improved — Product exports now require saved general settings. Updates to eBay can include images and category specifications.
+- Improved — Revised category specification displays and WordPress coding conventions.
+- Fixed — Corrected EAN exports, price rule editing, duplicate imports, imported images and category selection.
+- Fixed — Resolved missing pages on account deletion and errors when updating a product after deleting its linked account.
+- Fixed — Fixed duplicate category mappings, special characters in category names and incorrect primary or secondary category assignments.
+- Fixed — Corrected child category lists after a parent change, store mapping controls and mappings across multiple WooCommerce categories.
+- Fixed — Restored category specifications after remapping, prevented duplicate attributes and corrected the product detail display.
+- Fixed — Fixed SOAP compatibility with PHP 8.2, stalled background jobs, attachment data errors and order import page errors.
+
+### v2.5.3
+
+- Added — Product creation locks to prevent overlapping operations.
+- Fixed — Resolved a background processing issue.
+
+### v2.5.2 (2023-10-05)
+
+- Added — Product import counts and background image imports.
+- Improved — Updated the code to follow WordPress conventions.
+- Fixed — Corrected product import API calls and order listings, and resolved security and other minor issues.
+
+### v2.5.1 (2023-07-05)
+
+- Added — Variable product exports.
+- Fixed — Corrected an item listing issue.
+
+### v2.5.0
+
+- Added — Interrupted product imports can resume from the last batch. Products can also import in reverse order.
+- Added — Order links on the eBay orders page and price rules for imports and exports.
+- Added — Account connection messages and preselected settings.
+- Improved — Real-time sync controls use enable and disable menus.
+- Improved — Updated coding conventions and resolved code quality issues.
+
+### v2.4.1
+
+- Added — Date-based imports, screen options and support for importing, updating and syncing variations.
+- Improved — Updated pagination, sorting and Sandbox behavior.
+
+### v2.4.0
+
+- Added — Filters for category imports and mapping, with primary, secondary and two StoreFront categories per product.
+- Added — Multiple accounts with separate imports, exports and synchronization.
+- Added — Variable product exports.
+- Improved — Updated admin views, dynamic eBay options and the API used to retrieve products.
+- Improved — Reorganized data storage and code to follow Envato conventions.
+
+### v2.3.0
+
+- Added — Automatic WooCommerce updates from eBay events and controls for received, sold, ended and listed items.
+- Fixed — Resolved security issues.
+
+### v2.2.0
+
+- Added — Product updates in both directions, eBay shipping services, international shipping and destination selection.
+- Improved — Updated the eBay API version.
+- Fixed — Corrected country ID handling during order creation.
+
+### v2.1.1
+
+- Added — Automatic product exports with email reports and date selection for order imports.
+
+### v2.1.0
+
+- Improved — A calendar for choosing dates.
+- Fixed — Corrected an order import issue.
+
+### v2.0.0
+
+- Optimized — Improved performance of the product, order and category APIs.
+- Improved — Updated database queries and category cleanup. Product imports filter unwanted scripts and styles from eBay descriptions.
+
+### v1.0.0
+
+- Added — Initial release of WooCommerce eBay Connector.

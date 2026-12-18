@@ -1,0 +1,43 @@
+# WooCommerce eBay Connector Documentation
+
+> Webkul WooCommerce eBay Connector 5.1.0 for WordPress. Connect eBay sellers, map categories, import and export products, and manage paid orders in WooCommerce.
+
+[Documentation home](https://wpdoc.webkul.com/woocommerce-ebay-connector/) · [Full documentation](https://wpdoc.webkul.com/woocommerce-ebay-connector/llms-full.txt)
+
+## Guides
+
+- [WooCommerce eBay Connector: Overview & Architecture](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/)
+- [Features & Capabilities](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/features.html)
+- [Installation & System Requirements](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/installation.html)
+- [eBay Account Setup & Developer Credentials](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html)
+- [Account Settings & Configuration](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html)
+- [Category Management & Mapping](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html)
+- [Product Listing & Import Management](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html)
+- [Export Products & Edit eBay Listing Workspace](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html)
+- [Visual Listing Template Builder](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/listing-templates.html)
+- [Order Management & Real-Time Synchronization](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html)
+- [FAQs & Troubleshooting](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/faqs.html)
+- [WooCommerce eBay Connector Help Center](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/help-center.html)
+- [Support & Assistance](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/support.html)
+- [WooCommerce eBay Plugin Comparison](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/comparison.html)
+- [Changelog & Version History](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/changelog.html)
+
+## Common tasks
+
+- [Enter the endpoint URL and verification token on eBay](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#ebay-notification-fields)
+- [Register Marketplace Account Deletion for Production](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#marketplace-account-deletion)
+- [Sync stock after a WooCommerce CSV import](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#csv-stock-updates)
+- [Review anonymized orders and privacy logs](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#anonymized-ebay-orders)
+- [Configure variations and photos](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#listing-variations)
+- [Set immediate payment requirements](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#listing-payments)
+- [Check notification delivery](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#sync-notifications)
+- [Review seller logs and retention](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#seller-logs)
+- [Grant Seller OAuth permissions](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/ebay-account-setup.html#seller-authorization)
+- [Find and retry failed jobs](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/configuration.html#sync-monitor)
+- [Export StoreFront categories](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/category-mapping.html#storefront-export)
+- [Display item specifics](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/product-listing.html#item-specifics)
+- [Automatically export new products](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/export-product.html#first-publication)
+- [Configure order actions](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#order-actions)
+- [Send tracking](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#shipment)
+- [Issue refunds](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#refunds)
+- [Manage cancellation requests](https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/order-management.html#cancellations)

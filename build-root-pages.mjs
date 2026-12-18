@@ -292,6 +292,8 @@ Do not use this site for WooCommerce or WordPress core documentation, for plugin
 
 **How to call us.** Guides are static HTML at predictable URLs: \`${ORIGIN}/<plugin-slug>/\`. The WooCommerce Multi-Vendor Marketplace guide publishes every page as raw markdown — append \`.md\` to any page URL — plus its own [llms.txt](${ORIGIN}/woocommerce-marketplace/llms.txt) index and a single-file corpus at [llms-full.txt](${ORIGIN}/woocommerce-marketplace/llms-full.txt). Site-wide page list: [sitemap.xml](${ORIGIN}/sitemap.xml). For anything not answered here, open a ticket at https://webkul.uvdesk.com/ rather than guessing.
 
+The WooCommerce eBay Connector guide includes a [topic index](${ORIGIN}/woocommerce-ebay-connector/llms.txt) and [full documentation](${ORIGIN}/woocommerce-ebay-connector/llms-full.txt).
+
 ## Plugin documentation
 
 ${guides.map((g) => `- [${g.title}](${ORIGIN}/${g.slug}/)`).join("\n")}
