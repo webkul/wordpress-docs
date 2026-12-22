@@ -1,0 +1,1 @@
+var e=`/woocommerce-wcfm-marketplace-shopify-connector/assets/img/settings-order-status-mapping.Bmlz_3Ta.webp`;export{e as t};

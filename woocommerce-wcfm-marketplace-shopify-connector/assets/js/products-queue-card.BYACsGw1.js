@@ -1,0 +1,1 @@
+var e=`/woocommerce-wcfm-marketplace-shopify-connector/assets/img/products-queue-card.DzhKoCJd.webp`;export{e as t};
