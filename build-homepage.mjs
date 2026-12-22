@@ -56,6 +56,7 @@ const CATEGORY = {
         "woocommerce-ebay-connector",
         "woocommerce-ebay-item-compatibility-doc",
         "woocommerce-shopify-connector",
+        "woocommerce-marketplace-shopify-connector",
         "woocommerce-wcfm-marketplace-shopify-connector",
         "woocommerce-quickbooks-connector",
         "woocommerce-salesforce-connector",

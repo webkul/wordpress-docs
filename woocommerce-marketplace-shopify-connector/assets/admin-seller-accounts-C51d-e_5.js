@@ -1,0 +1,1 @@
+var e=`/woocommerce-marketplace-shopify-connector/assets/admin-seller-accounts-BeLKd1qY.webp`;export{e as t};
