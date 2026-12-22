@@ -15,6 +15,9 @@ export const _pageData = {
 
 // Version, release date when known, and notes grouped by change type.
 const releases = [
+  ["5.1.1", "2026-12-22", [
+    ["fixed","Product imports now continue when eBay rejects a request for shipping services from a business policy. The connector uses shipping details from the listing when available.","product-listing.html#_2-importing-products-from-ebay"]
+  ]],
   ["5.1.0", "2026-12-17", [
     ["added","Seller OAuth sign-in, permission checks and API usage reports for each eBay account.","ebay-account-setup.html#seller-authorization"],
     ["added","Marketplace Account Deletion setup for Production apps. The panel shows the last verified notification. Verified requests anonymize matching orders while preserving totals and WordPress accounts.","ebay-account-setup.html#marketplace-account-deletion"],

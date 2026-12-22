@@ -1564,6 +1564,10 @@ Disclaimer: All product names, logos, brands, and registered trademarks mentione
 
 Source: https://wpdoc.webkul.com/woocommerce-ebay-connector/documentation/changelog.html
 
+### v5.1.1 (2026-12-22)
+
+- Fixed — Product imports now continue when eBay rejects a request for shipping services from a business policy. The connector uses shipping details from the listing when available.
+
 ### v5.1.0 (2026-12-17)
 
 - Added — Seller OAuth sign-in, permission checks and API usage reports for each eBay account.

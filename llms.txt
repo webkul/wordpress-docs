@@ -38,6 +38,7 @@ The WooCommerce eBay Connector guide includes a [topic index](https://wpdoc.webk
 - [Virtual Try On For WooCommerce](https://wpdoc.webkul.com/virtual-try-on-for-woocommerce/)
 - [Wallet System](https://wpdoc.webkul.com/wallet-system/)
 - [Webkul AI Conversation Assistant](https://wpdoc.webkul.com/webkul-ai-conversation-assistant/)
+- [Webkul Data Sync for Odoo and WooCommerce](https://wpdoc.webkul.com/webkul-data-sync-for-odoo-and-woocommerce/)
 - [WooCommerce AliExpress Dropship](https://wpdoc.webkul.com/woocommerce-aliexpress-dropship/)
 - [WooCommerce Booking and Reservation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/)
 - [WooCommerce Canva Connector](https://wpdoc.webkul.com/woocommerce-canva-connector/)
