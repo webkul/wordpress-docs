@@ -46,6 +46,9 @@
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-icecat-connector.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-marketplace-shopify-connector.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-marketplace.xml</loc>
   </sitemap>
   <sitemap>
