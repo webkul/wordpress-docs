@@ -1,0 +1,10 @@
+{
+  "name": "Webkul Data Sync for Odoo and WooCommerce",
+  "short_name": "Webkul Sync",
+  "description": "Webkul Data Sync for Odoo and WooCommerce",
+  "lang": "en-US",
+  "start_url": "/webkul-data-sync-for-odoo-and-woocommerce/",
+  "scope": "/webkul-data-sync-for-odoo-and-woocommerce/",
+  "display": "standalone",
+  "icons": [{ "src": "webkul-odoo-sync.png", "sizes": "256x256", "type": "image/png" }]
+}

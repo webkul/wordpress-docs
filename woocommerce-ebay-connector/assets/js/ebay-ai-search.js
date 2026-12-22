@@ -12,8 +12,10 @@
 
   const history = guide("changelog", "Changelog");
   history("changelog", "Changelog and version history", "release notes changelog changes versions history releases",
-    "Browse the release notes from v5.1.0 back to v1.0.0. Choose a version or filter the updates by new features, enhancements, performance or fixes.");
-  history("v5-1-0", "What’s new in version 5.1.0", "latest version latest release update upgrade v5.1.0",
+    "Browse the release notes from v5.1.1 back to v1.0.0. Choose a version or filter the updates by new features, enhancements, performance or fixes.");
+  history("v5-1-1", "What’s new in version 5.1.1", "latest version latest release update upgrade v5.1.1",
+    "Product imports now continue when eBay rejects a request for shipping services from a business policy. The connector uses shipping details from the listing when available.");
+  history("v5-1-0", "Release v5.1.0", "version 5.1.0",
     "Version 5.1.0 adds Seller OAuth, Marketplace Account Deletion, the seller dashboard and Sync Monitor. You can also export newly published products and manage shipments, cancellations and refunds.");
   history("v5-0-0", "Release v5.0.0", "version 5.0.0", "A visual listing template builder with reusable designs, starter layouts, previews and responsive styling. Account defaults and product-specific templates, including designs for a single product.");
   history("v4-1-1", "Release v4.1.1", "version 4.1.1", "Corrected calculated shipping settings and package details on export. Kept Local Pickup available for products using eBay shipping.");
@@ -245,7 +247,7 @@
   // Broad questions should lead to the main workflow before specialized cases.
   const commonQuestions = new Map([
     ["changelog", "changelog"], ["release note", "changelog"], ["version history", "changelog"],
-    ["latest version", "v5-1-0"], ["latest release", "v5-1-0"], ["version", "v5-1-0"],
+    ["latest version", "v5-1-1"], ["latest release", "v5-1-1"], ["version", "v5-1-1"],
     ["account", "option-a-the-interactive-setup-wizard"],
     ["setup", "option-a-the-interactive-setup-wizard"],
     ["configure", "_1-general-settings"],
@@ -310,7 +312,7 @@
     ["Account deletion", "How do I set up Marketplace Account Deletion?"],
     ["Sync Monitor", "How do I retry a failed job?"],
     ["Refunds", "How do I issue a partial refund?"],
-    ["What’s new", "What’s new in version 5.1.0?"],
+    ["What’s new", "What’s new in version 5.1.1?"],
     ["Changelog", "Changelog"]
   ];
 

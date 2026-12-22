@@ -1,0 +1,1 @@
+import{a as e,i as t,l as n,t as r}from"./app-R4_xIFvB.js";var i=JSON.parse(`{"path":"/404.html","title":"","lang":"en-US","frontmatter":{"layout":"NotFound"},"filePathRelative":null}`),a=r({name:`404.html.vue`},[[`render`,function(r,i,a,o,s,c){return n(),e(`div`,null,[...i[0]||=[t(`p`,null,`404 Not Found`,-1)]])}]]);export{i as _pageData,a as default};
