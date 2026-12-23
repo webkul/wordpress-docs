@@ -39,7 +39,10 @@ const OVERRIDE = {
 };
 
 const CATEGORY = {
-    marketplace: ["woocommerce-marketplace"],
+    marketplace: [
+        "woocommerce-marketplace",
+        "woocommerce-marketplace-instagram-shop-feed",
+    ],
     pos: [
         "pos-for-woocommerce",
         "square-pos-docs",
