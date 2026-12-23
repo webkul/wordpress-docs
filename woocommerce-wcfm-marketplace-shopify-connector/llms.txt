@@ -1,0 +1,60 @@
+# WCFM Marketplace Shopify Connector Documentation
+
+> Webkul WCFM Marketplace Shopify Connector v4.0.2. Connect vendor stores and manage products, inventory and orders across Shopify and WooCommerce.
+
+[Documentation home](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/) · [Full documentation](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/llms-full.txt)
+
+## Getting Started
+
+- [WCFM Marketplace Shopify Connector](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/)
+- [Overview](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/overview.html)
+- [Features](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/features.html)
+- [WCFM Shopify Connector Comparison](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/comparison.html)
+- [Installation](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/installation.html)
+
+## Connect a Store
+
+- [Get Shopify API Credentials](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/get-api-credentials.html)
+- [Setup Wizard](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/setup-wizard.html)
+- [Shopify Accounts](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/shopify-accounts.html)
+- [Manage Account](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/manage-account.html)
+- [Reconnect a Shopify store](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/reconnect-store.html)
+
+## Products & Pricing
+
+- [Category Mapping](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/map-categories.html)
+- [Import Products](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/import-products.html)
+- [Export Products](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/export-products.html)
+- [Inventory Management](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/inventory-management.html)
+- [Price Rules](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/price-rules.html)
+
+## Orders & Sync
+
+- [Import Orders](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/import-orders.html)
+- [Export Orders](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/export-orders.html)
+- [Order status sync](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/order-sync.html)
+- [General Settings](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/general-settings.html)
+- [Real-Time Synchronization](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/real-time-sync.html)
+- [Webhooks & Diagnostics](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/webhooks.html)
+- [Queue Recovery](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/queue-recovery.html)
+
+## Administration & Help
+
+- [Admin Overview](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/admin-overview.html)
+- [Help Center](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/help-center.html)
+- [FAQ & Notes](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/faq-notes.html)
+- [Support & Assistance](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/support.html)
+- [Changelog & Version History](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/changelog.html)
+
+## Common tasks
+
+- [Connect a Shopify store](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/setup-wizard.html#what-you-need-before-starting)
+- [Import products from Shopify](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/import-products.html#two-stage-import-queue-processing)
+- [Export products to Shopify](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/export-products.html#how-to-export-products)
+- [Sync inventory with Shopify](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/inventory-management.html#choose-the-stock-mode)
+- [Map categories to Shopify collections](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/map-categories.html#step-by-step-workflow)
+- [Import Shopify orders](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/import-orders.html#two-stage-order-import-workflow)
+- [Export orders to Shopify](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/export-orders.html#how-to-export-orders)
+- [Retry a failed import or export](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/queue-recovery.html#fix-a-failure-before-retrying)
+- [Repair Shopify webhooks](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/webhooks.html#managing-and-repairing-webhooks)
+- [What’s new in v4.0.2](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/wcfm-shopify-connector/changelog.html#v4-0-2)

@@ -57,7 +57,7 @@ The WooCommerce eBay Connector guide includes a [topic index](https://wpdoc.webk
 - [QuickBooks Connector](https://wpdoc.webkul.com/woocommerce-quickbooks-connector/)
 - [Webkul Commerce Data Sync for Salesforce and WooCommerce](https://wpdoc.webkul.com/woocommerce-salesforce-connector/)
 - [WooCommerce Shopify Connector](https://wpdoc.webkul.com/woocommerce-shopify-connector/)
-- [WooCommerce WCFM Marketplace Shopify Connector](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/)
+- [WCFM Shopify Connector Guide](https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/)
 
 ## About this publisher
 

@@ -1,0 +1,1 @@
+var e=`/woocommerce-wcfm-marketplace-shopify-connector/assets/img/account-tab-details.1TKkCcbl.webp`;export{e as t};

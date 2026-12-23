@@ -1,0 +1,4 @@
+User-agent:*
+Disallow:
+
+Sitemap: https://wpdoc.webkul.com/woocommerce-wcfm-marketplace-shopify-connector/sitemap.xml
