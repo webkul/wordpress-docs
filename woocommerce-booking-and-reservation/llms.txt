@@ -1,0 +1,62 @@
+# WooCommerce Booking and Reservation Documentation
+
+> Webkul WooCommerce Booking and Reservation v5.0.0. Set up bookable products and manage availability, prices, payments and reservations.
+
+[Documentation home](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/) · [Full documentation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/llms-full.txt)
+
+## Getting Started
+
+- [WooCommerce Booking and Reservation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/)
+- [Overview](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/overview.html)
+- [Features](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/features.html)
+- [WooCommerce Booking Plugin Comparison](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/comparison.html)
+- [Installation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html)
+
+## Daily Operations
+
+- [Booking Dashboard](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html)
+- [Managing Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html)
+- [Logs and Tools](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html)
+
+## Setting Up a Product
+
+- [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html)
+- [Booking Types](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html)
+- [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html)
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html)
+- [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html)
+- [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html)
+- [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html)
+- [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html)
+- [Calendar and Calendar Feeds](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html)
+
+## Store-wide Settings
+
+- [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html)
+- [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html)
+
+## Your Customers
+
+- [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html)
+- [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html)
+- [Shortcodes and Blocks](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html)
+
+## Help & Support
+
+- [Help Center](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/help-center.html)
+- [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html)
+- [Frequently Asked Questions](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html)
+- [Changelog & Version History](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html)
+
+## Common tasks
+
+- [Create a bookable product](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html#create-a-new-bookable-product)
+- [Choose a booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#choosing-the-right-type)
+- [Appointment / Fixed Time Slot](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#appointment-fixed-time-slot)
+- [Block dates, holidays or time slots](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#the-rule-types)
+- [Set up a rental booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#rental-booking)
+- [Set a booking deposit](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#deposits-and-balance-payments)
+- [Pay the remaining balance](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance)
+- [Request a reschedule](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#letting-customers-request-a-reschedule)
+- [Set up automatic reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html#reminders)
+- [What’s new in v5.0.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v5-0-0)
