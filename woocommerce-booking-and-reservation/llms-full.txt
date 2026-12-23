@@ -1,0 +1,2560 @@
+# WooCommerce Booking and Reservation Documentation
+
+> Webkul WooCommerce Booking and Reservation v5.0.0. Set up bookable products and manage availability, prices, payments and reservations.
+
+## WooCommerce Booking and Reservation
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/
+
+WordPress · Booking and Reservation · User Guide
+
+Take bookings for rooms, appointments, rentals and events in WooCommerce. Choose when customers can book, set your prices and manage reservations from your WordPress dashboard.
+
+[Get Started](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/overview.html)
+
+[View Demo ↗](https://woocommerce-booking-reservation-system.wcdemo.webkul.com/)
+
+[Buy Now ↗](https://store.webkul.com/WooCommerce-Booking-Reservation.html)
+
+### What you can do with WooCommerce Booking and Reservation
+
+Choose a topic to see setup steps, examples and screenshots.
+
+[Ten Booking Options — Configure a hotel stay, appointment, rental, event, or a reservation that covers several scheduled days. Each option gives customers the appropriate date or time controls.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html)
+
+[Booking Products — Create a bookable product in WooCommerce, then use the Booking Products table to find it and open its availability, pricing, resource, or service settings.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html)
+
+[Availability Rules — Availability rules let you open only certain weekdays, close for holidays or whole months, block a date range, and cap bookings per day, hour or slot, each with its own priority.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html)
+
+[Pricing and Deposits — Set seasonal rates, offer group discounts and let eligible customers pay a deposit at checkout and the balance later.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html)
+
+[Rooms, Staff and Equipment — Attach rooms, staff, vehicles, seats or equipment to a product, give each its own capacity, surcharge and weekly schedule, and let the plugin assign the best available one automatically.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html)
+
+[Guests and Person Types — Set guest limits and different prices for adults and children. Choose whether customers reserve the whole slot or share it with other groups.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html)
+
+[Services, Extras and Fees — Offer optional add-ons such as breakfast, airport pickup or insurance, charge them per booking, per night or per guest, and apply compulsory cleaning or service fees.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html)
+
+[Booking Dashboard — Check recent booking counts and shared settings. Use the month, week or day calendar to see reservations for a particular date.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html)
+
+[Managing Bookings — Find reservations by status or search. Open a booking to review its schedule, payment split, linked order and rescheduling, or change statuses in bulk.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html)
+
+[Customer Self-Service — Signed-in customers can review reservations, pay outstanding balances and, when allowed, cancel a booking or request a new date.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html)
+
+[Customer Calendar Actions — Customers can save a booking to Google Calendar or download a calendar file (.ics) to open in Apple Calendar or Outlook.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html)
+
+[Shortcodes and Blocks — Add a booking form, a list of bookable products or an availability search to a page using the WordPress editor.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html)
+
+[WooCommerce Booking Plugin Comparison — See how this plugin compares with WooCommerce Bookings, Tyche Booking & Appointment, Amelia and Bookly on booking types, deposits, resources, calendar options, paid add-ons and licensing before you choose.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/comparison.html)
+
+[Booking and Reservation Help Center — Search by task or error to find help with product setup, blocked dates, payments, rescheduling and plugin updates.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/help-center.html)
+
+### What's New in v5.0.0
+
+- Booking Products — Search and filter bookable products, apply bulk actions and open each product’s reservation settings from its row. [Product Setup →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html#choosing-which-product-you-are-managing)
+
+- Booking Editor — Change a reservation’s schedule, guest count or status. Review payments and activity, and choose whether to recalculate the linked order. [Booking Editor Guide →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#editing-a-booking)
+
+- Rental, Event and Multi-day Bookings — Set pickup and return times, offer event slots, or reserve a preset schedule that spans several days. [Booking Types Guide →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#rental-booking)
+
+- Deposits and Balance Payments — Eligible signed-in customers can pay a deposit at checkout and settle the balance on the original WooCommerce order. [Deposit and Balance Guide →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#deposits-and-instalments)
+
+- Customer Rescheduling — Customers can request new dates or times from My Bookings. Staff can review the request and lock rescheduling for individual reservations. [Rescheduling Guide →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#letting-customers-request-a-reschedule)
+
+- Legacy Booking Migration — Preview the migration of legacy v3 booking data or eligible v4 products with a dry run before applying changes. [Migration Guide →](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html#woocommerce-bookings-migration)
+
+### Ready to set up your first bookable product?
+
+Install the plugin, create a bookable product, then set its schedule and pricing.
+
+[Buy Now](https://store.webkul.com/WooCommerce-Booking-Reservation.html)[Installation Guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html)[Get Support](https://webkul.com/ticket/)
+
+### Helpful Links
+
+- [Booking and Reservation overview](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/overview.html)
+- [Set up your first bookable product](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html)
+- [Search the Help Center](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/help-center.html)
+- [Frequently asked questions](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html)
+- [Support checklist](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/help-center.html#contact-webkul-support)
+- [Read the full changelog](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v5-0-0)
+- [Booking and Reservation product page](https://store.webkul.com/WooCommerce-Booking-Reservation.html)
+- [Live demo](https://woocommerce-booking-reservation-system.wcdemo.webkul.com/)
+- [Open a Webkul support ticket](https://webkul.com/ticket/)
+
+## WooCommerce Booking and Reservation
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/
+
+Customers can book a hotel stay, an appointment, a rental or a place at an event through your WooCommerce store. They choose available dates and options, review the price and check out.
+
+To get started, open Webkul WC Addons → Booking Management System. Set your store defaults under Global Settings, then open Booking Products to create or configure a product.
+
+### Where to start
+
+| If you want to… | Read |
+| Understand what the extension does and whether it fits your business | [Overview](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/overview.html) |
+| See the complete feature list at a glance | [Features](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/features.html) |
+| Install it, activate the licence and find the menu | [Installation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html) |
+| Get a feel for the day-to-day screen | [Booking Dashboard](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html) |
+| Change statuses, edit bookings and review reschedules | [Managing Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) |
+| Review booking activity or migrate earlier booking data | [Logs and Tools](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html) |
+| Create your first bookable product | [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) |
+| Choose how a product is booked — nights, slots, days, blocks | [Booking Types](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html) |
+| Say which days and times you are open | [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) |
+| Add seasonal prices, discounts and deposits | [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) |
+| Manage rooms, staff, equipment and their capacity | [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) |
+| Control guest counts and per-person pricing | [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) |
+| Sell add-ons and charge mandatory fees | [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) |
+| Show a location and build a search widget | [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) |
+| Add a reservation to Google Calendar or download a calendar file (.ics) | [Calendar and Calendar Feeds](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html) |
+| Set store-wide defaults for every product | [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) |
+| Configure reminders and SMS | [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html) |
+| See what your customer sees while booking | [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html) |
+| Let customers manage their own reservations | [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html) |
+| Put a booking form or search box on any page | [Shortcodes and Blocks](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html) |
+| Fix a problem | [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html) · [FAQ](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html) |
+
+Tips
+
+To check reservations for a particular date, use the Booking Dashboard calendar. To see all reservations or search by order number, open Bookings.
+
+## Overview
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/overview.html
+
+With WooCommerce Booking and Reservation, customers can choose dates, times and available options before checkout. Each reservation is linked to a WooCommerce order. Staff can review the schedule and payment details together.
+
+### What it does
+
+- [Create a bookable product](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) and choose a [booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html) for a stay, appointment, rental or event.
+- Set [opening hours, holiday closures and booking limits](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html).
+- Set [seasonal rates, discounts and deposits](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html). Guests pay in full. Eligible signed-in customers can pay the balance later.
+- Assign [rooms, staff or equipment](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) and set [guest limits and prices](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html).
+- Offer [optional services and extras](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) or add a required fee when a condition is met.
+- Let customers [view bookings, pay a balance, cancel or request a new date](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html) when eligible.
+- [Manage reservations](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html), review reschedule requests and set up [reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html).
+
+### Who it is for
+
+| Business | Booking type to start with | Typical setup |
+| Hotel, guest house, B&B, holiday let | Multiple Nights | Rooms as resources, per-night price, deposit at booking |
+| Clinic, salon, consultancy, tutor | Appointment / Fixed Time Slot | 30-minute slots, buffer between appointments, staff as resources |
+| Car, van, bike or gear hire | Rental Booking | Daily rate, pickup and drop-off times, security deposit |
+| Tours, workshops, classes, venues | Event Booking | Attendee minimum and maximum, shared capacity, per-person pricing |
+| Equipment, studios, courts, lanes | Appointment / Fixed Time Slot | Four-hour blocks, four blocks a day, first and last block times |
+
+You can use different booking types for different products in the same store.
+
+### How it fits into WooCommerce
+
+| Area | What changes |
+| Products | Choose Bookable product in Product data, then open the Booking tab for booking type and button text. |
+| Product page | The booking panel shows the date and time choices, any options you enable and the estimated price. |
+| Add to cart button | Uses Book now or your label. Depending on your store settings, customers continue to the cart or checkout. |
+| Cart and checkout | The line item is tagged (Booking) and lists the dates, guests, resource, services, extras and — if you take a deposit — what is payable now and later. |
+| Orders | The order item shows the reservation dates and payment details. |
+| My account | A new My Bookings page. |
+| Admin menu | Go to Webkul WC Addons → Booking Management System. |
+
+### Where to manage bookings
+
+Use the five tabs in Booking Management System to manage your store.
+
+| Tab | What it is for |
+| Booking Dashboard | Recent booking counts, the calendar and recent reservations. [Read more](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html) |
+| Bookings | Search and edit reservations, change statuses and manage rescheduling. [Read more](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) |
+| Booking Products | Find products and open their booking settings. [Read more](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) |
+| Logs and Tools | Review activity and migrate legacy booking data. [Read more](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html) |
+| Global Settings | Store-wide defaults every new product inherits. [Read more](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) |
+
+Tips
+
+Start with [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html). For example, share your holiday closures across products and set a separate price for each room.
+
+### Who manages reservations?
+
+Administrators and shop managers manage bookings in WordPress. Adding a staff member as a resource does not create a separate staff login. Customers can use their WooCommerce account to [save booking dates to a calendar](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html).
+
+### Next step
+
+- [Features](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/features.html) — the complete capability list.
+- [Installation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html) — install, activate and find the menu.
+
+## Features
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/features.html
+
+Use the links below to set up each feature in WooCommerce Booking and Reservation 5.0.0.
+
+### Booking types
+
+Choose from ten options in [Booking Types](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html), including nights, multiple dates, appointments, duration-based bookings, rentals, events and a schedule covering multiple days.
+
+### Availability
+
+Set [opening days, hours, holidays and capacity limits](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html). The choices depend on the booking type. Compatible store-wide rules can apply alongside a product’s own rules. For events, you can change the attendee limit for a specific period.
+
+### Pricing
+
+Use [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) to set seasonal rates, adjust prices for specific dates or offer early-bird, last-minute and group discounts. Choose a percentage or fixed deposit and decide when full payment is required. Eligible signed-in customers can pay the balance on the original order. Guests pay in full.
+
+### Resources
+
+Assign [rooms, staff or equipment](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) and set how many units are available at a time. Add extra charges, working hours and closures. Customers can choose a resource or let the plugin assign one. You can also share resources across products.
+
+### People and guests
+
+See [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html).
+
+- Ask for a guest count or treat every booking as one
+- Rename the guest field ("Guests", "Attendees", "Passengers", …)
+- Cap the number of people per booking
+- Private booking reserves a slot for one group. Check individual resource limits when you offer multiple rooms or staff members
+- Shared capacity — keep taking bookings until the capacity is full
+- Custom person types (Adult, Child, Senior, …) with their own price, minimum and maximum
+- Per-person-type price adjustments, as an amount or a multiplier
+- Shared global person types and base pricing per person or per booking
+
+### Services, extras and fees
+
+Use [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) to offer add-ons and apply charges.
+
+- Let customers select a service, choose a quantity or pay according to booking length. Required and hidden services are included automatically.
+- Make extras optional or required. Apply fees when the booking meets conditions such as a minimum number of guests or nights, a minimum price, or particular dates, months or weekdays.
+- Choose a fixed amount, a percentage or a charge per person, day or night. Set the labels customers see on the product page.
+
+### Location and search
+
+Use [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) to show a booking address and Google Maps link, test product availability, and configure the storefront search form. Customers can search by keyword and date-time range, with results inline, in a modal or on a dedicated results page.
+
+### Calendar
+
+Use day, week and month views in the [Booking Dashboard](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html). Customers can add booking dates to Google Calendar or download a calendar file (.ics) from [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html).
+
+### Booking management
+
+- Search reservations, use status views and apply bulk status changes in [Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html).
+- Open the booking editor to change the schedule, review the payment breakdown and check related order activity.
+- Use [Booking Products](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) to find products by booking type and open product settings.
+- Review [booking activity and migration tools](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html).
+
+### Customer self-service
+
+See [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html) and [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html).
+
+- A colour-coded availability calendar, one or two months at a time
+- Live availability check and a running price breakdown
+- A My Bookings page in My account, in list or grid view
+- Booking status shown in plain language, separately from the order status
+- Save dates to Google Calendar or download a calendar file (.ics)
+- Cancel an eligible booking directly with the minimum notice you set
+- Request a new date or time and track the decision as Pending review, Approved or Rejected
+
+### Notifications
+
+Schedule reminders for confirmed and processing bookings, remind customers to pay an outstanding balance and set up Twilio SMS in [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html).
+
+### Store-wide tools
+
+Use [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) to set booking policies, configure shared product rules and export or import settings as a JSON file. Use [Logs and Tools](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html) for activity records and migration.
+
+### Platform
+
+| | |
+| WordPress | 6.5 or newer |
+| WooCommerce | 9.0 or newer |
+| PHP | 7.4 or newer |
+| High-Performance Order Storage (HPOS) | Compatible |
+| Cart & Checkout Blocks | Compatible |
+| WPML | Compatible |
+| Multisite | Compatible |
+
+### Next step
+
+- [Installation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html) — get it running.
+- [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) — create your first bookable product.
+
+## WooCommerce Booking Plugin Comparison
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/comparison.html
+
+Compare how the plugins handle availability, payments, resources and changes to a reservation. Start with the features your store needs and check which ones require a separate purchase.
+
+With WooCommerce Booking and Reservation by Webkul, choose Bookable product under Product data in the WooCommerce editor. Set the [booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html), [availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html), [pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) and [resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) for each product. Customers check out through WooCommerce.
+
+How this comparison was prepared
+
+Every competitor row was compiled from that vendor's own public website and documentation as of September 2026. "Not documented" means the vendor does not document the capability on the pages we could read — it does not prove the feature is absent. Tyche Softwares' website blocks automated access, so its rows were compiled from its public documentation index and published product pages rather than a direct read; treat that column as the most provisional of the four. Feature sets and prices change often, so verify anything decisive with the vendor before you purchase. Every source is listed in the Sources table at the end of this page.
+
+### WooCommerce booking plugin comparison table
+
+| Capability | Webkul Booking and Reservation | WooCommerce Bookings | Tyche Booking & Appointment | Amelia | Bookly |
+| Integration model | Bookable WooCommerce product — ordinary cart, checkout and orders | WooCommerce product type | Makes existing WooCommerce product types bookable | Standalone booking system; WooCommerce used for payment | Standalone booking system; WooCommerce support via add-on |
+| Booking types | [Ten options](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html), including nights, durations, appointments, rentals, events and multi-day schedules | Days, hours and minutes; calendar range picker for stays | Single day, multiple nights, date and time, fixed time slots, duration based | Appointments, events and recurring appointments | Appointments and services |
+| Availability rules | [Rules for each booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) with per-rule priority, including holidays, closed months and per-day, per-hour or per-slot caps | Blocked time, buffers, lead time, available days and times | Time slots per weekday, max bookings per slot and per day, holidays and blackout days | Employee and service working hours, days off, special days | Staff schedules and holidays |
+| Pricing rules | [Pricing rules](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — seasonal multipliers, weekday, specific-date and range pricing, early-bird, last-minute and group discounts | Cost rules by date, day and block | Special pricing by date and weekday; seasonal pricing is a separately sold add-on | Service pricing, with packages on higher tiers | Service pricing; discounts require an add-on |
+| Deposits / partial payment | [Built in](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — percentage or fixed deposit with same-order balance payment | Requires the separate WooCommerce Deposits extension | Partial payment as a flat amount or a percentage | Deposit payments supported | Requires an add-on |
+| Resources (rooms, staff, equipment) | [Built in](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) — per-resource capacity, surcharge and weekly schedule, with automatic assignment | Resources with their own schedule and capacity | Resources tab for extra resources | Employees and resources (resources on higher tiers) | Staff members; unlimited on paid tiers |
+| Person types / guest pricing | [Built in](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) — per-type pricing, minimums and maximums, whole-product or shared capacity | Person types with their own costs and min/max | Persons feature for guest-based bookings | Capacity per service | Group bookings require an add-on |
+| Services, extras and fees | [Built in](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) — optional add-ons charged per booking, per night or per guest, plus compulsory fees | Requires the separate Product Add-Ons extension | Documented via product add-on fields | Custom fields and service extras | Custom fields; advanced fields require an add-on |
+| Admin booking dashboard | [Eight counters plus a month, week or day calendar](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html) | Calendar view filtered by service or resource | Booking calendar and booking list views | Dashboard with appointment calendar | Calendar and appointment list |
+| Bulk management | [Search, status views, bulk status and reschedule controls](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) | Booking list with filters | Booking list with export | Appointment list with export | Appointment list with export |
+| Customer self-service | [Cancel and request a reschedule from My Account](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html), when you allow it | Cancellation can be permitted; customer rescheduling not documented | Cancellation documented | Not documented on the vendor's front page | Not documented on the vendor's front page |
+| Calendar sync | [Customers can save individual bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html). The saved copy does not update automatically | Google Calendar sync | Two-way Google Calendar sync via OAuth | Not documented on the vendor's front page | Two-way Google Calendar sync |
+| Add to calendar for customers | [Calendar file (.ics) and Google Calendar link](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html) for bookings with dates | Not documented | Not documented | Not documented | Not documented |
+| Location and search | [Location field plus a configurable search builder](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) with a test tool | Not documented | Not documented | Locations supported | Multi-location requires an add-on |
+| Shortcodes and blocks | [Shortcodes and block-editor blocks](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html) for the booking form, product lists, availability and search | Availability display requires the separately sold Bookings Availability add-on | Booking widgets and blocks documented | Shortcodes for the booking wizard | Shortcodes for the booking form |
+| Reminders | [Before and after start and end, plus balance-due reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html), sent by the plugin | Emails on booking, confirmation and the day before | Email and SMS reminders | Email and SMS notifications | Email, SMS and WhatsApp notifications |
+| Licensing | 49 USD one time, 3 months support included (extendable to 6 months or 1 year) | Annual or two-year subscription, renewed to keep updates and support | Annual licence across three plans | Annual or lifetime across four tiers | Free tier; annual or lifetime across three paid tiers |
+| Paid add-ons needed for core scenarios | None — deposits, resources, persons, extras and search are included | Deposits, availability display and add-on services are separate purchases | Seasonal pricing is a separate add-on | Higher tiers unlock packages and resources | Deposits, groups, discounts, multi-location and recurring are add-ons |
+
+### Key advantages
+
+Use [WooCommerce checkout](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html) to collect payment and open the linked order to review payments and refunds. Booking status and payment status are shown separately.
+
+- Combine [availability rules](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) to open on weekdays, close on holidays and limit reservations per slot. Use [pricing rules](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) to offer discounts or collect a deposit.
+- Manage stays, appointments, equipment hire, events and fixed-duration packages from [Booking Products](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html).
+- Signed-in customers can use [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html) to view reservations and download calendar files. When enabled, eligible customers can cancel directly. Requests for a new date or time go to [staff for review](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#answering-a-reschedule-request).
+
+One-time licence. The plugin is a 49 USD one-time purchase with three months of support included and optional extensions to six months or a year. The official extension and both standalone systems are subscription or tier based, so the cost comparison changes shape in year two.
+
+### Where competing solutions fall short
+
+These are limitations to weigh, not criticisms — each of these products is capable, and each is a reasonable choice for a different store.
+
+- WooCommerce Bookings is the official extension and integrates cleanly, but several things most booking businesses treat as core are separate purchases. Its own product page says deposits require "the separate WooCommerce Deposits extension", add-on services require "Product Add-Ons", and availability display blocks come "with the WooCommerce Bookings Availability add-on (sold separately)". Customer-side rescheduling is not documented, and licensing is an annual subscription.
+
+- Booking & Appointment Plugin for WooCommerce (Tyche Softwares) is strong on making existing product types bookable and documents two-way Google Calendar sync, partial payments and person-based bookings. Seasonal pricing is published as a separately sold add-on rather than part of the base plugin. Its site blocks automated access, so treat every row in its column as provisional and confirm directly with the vendor.
+
+- Amelia is a standalone booking system, and its WooCommerce integration is a payment path rather than a product model. That is a genuinely different job: appointments live in Amelia's own tables rather than as WooCommerce orders, so WooCommerce coupons, order emails and analytics do not apply to them in the way they do to the rest of your catalogue. Packages and resources sit on higher tiers.
+
+- Bookly is likewise a standalone system, with WooCommerce available through an add-on for payment. Its free tier is capped at five services and one staff member, and a long list of capabilities that other plugins bundle — deposits, group bookings, discounts, multi-location, recurring appointments, waiting lists and advanced custom fields — are documented as paid add-ons on top of the licence.
+
+- Migration and sync tools are sometimes suggested as alternatives. They are not: they move or mirror data between systems and do not sell a time slot to a customer.
+
+### Which stores should choose this plugin
+
+- Hotels, B&Bs and holiday lets that need per-night pricing, minimum and maximum stays, individual rooms and guest limits.
+- Clinics, salons and consultants selling appointment slots with staff as resources, buffers between bookings and a customer-facing reschedule request flow.
+- Rental businesses — equipment, vehicles, kayaks, cameras — that price by day or by fixed block and need per-unit capacity.
+- Tour operators and event organisers who price per person type, cap group size and sell add-on services.
+- WooCommerce stores that want customers to pay for reservations through their existing checkout.
+
+### Get started
+
+Follow [Installation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html) to activate the plugin and enter your licence key. Then follow [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) to create a product and open its booking settings.
+
+[Installation Guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html)
+
+[View Demo ↗](https://woocommerce-booking-reservation-system.wcdemo.webkul.com/)
+
+[Buy Now ↗](https://store.webkul.com/WooCommerce-Booking-Reservation.html)
+
+The full [feature list](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/features.html) covers everything the plugin does, and any question it does not answer can go to the [Webkul support portal](https://webkul.com/ticket/).
+
+### Sources
+
+| Product | Source consulted | Read |
+| Webkul Booking and Reservation | Plugin source v5.0.0, this documentation, and the [Webkul store page](https://store.webkul.com/WooCommerce-Booking-Reservation.html) | December 2026 |
+| WooCommerce Bookings | [woocommerce.com product page](https://woocommerce.com/products/woocommerce-bookings/) | September 2026 |
+| WooCommerce Bookings Availability | [woocommerce.com add-on page](https://woocommerce.com/products/woocommerce-bookings-availability/) | September 2026 |
+| Booking & Appointment Plugin for WooCommerce | Tyche Softwares product and documentation pages (site blocks automated access; compiled from its public documentation index) | September 2026 |
+| Amelia | [wpamelia.com](https://wpamelia.com/) | September 2026 |
+| Bookly | [booking-wp-plugin.com](https://www.booking-wp-plugin.com/) | September 2026 |
+
+Comparison compiled from each vendor's own public website and documentation in September 2026. Product names and trademarks belong to their respective owners. Features, tiers and prices change frequently — please verify anything decisive with the vendor before purchasing.
+
+## Installation
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html
+
+WooCommerce Booking and Reservation installs like any other WordPress plugin. The whole process takes a few minutes.
+
+### Requirements
+
+Check these before you start. The plugin refuses to run if WooCommerce is missing, and its admin screen stays locked until a licence key is added.
+
+| Requirement | Minimum |
+| WordPress | 6.5 |
+| WooCommerce | 9.0 (installed and active) |
+| PHP | 7.4 |
+| Licence key | Required — the admin screen is locked without one |
+
+Important
+
+WooCommerce must be active before you activate this plugin. If it is not, WordPress shows "Booking Reservation could not be activate. It requires WooCommerce plugin in order to work." and nothing is set up. Activate WooCommerce, then activate this plugin again.
+
+The plugin is compatible with High-Performance Order Storage (HPOS), the Cart and Checkout blocks, WPML and multisite, so you do not need to change any of those settings first.
+
+### Step 1 — Upload the plugin
+
+1. Download the plugin .zip from your Webkul account.
+2. In WordPress, go to Plugins → Add Plugin.
+3. Click Upload Plugin at the top of the screen.
+
+1. Choose the .zip file and click Install Now.
+
+Note
+
+Do not unzip the file first. WordPress expects the .zip exactly as you downloaded it.
+
+### Step 2 — Activate
+
+When the upload finishes, click Activate Plugin. You can also activate it later from Plugins → Installed Plugins — search for booking reservation and click Activate on the WooCommerce Booking Reservation row.
+
+Activation does three things behind the scenes:
+
+- creates the booking database tables,
+- adds the My Bookings page to your customers' My account area,
+- schedules the hourly jobs that expire, complete, cancel and remind.
+
+### Step 3 — Add your licence key
+
+The Booking Management System screen is protected by a licence check. Until a valid key is saved, opening it shows:
+
+You are not authorized. Kindly remove the custom script and add the license key.
+
+Add the key under Webkul WC Addons → License, using the purchase code from your Webkul or CodeCanyon account. Once it is saved, reload the Booking Management System screen and the five tabs appear.
+
+Warning
+
+Keep your purchase code private. Never paste it into a support ticket screenshot, a public forum or a shared document.
+
+### Step 4 — Find the menu
+
+In the WordPress admin sidebar, go to Webkul WC Addons → Booking Management System.
+
+You need the Manage WooCommerce capability to see it — administrators and shop managers have it by default.
+
+### Step 5 — Check the scheduled jobs are running
+
+WordPress uses WP-Cron to check pending bookings for expiry or cancellation, complete eligible bookings after they end and send reminders. Each check runs hourly. Review [the automatic jobs](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs) and [reminder settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html#reminders) before accepting reservations.
+
+On a test store, compare the expected change with the booking’s activity after the next hourly check. Jobs can run late on sites with little traffic. If the check never runs, ask your host to confirm how the site runs WP-Cron.
+
+### What to do next
+
+1. Open Global Settings and set your store-wide defaults — booking window, minimum notice, capacity, deposits, reminders. See [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html).
+2. Create your first product using Booking Products → Add New Product. See [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html).
+3. Tell the product when it is available. See [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html).
+4. Open the product on your storefront and make a test booking. See [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html).
+
+### Updating
+
+Update the plugin the way you update any other: upload the newer .zip over the old one, or use the update notice on the Plugins screen if automatic updates are configured for your licence.
+
+For a store upgrading from Webkul version 3.x or 4.0.0, review [Logs and Tools → Migration](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html#woocommerce-bookings-migration). Run a dry run on a staging copy and confirm the upgraded products use the correct type, schedules and pricing before applying the migration to your store.
+
+### Next step
+
+- [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) — set your defaults first.
+- [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) — create a bookable product.
+
+## Booking Dashboard
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html
+
+Open Webkul WC Addons → Booking Management System. The Booking Dashboard shows recent activity, shared settings and a calendar. Use the calendar to check which reservations are scheduled for a particular day.
+
+### What the eight counters show
+
+The first four counters use up to the 200 most recent bookings. The other four count shared resources, services and rules.
+
+| Counter | What it counts |
+| Total Bookings | Number of bookings in the recent list, up to 200 |
+| Pending | Bookings waiting to be confirmed |
+| Confirmed | Bookings you have accepted |
+| Completed | Bookings marked completed, including any marked complete before their scheduled date |
+| Resources | Rooms, staff, equipment and other resources in the global configuration |
+| Services | Add-on services in the global configuration |
+| Availability | Shared availability rules in the global configuration |
+| Pricing Rules | Shared price adjustments in the global configuration |
+
+Note
+
+For the full count, open [Bookings → All](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html). Use the status links above that table to see totals for the listed statuses.
+
+### The calendar
+
+Below the counters is a calendar of your bookings.
+
+| Control | What it does |
+| Calendar View | Switch between Month, Week and Day |
+| Month and year | Select a month and year to jump to that period |
+| ‹ › | Move one month, week or day at a time |
+| Today | In Week and Day view, jump back to today |
+| Refresh Calendar | Reload after making changes elsewhere |
+
+In Month view each day cell shows a coloured count badge — N Confirmed, N Completed, N Cancelled — and a dash when nothing is booked. The legend above the grid explains the colours.
+
+Switch to Week or Day for a table of dates, booking counts and booking IDs with their statuses. Use these views to look for pending bookings, which have no count badge in Month view.
+
+### Upcoming Bookings
+
+Upcoming Bookings shows up to four of the most recently added reservations. A card can include a past date. Use the calendar to find the next arrival.
+
+Each card shows the booking reference (for example, Booking #123), total, start date and status. It shows the linked order number when available. Click the card to open the booking.
+
+View all → and View All Bookings → both take you to the [Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) tab, where you can search or edit reservations.
+
+### Common questions this screen answers
+
+| Question | Where to look |
+| How busy is next month? | Switch the calendar to Month and press › |
+| Is anything booked on Saturday? | Switch to Week, or read the Saturday cell in Month view |
+| Are there unconfirmed bookings sitting around? | The Pending counter — then filter by pending on the Bookings tab |
+| Have I actually set up my rooms and prices? | The Resources, Services, Availability and Pricing Rules counters — these counters describe the global configuration |
+
+### Next step
+
+- [Managing Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) — act on individual reservations.
+- [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) — configure a bookable product.
+
+## Managing Bookings
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html
+
+Open Booking Management System → Bookings. Select a status view, use Search Bookings, or open Screen Options to adjust the table display.
+
+### What each column tells you
+
+| Column | What to look for |
+| Booking | Select the booking number or Edit to open the booking editor |
+| Bookable Product | The product and booking type |
+| Customer | The customer linked to the booking |
+| Booking Period | The current reservation dates and times |
+| Total | Booking total, with paid and due amounts where applicable |
+| Status | Current booking status |
+
+### Filtering the list
+
+Use All, Pending, Confirmed, Completed or Cancelled above the table. Use Search Bookings to find a specific record and the pagination controls to move through the results.
+
+### Booking statuses
+
+Open a booking to see its Booking Status and, when linked, its WooCommerce Order Status. Review both before saving. Payment and order changes can affect the booking through the store's status rules.
+
+#### Changing one booking's status
+
+Click the booking number. Under Actions & Status, choose Booking Status and click Save Changes. Open the linked WooCommerce order to check the payment before marking an unpaid reservation as complete.
+
+#### Changing several at once
+
+Select the rows and choose Mark Confirmed, Mark Completed or Mark Cancelled under Bulk actions. Click Apply. The same menu offers Block Reschedule and Allow Reschedule. You can use the corresponding row action for a single booking.
+
+### Editing a booking
+
+The editor groups the product, guest count, schedule, payment and linked order on one screen.
+
+1. Review General Details to confirm the product, booking type and guests.
+2. In Booking Schedule & Availability, select the new date or slot. The controls depend on the booking type and display the store timezone.
+3. If the schedule should also change the price, select Update Total Amount with Schedule. Review the resulting Financials & WooCommerce Order section and the deposit or remaining balance before saving.
+4. Review Actions & Status and click Save Changes. Check Update & Activity Logs or the linked order to verify the result.
+
+Important
+
+Leave Update Total Amount with Schedule unchecked to keep the original amount. Once a refund has been recorded against this booking item, its amount is locked. You can still change the schedule.
+
+Use Force Admin Override only when you intend to bypass the slot limit, capacity and blackout validation for the adjustment. Use Lock Rescheduling when a specific booking should be managed by staff only.
+
+### Answering a reschedule request
+
+1. Open the booking and compare the requested dates or times with the original schedule. Review availability and the price difference.
+2. Choose whether to approve or reject the request. If the price increases, check how much the customer still owes on the linked order.
+3. If the price drops, read the confirmation before proceeding. An unpaid order may need only a lower total. If the customer already paid more than the new price, review the refund amount and method.
+4. Confirm the decision and check the booking and order totals. Recording a manual refund updates WooCommerce. You still need to return the money to the customer separately.
+
+The customer can track the result in [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#letting-customers-request-a-reschedule).
+
+### Handling a refund request
+
+Open the linked order under WooCommerce → Orders to review paid amounts, order notes and any refund already issued. Choose the refund method available for that order, then confirm the resulting booking and order statuses.
+
+### Where bookings come from
+
+Reservations appear here when WooCommerce processes the booking order. Upgraded stores can also bring in existing bookings using [Logs and Tools → Migration](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html#woocommerce-bookings-migration).
+
+### Next step
+
+[Set booking and reschedule policies](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#booking-status-management) or [review booking activity](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html).
+
+## Logs and Tools
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html
+
+Open Booking Management System → Logs and Tools. Use Logs for booking activity and Migration for upgrades from earlier versions.
+
+### Booking Activity Logs
+
+1. Filter by Info, Notice, Warning or Error, or use Search Logs.
+2. Open View Details on a relevant entry to inspect the event. The list includes booking updates, status changes and order synchronization.
+3. Click Refresh Logs to load the latest activity.
+
+Use the row or bulk controls to remove selected entries, or Clear Logs to clear the activity history. Keep any log information needed for an open support case before clearing it.
+
+### WooCommerce Bookings migration
+
+The Legacy & WooCommerce Bookings Migration panel handles earlier Webkul booking data and the conversion of v4 simple products to the current bookable product type.
+
+| Migration Type | When to use it |
+| All (Legacy v3 + 4.0.0 Bookable Sync) | Your upgrade needs both legacy v3 data and v4 product conversion |
+| 4.0.0 Simple to Bookable Product Sync | Your v4 booking settings already exist and products need the current type |
+| Legacy v3 Data Migration | You need to bring forward v3 booking products and data |
+
+#### How to migrate safely
+
+1. Back up the store and open Migration on a staging copy.
+2. Select the migration type and keep Dry Run checked. Leave Source DB (optional) blank for the current database.
+3. Click Run Migration and review the counts.
+4. When ready to apply the changes, clear Dry Run and run the migration again. Use Batch size to control how many records are processed at a time.
+5. Verify sample products under Booking Products and sample orders under Bookings. Check their schedules, prices and storefront availability.
+
+### Next step
+
+[Review your bookable products](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) and [check availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) after an upgrade.
+
+## Product Setup
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html
+
+Use Booking Management System → Booking Products to create products and open their booking settings.
+
+### Two ways to make a product bookable
+
+#### Create a new bookable product
+
+1. In Booking Products, click Add New Product.
+2. Enter the product name, description and price in the WooCommerce editor. Confirm Bookable product is selected under Product data.
+3. Under Product data → Booking, choose the Booking Type and set the Booking Button Label if you want custom storefront button text. Complete the settings shown for the type, then save the draft or publish.
+4. Return to Booking Products, find the product, and click Booking Settings on its row to configure the reservation.
+
+#### Make an existing product bookable
+
+Open Products → All Products, edit the product, and select Bookable product in Product data. Configure the Booking tab and save. Open Booking Products → Booking Settings to configure the remaining reservation modules.
+
+Tips
+
+Keep the product as a draft while you set its booking type, availability and rates. Preview the storefront before publishing it.
+
+### Choosing which product you are managing
+
+The Booking Products list shows the name, SKU, booking type, price and publication date. Search by product or use Filter by booking type. Choose Edit for the WooCommerce product details, Booking Settings for reservation settings, or View to open the storefront.
+
+Use the bulk actions to enable or disable booking for eligible rows, or to move products to Trash. In the booking settings workspace, Back returns to the list, View opens the product page, and Change Product switches to another bookable product.
+
+### Product tabs
+
+| Tab | Use it to |
+| Booking Products | Select the booking type and configure its date, time or duration limits |
+| Availability | Set open dates, hours, capacity and closures |
+| Pricing | Set adjustments, deposits and other pricing rules |
+| Location | Enter a venue and choose where to show it |
+| Resources | Assign rooms, staff or equipment and configure resource schedules |
+| Persons | Set guest limits, person types and person pricing |
+| Services | Offer selectable services such as breakfast |
+| Extras / Fees | Add optional extras and required fees |
+| Search Builder | Test this product’s availability for a date range |
+
+### Product Settings — choosing how the product is booked
+
+In the workspace, open Booking Products, choose the Booking Type, and complete the fields for that type. Click Save Booking Products. For example, Multiple Dates shows Minimum Dates, Maximum Dates, Allow Same-Day Booking, Cutoff Before First Date (hours) and Max Advance Booking (days).
+
+### Global versus product settings
+
+Start with [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) for values shared across your store. Where available, click Save Product Override to use a different setting for this product only. Click Use Global Settings to follow the shared setting again. When checking availability or pricing, review the product’s own rules too.
+
+### Store-wide booking options
+
+Open Booking Management System → Global Settings → General to set how far ahead customers can book and how much notice they must give. You can also configure search, calendar feeds and storefront display here.
+
+### Next step
+
+[Choose a booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html), then [configure availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) and [set pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html).
+
+## Booking Types
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html
+
+Choose a booking type based on what customers need to select. In Booking Products, find the product and open Booking Settings. On the Booking Products tab, select one of the ten options in Booking Type, complete the fields and click Save Booking Products.
+
+### Choosing the right type
+
+| Booking Type | What the customer selects | Example |
+| [Single Day Booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#single-day-booking) | One date | Day pass |
+| [Multiple Dates](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#multiple-dates) | Separate dates, even weeks apart | Several service visits |
+| [Multiple Dates + Fixed Time](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#multiple-dates-fixed-time) | Separate dates with the same start and end times | Classes at the same time on selected days |
+| [Full-Day Booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#full-day-booking) | Consecutive whole days | Venue hire |
+| [Multiple Nights](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#multiple-nights) | Check-in and check-out dates | Hotel stay |
+| [Appointment / Fixed Time Slot](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#appointment-fixed-time-slot) | A date and an available time slot | Consultation |
+| [Date-Time / Duration Booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#date-time-duration-booking) | Start and duration, a date-time range, or fixed-duration units | Hourly service or package |
+| [Rental Booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#rental-booking) | Pickup and a rental period or return | Equipment hire |
+| [Event Booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#event-booking) | The whole event or an available dated slot | Tour or workshop |
+| [One Booking for Many Days](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#one-booking-for-many-days) | A start date and a predefined schedule | A weekend course with fixed hours |
+
+### Settings shared by most types
+
+The available fields depend on the type you choose.
+
+| Setting | What to decide |
+| Allow Same-Day Booking | Can customers book for today? |
+| Cutoff Before Start (hours) or the cutoff for that type | How much notice do you need before the booking starts? |
+| Max Advance Booking (days) | How far in advance can customers book this product? |
+
+Also check the store-wide limits in [Global Settings → General](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#general). For example, a product that allows bookings 90 days ahead still has to meet a store limit of 60 days.
+
+Use [Persons](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) for guest count and product capacity. Event Booking also has its own attendee limits. Use [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) to add schedules, closures and slot limits.
+
+### Single Day Booking
+
+Use this for a day pass. Customers select one date. Set Allow Same-Day Booking, Cutoff Before Start (hours) and Max Advance Booking (days). Use Availability to close dates or limit bookings.
+
+### Multiple Dates
+
+Customers can select separate dates from the same calendar. Minimum Dates and Maximum Dates control how many dates they can select. Set Allow Same-Day Booking, Cutoff Before First Date (hours) and Max Advance Booking (days) to control when booking opens and closes.
+
+### Multiple Dates + Fixed Time
+
+Customers choose several dates and use the same hours on each date. For example, three classes from 2 pm to 4 pm count as six hours with hourly pricing or three slots with flat pricing.
+
+| Setting | Effect |
+| Billing Unit | Per Hour (Slot Duration × Dates) multiplies the hourly rate by the duration and number of dates. Per Slot (Flat per Date) charges the rate once per selected date |
+| Minimum Dates and Maximum Dates | Minimum and maximum number of selected dates |
+| First Available Slot Time and Last Slot Start Time | Earliest and latest permitted start times |
+| Allow Same-Day Booking | Whether today can be selected |
+| Cutoff Before First Slot (hours) and Max Advance Booking (days) | Minimum notice and maximum advance window |
+
+### Full-Day Booking
+
+Customers choose a range of whole days. Use Minimum Days, Maximum Days and Billing Unit (day, week or month) to set the minimum stay, maximum stay and rate unit. Set Allow Same-Day Booking and Max Advance Booking (days) for the booking window.
+
+### Multiple Nights
+
+Customers choose check-in and check-out dates. Checking in on Friday and leaving on Sunday costs two nights. Set Minimum Nights, Maximum Nights and Max Advance Booking (days). Manage closures and guest limits in Availability and Persons.
+
+### Appointment / Fixed Time Slot
+
+Use this for appointments that last a set amount of time. For a 30-minute consultation followed by 10 minutes of preparation, set the slot duration to 30 and the break to 10.
+
+| Setting | Effect |
+| Slot Duration (minutes) | Length of an appointment |
+| First Available Slot Time and Last Slot Start Time | First and last permitted start times |
+| Cutoff Before Slot (hours) | Required notice |
+| Break Time Between Slots (minutes) | Turnaround time between slots |
+
+Use Availability for weekly schedules, blocked dates and booking limits. Use Persons for guest limits and Resources if the appointment needs a staff member or room.
+
+### Date-Time / Duration Booking
+
+Choose Booking Mode based on how customers specify the length of their booking. All three modes use Max Advance Booking (days) and Cutoff Before Start (hours).
+
+#### Duration in hours
+
+Customers pick a start time and the number of hours.
+
+- Minimum Duration (hours) and Maximum Duration (hours) set the shortest and longest booking.
+- Duration Step (hours) sets the gap between choices. For example, a minimum of 2, a maximum of 6 and a step of 2 offer 2, 4 or 6 hours.
+- Billing Unit sets the rate per hour, day, week or month, or a fixed amount.
+
+#### Date-time range
+
+Customers choose both the start and end dates and times. Set Minimum Range (hours) and Maximum Range (days). For example, allow a studio booking to last from two hours to two days.
+
+#### Fixed duration package
+
+Set Unit Duration (hours), Minimum Package Units and Maximum Package Units. Customers choose a start time and the number of units. Two units of three hours each reserve six hours in a row.
+
+### Rental Booking
+
+Use Billing Unit to choose how customers select and pay for the rental.
+
+| Billing Unit | What to configure |
+| Per hour | Hourly Price, Minimum Rental Length and Maximum Rental Length |
+| Per day (24 hours) | Minimum and maximum rental length. Each started 24 hours counts as a day |
+| Per week or Per month | Minimum and maximum rental length in the chosen unit |
+| Per fixed block | Block Duration (hours). A customer chooses a pickup and rents one block |
+| Hour + Day | Daily Price, Hourly Price, and minimum and maximum rental length. Customers choose hourly or daily billing |
+
+#### Renting an item for a fixed block
+
+For a four-hour equipment rental, choose Per fixed block and enter 4 in Block Duration (hours). The customer chooses a pickup time. Check these fields if you previously used Fixed Block Booking.
+
+#### Pickup times and security deposits
+
+Use Pickup & Return From, Pickup & Return Until, Pickup Time Interval (minutes) and Buffer Between Rentals (minutes) to control pickup, return and turnaround. Set Cutoff Before Pickup (hours) and Max Advance Booking (days) for notice. Use Availability for closures and any slot schedules or stock limits shown for the rental mode.
+
+For a refundable Security Deposit, select Percent of rental price or Fixed amount per item, then enter Security Deposit Amount. This is a rental charge with its own refund record. See [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#deposits-and-instalments) for paying part of the booking price upfront.
+
+### Event Booking
+
+Enter Event Start Date, Event End Date, Event Start Time and Event End Time. Leave the end date blank for a one-day event.
+
+| Event Slots | Effect |
+| One fixed slot for the whole event | One booking covers the event from the start date and time to the end date and time |
+| Multiple slots on every event date | The daily start and end times define each day’s schedule. Set Slot Length (minutes) and Gap Between Slots (minutes) |
+
+Set the event start date to reveal the slot controls. Attendees Per Slot limits the total across all reservations for that slot. Minimum Attendees and Maximum Attendees apply to one reservation. Set Event Advance Booking (days) and Cutoff Before Event (hours) to control when customers can book.
+
+The storefront shows the event schedule and available slots. A closed event shows its schedule and a closure message.
+
+### One Booking for Many Days
+
+Use this option when the customer reserves one schedule that spans several days. For example, a weekend course could start on Friday at 5 pm and finish on Sunday at 3 pm.
+
+1. In Booking Products, set Booking Start Date, Booking End Date, Allow Same-Day Booking, Max Advance Booking (days) and Cutoff Before Start (hours). Click Save Booking Products.
+2. Open Availability, click Add availability rule, and select One Booking for Many Days Schedule. Use Add Booking to configure the start weekday and time and the end weekday and time for each schedule.
+3. Save the rule. On the storefront, choose Select start date, then pick a Booking schedule. Check that the offered window and price match the intended dates.
+
+### Changing the type of a live product
+
+Existing bookings keep their original dates and times. New customers see the fields for the new type after you save it.
+
+Review Availability and Pricing before accepting new bookings. For example, a time-slot rule will no longer apply after you switch to Multiple Nights. Preview the product and check the available dates and price.
+
+### Next step
+
+- [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) — say when the product can actually be booked.
+- [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) — set the guest cap and capacity style.
+
+## Availability
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html
+
+Use Booking Products → Booking Settings → Availability to choose the dates and times customers can book. The product can also follow rules from [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html).
+
+### How availability is decided
+
+When a customer selects a date or time, check the following.
+
+1. Is the date within the store’s advance booking limit and the product’s Max Advance Booking limit?
+2. Has the customer given enough notice under the store’s buffer and any product cutoff?
+3. Do the schedule and closure rules allow the selected dates and times?
+4. Are enough places and resource units still available for the whole booking?
+
+Pending, Confirmed, Processing and Completed bookings count against capacity when their dates overlap. For example, marking next Friday’s booking Completed today still reserves its places for Friday. Cancelled, Expired and Refunded bookings release their share of capacity.
+
+For a private appointment with one therapist, a single reservation can fill the slot. On a shared tour with 20 places, a reservation for three guests leaves 17 places if there are no other limits.
+
+On the storefront the result is colour-coded: Available, Booked, Not available, and the customer's own Selected dates.
+
+### Adding a rule
+
+1. Click Add availability rule.
+2. Choose What do you want to control? — the rest of the form changes to match.
+3. Fill in the fields, set a Priority and a Status, and add an Internal Note if it helps.
+4. Click Save Rule.
+
+The list then shows the rule, a plain-language summary of what it does, and its status. Each row has Inactive / Active to switch it off and on without deleting it, and Delete — which asks "Delete this Availability rule?" first.
+
+Tips
+
+Use Internal Note for the reason, not the effect — "Closed on Sundays" or "Refurbishment" — so the next person to look at the list knows why the rule exists.
+
+### The rule types
+
+The rule menu depends on the booking type. For example, a Multiple Dates product offers rules that work with whole dates. Appointment and rental schedules can expose time-based options.
+
+| Rule | What to configure |
+| Only allow selected weekdays | Enter weekdays as numbers, from 0 for Sunday to 6 for Saturday |
+| Weekly schedule (Open / Close per day) | Set which weekdays are open and their operating hours where applicable |
+| Block specific dates (holidays) | Enter the dates in YYYY-MM-DD format |
+| Close entire month(s) | Enter the months as numbers from 1 to 12 |
+| Block a date/time range | Set Blocked From and Blocked Until |
+| Block the same time every day | Set Closed from and Closed until, for example a lunch break |
+| Limit bookings per period | Set Mode and Limit. Timed products can offer Per start hour and Per booked time window in addition to Per day |
+| Close a window after N bookings | Add a date-time window and its Close after (bookings) threshold |
+| Weekly Time Slots & Capacity Limits (Advanced) | Add available slots and optional limits to each weekday |
+| Multiple slots per day | Add start and end times and optional Quantity / Stock per slot |
+| Override event attendee limit | Enter the event window and its attendee limit. Enter 0 to close the window |
+| One Booking for Many Days Schedule | Configure the start and end day and time for a schedule customers reserve together |
+
+If a rule is missing, check the booking type first. For example, Multiple Dates uses whole dates, so a lunch break cannot apply.
+
+### Priority
+
+The default Priority is 10. Lower numbers run first. A date must still pass the applicable rules. For example, opening on Mondays does not reopen a Monday that you blocked as a holiday.
+
+### Slot-based price adjustments
+
+For a timed product, open Slot-based price adjustments → Add slot pricing to change the rate for bookings that start during certain hours. This panel is hidden for Single Day Booking, Multiple Dates, Full-Day Booking, Multiple Nights and One Booking for Many Days.
+
+| Field | Notes |
+| Resource | Optional — price a slot differently for one room or member of staff |
+| Slot starts / Slot ends | The start time is included and the end time is excluded |
+| Slot amount | Amount to add to the price for a matching start time |
+| Priority, Status, Internal Note | As for any rule |
+
+For example, set Slot starts to 09:00, Slot ends to 12:00 and Slot amount to 100. A ₹500 booking starting at 10 am costs ₹600 before other adjustments. A booking starting at noon keeps the ₹500 rate.
+
+See [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) for discounts and deposits.
+
+### Store-wide availability defaults
+
+Open Global Settings → Products → Global Availability. Enable Use Global Availability Rules and click Add availability rule to add recurring schedules, closed dates and other rules shared by compatible products. Booking limits are counted separately for each product.
+
+In the product’s Availability panel, use Use Global Availability Rules to decide whether the product also follows those rules. A product rule still applies to that product. Use [Search Builder](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html#the-test-tool) and the storefront calendar to confirm the combined result.
+
+### Worked examples
+
+"Open Monday to Saturday, closed for Christmas and New Year"
+
+1. Add Only allow selected weekdays with 1,2,3,4,5,6, priority 10.
+2. Add Block specific dates (holidays) with 2026-12-25,2027-01-01, priority 5.
+
+Sundays and those two dates are now unselectable on the storefront calendar.
+
+"Closed for lunch, 1 pm to 2 pm"
+
+Add Block the same time every day with Closed from 13:00 and Closed until 14:00.
+
+"No more than three tours a day"
+
+Add Limit bookings per period with Mode Per day and Limit 3.
+
+"Shut for refurbishment, 4–18 January"
+
+Add Block a date/time range with Blocked From 2027-01-04 00:00 and Blocked Until 2027-01-18 23:59, priority 1, and note Refurbishment.
+
+### Checking your work
+
+1. Open the product on your storefront.
+2. Look at the calendar: green days are available, red are booked, grey are not available.
+3. Try clicking a day you expect to be closed — it should not respond.
+4. Use Search Builder → Search Availability on the product tab to test a specific window without leaving the admin. See [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html).
+
+### Next step
+
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — what those available days cost.
+- [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) — per-room and per-staff schedules.
+
+## Pricing
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html
+
+Open Booking Products → Booking Settings → Pricing. The top panel controls which store settings apply. Below it, add rules for discounts, seasonal prices and deposits.
+
+### How a booking price is built
+
+1. Start with the current rate. The plugin uses the current WooCommerce product price, which can include an active sale price. A rental can use its own hourly or daily rate. Multiply the rate by the number of billable nights, days, hours or other units.
+2. Include guests and add-ons. Check how the [base price is charged](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) and add any person-type charges, selected services, resource charges and applicable fees.
+3. Apply matching price adjustments. The plugin applies price changes in priority order and accounts for the number of items booked.
+4. Calculate the payment split. For eligible bookings, the deposit is based on the adjusted total. A refundable rental security deposit is a separate charge collected at checkout.
+
+Customers see an estimate as they select their dates and options.
+
+For example, a signed-in customer books two nights at ₹4,500 per night, adds a ₹1,200 service and pays a ₹150 fee. With a 30% deposit and no other adjustments, the total is ₹10,350.
+
+Base: ₹4,500.00 per night × 2 nights = ₹9,000.00
+Service: ₹1,200.00
+Fees: ₹150.00
+───────────
+Pay now: ₹3,105.00
+Balance later: ₹7,245.00
+
+### Adding a price adjustment
+
+1. Click Add price adjustment.
+2. Choose an Adjustment type — the fields change to match.
+3. Fill in the value and any conditions.
+4. Set a Priority and Status, add an Internal Note, and click Save Adjustment.
+
+The table lists the adjustment, a plain summary of what it does, and its status. Use Inactive / Active to switch a rule off for a while, and Delete to remove it.
+
+### The adjustment types
+
+| Adjustment | Extra fields | Example |
+| Multiply the price | Multiplier, Months (1–12) | ×1.35 in November and December — peak season |
+| Add a fixed amount | Amount | +₹500 on every booking |
+| Apply a discount percent | Percent | 10 % off everything |
+| Take a deposit percent | Deposit percentage (%) | Collect 30 % now, the rest later |
+| Take a fixed deposit | Fixed deposit amount | Collect a flat ₹2,000 now |
+| Group discount (%) | Percent, Minimum group size | 5 % off for two or more guests |
+| Early bird (%) | Percent, Starts after days | 10 % off if booked 30+ days ahead |
+| Last-minute (%) | Percent, Valid within hours (last-minute) | 15 % off inside 24 hours |
+| Weekday pricing (per-day amount) | Amount, Weekdays (0–6) | +₹800 on Friday and Saturday |
+| Specific date pricing | Amount, Dates (YYYY-MM-DD) | Add ₹500 on New Year’s Eve |
+| Date range pricing | Amount, Valid from, Valid until | Add a charge during the summer holidays |
+
+Each adjustment includes the following controls.
+
+| Field | Notes |
+| Priority | Default 10. Lower numbers apply first |
+| Status | Active or Inactive |
+| Internal Note | Why the rule exists — never shown to customers |
+
+#### When more than one rule applies
+
+A lower Priority number runs earlier. Multiple adjustments can apply to the same booking. Check the final estimate whenever you combine them.
+
+- A 10% discount reduces ₹1,000 to ₹900. A 30% deposit collects ₹270 now and leaves ₹630 due, even if you gave the deposit an earlier priority.
+- If a 30% deposit runs first and a 40% deposit runs last, the customer pays 40%. Keep just one matching deposit rule when possible.
+- On upgraded stores, an older partial-payment rule with a positive percentage takes precedence over a deposit rule.
+
+### Deposits and Balance Payments
+
+Signed-in customers can pay a deposit on eligible bookings and settle the rest on the same order. Guests pay the full amount at checkout.
+
+Full Payment Within (days of start) sets how close to the start date full payment is required. For example, enter 7 to collect the full price for bookings starting today or within the next seven calendar days in the store’s timezone. Enter 0 to turn off this requirement.
+
+1. Add a percentage or fixed deposit rule under the product’s Pricing tab or Global Settings → Products → Global Pricing. Confirm the product inherits global price adjustments if the rule is global.
+2. Preview an eligible selection and confirm the estimated price and checkout display the expected amounts.
+3. Once the deposit is recognized as paid, the WooCommerce order can show Partially Paid. Check Paid and Due in the booking list or Payment Breakdown in the booking editor.
+4. For an eligible order, the customer opens My account → Orders or My Bookings and clicks Pay Balance. WooCommerce presents the remaining amount and an available payment method for the same order.
+5. Confirm the outstanding balance on the order after payment. For a balance collected outside checkout, use the order's Mark booking balance as paid action when available.
+
+If Pay Balance is missing, [check the order and remaining balance](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance). You can also [set a balance reminder](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html#balance-due-reminders).
+
+### Global pricing settings
+
+Global Settings → Products → Global Pricing contains shared adjustments and checkout pricing controls. On the product’s Pricing tab, choose whether to use shared rules and set the full-payment period for that product. The store-wide coupon settings below apply at checkout.
+
+| Setting | Effect |
+| Use Global Price Adjustments | Enables shared price rules. Products inherit categories where they have no active rules of their own |
+| Full Payment Within (days of start) | Sets the cutoff for collecting the full amount on bookings close to their start |
+| Enable Coupons | Allows WooCommerce coupons on eligible bookings |
+| Allow Stackable Coupons | Allows more than one eligible coupon |
+| Max Coupon Discount (%) | Limits each coupon’s discount on a booking item. Entering 0 leaves no discount |
+
+Add seasonal, deposit, early-bird, group or other rules in Global price adjustments using Add price adjustment. To define pricing for a specific product, open its Pricing tab and use Product price adjustments.
+
+### Where the other adjustment types live
+
+Use the following tabs for adjustments tied to a time, a resource or a guest type.
+
+| Adjustment | Tab |
+| Slot-based pricing | [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) |
+| Resource-specific pricing | [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) |
+| Per-person-type pricing | [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) |
+
+### Worked examples
+
+"Peak season costs 35 % more"Multiply the price, multiplier 1.35, months 11,12.
+
+"10% off if they book at least 30 days ahead"Early bird (%), percent 10, starts after days 30.
+
+"Take a 30 % deposit"Take a deposit percent, Deposit percentage (%) 30.
+
+"Friday and Saturday nights cost ₹800 more"Weekday pricing, amount 800, weekdays 5,6.
+
+"Half price for anything booked in the next 24 hours"Last-minute (%), percent 50, valid within hours 24.
+
+### Checking your work
+
+1. Open the product on your storefront.
+2. Pick dates that should trigger the rule and dates that should not.
+3. Read the Estimated price breakdown — the base, extras, fees and the pay-now split are all itemised.
+4. If the estimate is unexpected, check the rule’s Status, dates and priority. Review other matching rules and the product’s global pricing settings.
+
+### Next step
+
+- [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) — surcharges for particular rooms or staff.
+- [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) — per-person pricing.
+- [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html) — what the price looks like to the customer.
+
+## Resources
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html
+
+A resource is a room, member of staff or piece of equipment needed for a booking. For example, two therapists can take appointments at the same time if each has one free slot.
+
+Open Booking Products → Booking Settings → Resources to set capacity, add charges and choose whether the customer or the plugin selects a resource.
+
+### Do you need resources?
+
+| Situation | Resources? |
+| One meeting room, booked by the hour | No — the product is the room |
+| Five identical hotel rooms | Yes — one resource per room, so five bookings can overlap |
+| Three therapists offering the same treatment | Yes — one resource per therapist |
+| Ten identical bikes | Either: one resource with capacity 10, or ten resources |
+| A tour with 40 seats | No — use Shared capacity on [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) instead |
+
+Tips
+
+Use one resource per distinguishable thing. If the customer would care which one they get — Garden View versus Pool View — make them separate resources. If they are interchangeable, one resource with a higher capacity is simpler.
+
+### Turning resources on
+
+The panel at the top of the tab controls whether the product uses resources at all.
+
+| Setting | What it controls |
+| Enable Resources For This Product | Turn resource booking on for this product |
+| Customer Can Select Resource | Show a selector for the resource |
+| Required Selection | Choose whether the customer must select a resource or can leave it to the store |
+| Frontend Resource Label | The text next to the selector, such as Room or Therapist |
+| Enable Shared Resource Pool | Let the product use eligible global resources |
+
+Save with Save Product Override. Select Use Global Settings to resume inheriting the shared configuration.
+
+### Adding a resource
+
+Click Add resource and fill the form.
+
+| Field | Notes |
+| Resource name | Name shown to customers, such as Suite 101 |
+| Units available at the same time | Capacity of this resource |
+| Extra price per booking | Amount added when this resource is selected |
+| Auto-assign when available | Allow this resource to be assigned automatically |
+| Sort order | Lower numbers appear first |
+
+Click Save Resource. The list shows the resource name, units, extra price and auto-assignment setting. Create shared resources in Global Settings → Products → Global Resources.
+
+### What the customer sees
+
+When you allow customer selection, the booking panel shows your label and the available resources. With automatic assignment, the customer may also see Best available.
+
+Room
+Best available
+Suite 101 (Garden View)
+Suite 102 (Pool View) +₹800.00
+Choose a resource or let us assign one.
+
+Choosing a resource with a surcharge immediately updates the Estimated price.
+
+If you set Customer Can Select Resource to Disabled, the dropdown is hidden. Mark a resource Auto-assign when available if the plugin should be able to choose it.
+
+### Resource schedules and closures
+
+In Resource schedules and closures, click Add resource schedule and select the Resource. Choose a Schedule type.
+
+- Weekly schedule lets you add available hours for the appropriate weekdays.
+- Closure dates accepts one closed date per line in YYYY-MM-DD format.
+
+Set Status to Active to apply the schedule and save it. Use the storefront to check the resource during an open and a closed time.
+
+### Global resources
+
+Use Global Settings → Products → Global Resources to set Enable Resources By Default, Customer Can Select Resource and Frontend Resource Label, and create shared resources. Enable Offer Global Resources To Products when products should fall back to the global pool after checking their own resources.
+
+### Resource-based price adjustments
+
+The third card prices individual resources over time — a seasonal premium on the sea-view room, for example.
+
+| Field | Notes |
+| Resource | Which resource this applies to |
+| Amount | The adjustment |
+| Valid from / Valid until | Optional date window |
+| Priority, Status, Internal Note | As for any rule |
+
+For a permanent surcharge, use Extra price per booking on the resource itself. Use an adjustment when the surcharge only applies for part of the year.
+
+### Worked examples
+
+A four-room guest house
+
+1. Enable resources, label them Room.
+2. Add four resources, each with Units available at the same time = 1.
+3. Give the two better rooms an Extra price per booking.
+4. Leave Auto-assign when available on so guests who do not care get a room anyway.
+
+Three therapists, one treatment
+
+1. Label the selector Therapist.
+2. Add one resource per therapist, capacity 1, Required selection = Required.
+3. Add a weekly resource schedule for each therapist's working days.
+
+Ten identical bikes
+
+1. Add one resource named Bike, Units available at the same time = 10.
+2. Enable Auto-assign when available and disable Customer Can Select Resource so the plugin assigns a bike.
+
+### Checking your work
+
+1. If customers choose a resource, open the product page and check the selector label and available options.
+2. Select a resource with an extra charge and check the Estimated price.
+3. On a test store, use one room with Units available at the same time set to 1. Reserve it and try selecting that room for the same dates. It should be unavailable.
+4. For a resource with several units, check the number still free. For example, reserving one of ten bikes leaves nine if there are no other reservations, closures or capacity limits.
+
+### Next step
+
+- [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) — capacity that is about people rather than things.
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — the rest of the pricing engine.
+
+## People and Guests
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html
+
+The Persons tab decides how many people a booking is for, whether one booking takes the whole product or shares it with others, and whether different kinds of guest cost different amounts.
+
+The tab opens with the product's person settings panel, then the people and person-type cards beneath it.
+
+### People allowed for this product
+
+The first card holds the decisions that matter most.
+
+| Setting | Options | What it means |
+| Ask customer for guest count | Yes, show guest selector / No, every booking counts as 1 | Whether the guest field appears at all |
+| Guest field label | Free text, default Guests | Rename it to Attendees, Passengers, Players… |
+| Guest selection | One guest count or separate counts per person type | Choose how guests are counted |
+| Use global person types | Follow, allow or restrict the global types | Shared types are available when the global setting permits them and the product has no types of its own |
+| Base price is charged | Per person or once per booking | Controls the base product rate before person-type charges |
+| Maximum people per booking | A number | The cap. A customer who exceeds it is refused |
+| Booking capacity style | Private booking / Shared capacity | See below |
+| Total capacity at the same time | A number, only editable in shared mode | How many people the product holds at once |
+
+Click Save people settings. For dated event slots, capacity comes from Attendees Per Slot in the event’s booking settings.
+
+#### Private booking versus shared capacity
+
+Choose whether a reservation takes the whole slot or only the places selected. Check the available rooms or equipment separately when you use resources.
+
+| | Private booking | Shared capacity |
+| What happens | One booking blocks the whole window | Bookings keep being accepted until the capacity is full |
+| Good for | Hotel rooms, vehicle hire, venue hire, a one-to-one appointment | Tours, classes, workshops, group sessions |
+| The customer sees | A fully reserved slot becomes unavailable | Customers can book while enough places and resources remain |
+
+Important
+
+Private booking is the safe default. Switching a live product to shared capacity means several customers can suddenly book the same slot — make sure that is what you want before you save.
+
+### Person types
+
+The second card lets you define the kinds of guest a booking can contain, each with its own price and limits.
+
+Click Add person type and complete the following fields.
+
+| Field | Notes |
+| Internal type name | A short key you use in rules, e.g. adult |
+| Customer label | What the customer sees, e.g. Adult or Child (under 12) |
+| Extra price per person | Added for each person of this type for every booked night, day or hour. 0 for none |
+| Minimum quantity | The fewest of this type a booking may contain — 1 makes it compulsory |
+| Maximum quantity | The most allowed |
+| Description | Optional explanation |
+| Sort order | Lower numbers appear first |
+
+On the storefront the types appear as a Person types group with a quantity box each:
+
+Person types
+Adult [ 1 ] Quantity for this person type.
+Child (under 12) [ 0 ] Quantity for this person type.
+
+Tips
+
+Set Minimum quantity to 1 on Adult and 0 on Child. That way a booking always has at least one adult but children are genuinely optional.
+
+When person types are in use, the total across all types becomes the booking's guest count — so it must still respect Maximum people per booking.
+
+### Person-based price adjustments
+
+The third card prices person types over time or in more complex ways.
+
+| Field | Notes |
+| Person type key/name | The internal type name, e.g. Adult |
+| Person type amount | The figure to apply |
+| Person type mode | Add amount per person or Multiply price |
+| Valid from / Valid until | Optional date window |
+| Priority, Status, Internal Note | As for any rule |
+
+For a simple, permanent per-person price, use Extra price per person on the person type itself. Use an adjustment when it changes seasonally or only applies for part of the year.
+
+### Store-wide person defaults
+
+Open Global Settings → Products → Global Persons and click Save people settings when finished.
+
+| Setting | Effect |
+| Ask customer for guest count | Show a guest selector or count each reservation as one |
+| Guest field label | Text shown next to the quantity field |
+| Guest selection | Show a single count or separate quantities for types such as Adult and Child |
+| Share global person types with products | Let products use shared types until they define their own |
+| Base price is charged | Calculate the base amount per person or once per booking |
+| Maximum people per booking | Limit the guest count on one reservation |
+| Booking capacity style | Reserve the entire time for one booking or allow multiple bookings up to the capacity |
+| Total capacity at the same time | Limit the total number of guests who can attend concurrently when sharing is enabled |
+
+Use Add person type for a global type and Add person pricing for a global adjustment. A product can configure its own people settings and prices in Persons.
+
+### What happens if a customer asks for too many people
+
+The booking is refused at add-to-cart with:
+
+This product allows up to 4 people per booking.
+
+Check Maximum people per booking and the available capacity. A larger group may need a different date, time or resource.
+
+### Worked examples
+
+A hotel room for up to four guests
+
+- Ask for guest count: Yes
+- Guest field label: Guests
+- Maximum people per booking: 4
+- Booking capacity style: Private booking
+
+A walking tour with 20 places, adults and children priced differently
+
+- Booking capacity style: Shared capacity
+- Total capacity at the same time: 20
+- Person type Adult, price 1200, min 1, max 10
+- Person type Child, price 600, min 0, max 10
+
+A one-to-one consultation
+
+- Ask for guest count: No, every booking counts as 1
+- Booking capacity style: Private booking
+
+### Checking your work
+
+1. Open the product on your storefront.
+2. Confirm the guest field uses your label and the hint reads "Up to N people can join this booking."
+3. Confirm your person types appear with the right labels and starting quantities.
+4. Try to book more people than the maximum — you should see the refusal message above.
+5. For shared capacity, try a test booking for three guests on an empty 20-seat tour. Check that 17 places remain if no other limit applies.
+
+### Next step
+
+- [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) — charge for what the guests add on.
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — the rest of the pricing engine.
+
+## Services, Extras and Fees
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html
+
+Open Booking Products → Booking Settings. Choose the tab based on how you want to charge the customer.
+
+| Tab | Use it for | Typical example |
+| Services | A service with a checkbox, a quantity or a price based on booking length. It can also be required or hidden | Breakfast, towels or airport pickup |
+| Extras / Fees | Optional or required extras and fees that apply when a condition is met | Late checkout, a cleaning fee or a nightly levy |
+
+A hidden charge can still affect the total. Check the estimate for a sample booking before publishing the product.
+
+### Services
+
+The service list appears below the settings panel.
+
+Turn on Enable Services For This Product, enter the heading customers will see in Frontend Services Label, and click Save Product Override. Click Add service and complete the form.
+
+| Field | Notes |
+| Service name | What the customer sees — Airport pickup |
+| Price | The charge |
+| How customer chooses it | Optional checkbox, Customer chooses quantity, or Based on booking duration |
+| Required | Required services are always added |
+| Hidden from customer | Hidden (added and charged automatically) applies the service without a selectable form field |
+| Min quantity / Max quantity | Only shown for the quantity type |
+| Description | Optional explanation |
+| Sort order | Lower numbers appear first |
+
+#### The three ways a service can be chosen
+
+| Type | What the customer sees | Good for |
+| Optional checkbox | A tick box with the price beside it | Airport pickup, a welcome pack |
+| Customer chooses quantity | A number box between your minimum and maximum | Breakfasts per guest, extra towels |
+| Based on booking duration | Priced from the length of the booking | An add-on that scales with nights or hours |
+
+On the storefront they appear grouped under your Frontend Services Label (default Services):
+
+Services
+☐ Breakfast per guest +₹350.00
+☐ Airport pickup +₹1,200.00
+
+#### Store-wide service defaults
+
+Open Global Settings → Products → Global Services. Use Enable Services By Default and Frontend Services Label for shared defaults. Click Add service to add a service to the global list.
+
+### Extras and fees
+
+The extras and fees list appears below the settings panel.
+
+Turn on Enable Extras / Fees For This Product, set Frontend Extras Label and click Save Product Override. Click Add extra/fee and complete the form.
+
+| Field | Notes |
+| Extra / fee name | City tourism fee, Late checkout |
+| Type | Fee (always added by the store) or Extra (customer can choose it) |
+| Amount | The figure |
+| Amount type | Fixed, Percent of booking price, Per person, Per day, Per night |
+| Required | For an extra, require it or let the customer choose it |
+| Show in booking form | For a fee, choose Visible or Hidden (still charged) |
+| Condition | When it applies — see below |
+| Description | Optional explanation |
+| Sort order | Lower numbers appear first |
+
+#### Amount types
+
+| Amount type | Calculated as |
+| Fixed | A flat figure |
+| Percent of booking price | A percentage of the booking price |
+| Per person | Multiplied by the guest count |
+| Per day | Multiplied by the number of days |
+| Per night | Multiplied by the number of nights |
+
+#### Conditions
+
+Choose the condition in the extra or fee form. The fields change for the selected condition. Use the date, month or weekday controls for calendar conditions, or enter the minimum booking value, guest count or duration where applicable. Preview the product with a selection that meets the condition and another that falls outside it.
+
+#### Store-wide extras defaults
+
+Open Global Settings → Products → Global Extras. Use Enable Extras / Fees By Default and Frontend Extras Label for shared defaults. Click Add extra/fee to create a reusable charge. Review whether the charge is required and which selection conditions apply.
+
+### Services or extras — which should I use?
+
+| Question | Answer |
+| Can the customer decline it? | Choose an optional service or an optional extra. Required or hidden services are included automatically |
+| Does it only apply in certain circumstances? | Choose an extra or fee with a condition. A fee is added automatically when its condition is met |
+| Does the customer choose how many? | Service with Customer chooses quantity |
+| Is it a percentage of the booking? | Extra/Fee with Percent of booking price |
+| Is it charged per night or per person? | Extra/Fee with Per night or Per person |
+
+### Worked examples
+
+Optional breakfast at ₹350 per serving Service · price 350 · Customer chooses quantity · min 1 · max 6.
+
+A ₹150-per-night tourism levy nobody can opt out of Extra/Fee · type Fee · amount 150 · amount type Per night · condition Always.
+
+A 10 % cleaning surcharge, only on bookings of three nights or more Extra/Fee · amount 10 · amount type Percent of booking price · condition Minimum nights · set Minimum nights to 3.
+
+A weekend supplement Extra/Fee · amount type Fixed · condition Specific weekdays · select Saturday and Sunday.
+
+### Checking your work
+
+1. Open the product on your storefront.
+2. Confirm the two groups appear with the labels you chose.
+3. Tick a service and watch the Estimated price rise by the right amount.
+4. Confirm required charges appear in the price breakdown.
+5. Book a date where a conditional extra should not apply and confirm it is absent.
+
+Everything the customer selected is carried through to the cart, the checkout and the order line item — see [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html).
+
+### Next step
+
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — how these amounts combine with the base rate.
+- [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) — the remaining product tabs.
+
+## Location and Search
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html
+
+Use Location to show the venue address and Search Builder to test availability for the current product.
+
+### Location
+
+| Setting | Default | What it does |
+| Enable Location For This Product | Disabled | Turn location on for this product |
+| Location / Address | empty | The address customers see |
+| Show Location On Product Page | Enabled | Display the address in the booking panel |
+
+Enable Show Location On Product Page to display the address in the booking panel. Customers can open the map or follow the Google Maps link.
+
+Location: 14 Marine Drive, Mumbai 400020
+
+Click Save Product Override to apply it to this product. For a shared address, use Global Settings → Products → Global Location, enable Enable Global Location, and set the address and visibility.
+
+### Search Builder
+
+Open Search Builder to run a test for the selected product. Configure store-wide search display under Global Settings → General.
+
+#### Where the search form goes
+
+Add the Booking Search Form block or paste a shortcode into a WordPress Shortcode block. See [Shortcodes and Blocks](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html) for examples.
+
+| Shortcode | What it renders |
+| [wcbrs_booking_search] | The Search / From / To form with a Find bookings button |
+| [wcbrs_booking_search_results] | The results list |
+| [wcbrs_available_bookings] | Set [both dates and times](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html#showing-what-is-free) to check availability |
+| [wcbrs_bookable_products] | A list of your bookable products |
+
+Enter From and To to check availability for a specific period. The standard search hides unavailable products. If no products match, customers see “No matching bookable products found.”
+
+#### How results are presented
+
+Open Global Settings → General.
+
+| Setting | Options | Meaning |
+| Search layout | Horizontal or Vertical | The shape of the search form |
+| Search results mode | Inline, Modal, Redirect | Where the results appear |
+| Redirect results page ID | A page ID | The page to send searchers to in Redirect mode |
+| Search results to show | A number | How many results to return |
+
+Inline puts the results directly under the form. Modal opens them in an overlay. Redirect sends the customer to a page you have built with [wcbrs_booking_search_results] on it.
+
+Important
+
+If you choose Redirect, create the results page first, put the results shortcode on it, and then enter its page ID. Without a valid ID the search has nowhere to go.
+
+#### The test tool
+
+Open Booking Products → Booking Settings → Search Builder for the product you want to test.
+
+| Control | What it does |
+| From / To | The window to test |
+| Search Availability | Checks whether the product is available for the selected time window |
+
+Use the store’s timezone. Try a period you expect to be open and another you have blocked. Compare the results with the calendar on the product page.
+
+### Next step
+
+- [Calendar and Calendar Feeds](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html) — calendar options for customers.
+- [Shortcodes and Blocks](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html) — place the search form on a page.
+
+## Calendar and Calendar Feeds
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html
+
+Use the [Booking Dashboard](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html) to view reservations by month, week or day. Customers can also add an individual booking to a personal calendar from My account → My Bookings.
+
+### Add a booking to a personal calendar
+
+1. In My Bookings, find the reservation.
+2. Find Add to calendar for that reservation.
+3. Choose Google to open an event in Google Calendar or iCal / .ics to save a calendar file.
+4. Check the event date, time and timezone before saving or importing it.
+
+A calendar file is a copy of the dates when it was downloaded. After a reschedule, use the updated booking details to replace the old calendar entry.
+
+### Store-wide calendar option
+
+Booking Management System → Global Settings → General includes the Calendar feeds option. See [General Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#general) for the other store-wide controls. Customers can use the links in My Bookings to save individual dates. These saved events do not update automatically when the booking changes.
+
+### Next step
+
+[Review everything customers can do in My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html).
+
+## Global Settings
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html
+
+Use Global Settings to set store policies and shared product settings. For example, set a cancellation policy for the store, then give individual products their own prices and opening hours.
+
+Open Booking Management System → Global Settings. Choose General, Bookings, Products or Notification and Alerts.
+
+### General
+
+| Setting | What it controls |
+| Booking window in days | How many days in advance customers can book across the store |
+| Buffer before booking in minutes | How much notice the store requires before a booking starts |
+| Search results to show | Maximum number of results from the booking search |
+| Search layout | Horizontal or vertical search form |
+| Search results mode | Show results inline, in a modal, or on a separate page |
+| Redirect results page ID | Page to use when results mode is Redirect |
+| Calendar feeds | Enables the shared booking calendar feed |
+| Elementor/page builder | Booking integration with page builder layouts |
+| Quick View flow | Sends bookable product links from the shop to the quick-view flow |
+| Catalog mode | Show View details and hide booking purchase controls on supported catalogue pages |
+
+Click Save General Settings after making changes.
+
+### How global and product settings relate
+
+In Global Settings → Products, save the settings most of your products share. To change one product, open Booking Products → Booking Settings on its row.
+
+- Save Product Override saves a different setting for this product. For example, one venue can have its own address.
+- Use Global Settings restores the shared values in panels that offer this button. Later changes to those defaults apply to the product again.
+
+Check the rules as well as the settings. A product can follow [shared availability rules](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#store-wide-availability-defaults) alongside its own rules. For [pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#global-pricing-settings), a product can use shared adjustments in categories where it has no active rules of its own.
+
+### Bookings
+
+Store-wide rules for booking status, cancellations and rescheduling.
+
+#### Booking Status Management
+
+Choose when the store changes a booking’s status and which actions customers can take in My account → My Bookings.
+
+| Setting | Default | What it does |
+| Auto-Expire Pending (hours) | 24 | Expire a pending booking this many hours after creation. 0 disables expiry. Orders on hold are skipped during expiry checks |
+| Auto-Complete After End (hours) | 0 | Complete confirmed or processing bookings this many hours after they end. 0 means no extra wait |
+| Auto-Cancel Pending After Start (hours) | 0 | Cancel bookings still pending this many hours after the start. 0 means no extra wait |
+| Allow Customer Cancellation | Disabled | Let eligible customers cancel directly with Cancel |
+| Cancellation Window Duration | 1 | How much notice a customer must give |
+| Cancellation Window Unit | Hours | Hours or Day |
+| Allow Customer Rescheduling | Disabled | Let eligible customers request a change for staff to review |
+| Rescheduling Window Duration | 1 | How much notice a reschedule needs |
+| Rescheduling Window Unit | Hours | Hours or Day |
+| Notify Admin On Customer Action | Enabled | Tell you when a customer cancels or asks to reschedule |
+| Auto-Cancel Woo Order On Customer Cancel | Disabled | Also cancel the WooCommerce order |
+| Add Refund Reminder Note On Customer Cancel | Enabled | Leave a note on the order so a refund is not forgotten |
+
+Important
+
+Customers can still view their bookings when both actions are disabled. Enable Allow Customer Cancellation or Allow Customer Rescheduling to offer the corresponding action.
+
+#### How the cancellation window works
+
+The window is the minimum notice you require. For a Friday booking at 3 pm, a setting of 24 Hours lets an eligible customer cancel until Thursday at 3 pm, including that time. After that, Cancel disappears.
+
+Rescheduling has its own notice period. Reschedule sends a request for staff to review. You can also [lock rescheduling for one booking](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#editing-a-booking).
+
+Warning
+
+Auto-Cancel Woo Order On Customer Cancel also cancels the linked order. Review any other items on that order and check whether you need to issue a refund. Add Refund Reminder Note On Customer Cancel adds a note only.
+
+#### The automatic jobs
+
+WordPress checks these rules hourly through WP-Cron. A value of 0 turns off Auto-Expire Pending only. For the other two settings, the next scheduled check can change the booking status as soon as the start or end time has passed.
+
+| What you want | What to set |
+| Expire pending bookings a day after creation, except those with on-hold orders | Auto-Expire Pending = 24 |
+| Keep pending bookings from expiring based on their age | Auto-Expire Pending = 0. The separate cancellation rule still applies after the start |
+| Complete eligible bookings two hours after they end | Auto-Complete After End = 2 |
+| Give pending bookings an hour after the start before cancellation | Auto-Cancel Pending After Start = 1 |
+
+If you send an [after-end reminder](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html#reminders), allow time for it to run before automatic completion. Completed bookings no longer qualify for reminders.
+
+### Products
+
+The Products sub-tab holds the store-wide defaults for every product module.
+
+Choose a module in the left column.
+
+| Module | What it sets | Documented in |
+| Global Availability | Shared schedules, closures and booking limits | [Availability](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html) |
+| Global Pricing | Shared adjustments, deposits and coupon limits | [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) |
+| Global Location | Shared address and storefront visibility | [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) |
+| Global Resources | Resource behaviour, rooms, staff, equipment, shared pool | [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) |
+| Global Persons | Guest fields, person types and capacity | [People and Guests](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) |
+| Global Services | Shared services, quantities and prices | [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) |
+| Global Extras | Fee behaviour and conditional extras | [Services, Extras and Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) |
+
+Click Save Global Settings in the module panel. Global Persons uses Save people settings. Save rules, services and other records from their own form.
+
+### Notification and Alerts
+
+Set email, reminder and SMS options for the whole store here.
+
+Full detail in [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html).
+
+### Backing up and moving your settings
+
+In Global Settings → General, use Export Global Settings to download the current store-wide configuration. Use Import Global Settings to load an exported JSON file. Importing applies the file’s settings to the current store.
+
+Tips
+
+Export the current settings before importing a file. Keep the export so you can restore the previous settings if needed.
+
+### A suggested order for a new store
+
+1. Bookings — decide what happens automatically and what customers can do.
+2. General — set the store-wide booking window and minimum notice. Use Products → Global Availability for shared opening days and closures.
+3. Products → Global Pricing — set shared deposit and discount rules.
+4. Products → Global Persons — decide whether guest counts are asked for by default.
+5. Notification and Alerts — set reminder timings.
+6. Then create products, and override only what differs.
+
+### Next step
+
+- [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html) — reminders and email defaults.
+- [Product Setup](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html) — start creating products.
+
+## Notifications and Reminders
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html
+
+Open Booking Management System → Global Settings → Notification and Alerts to set up booking emails, automatic reminders, balance reminders and SMS messages for your store.
+
+### Email and reminder delivery
+
+WooCommerce handles standard order, payment and refund emails. Open WooCommerce → Settings → Emails to review the templates available on your store. Check the booking details and any calendar download link on a test email.
+
+### Booking Emails
+
+| Setting | Default | What it does |
+| Enable Booking Emails | Enabled | Master switch for booking emails |
+| Send Admin Copy | Enabled | Copy the store admin on booking emails |
+| Email From Name | empty | Override the sender name. Blank uses the WordPress default |
+| Email From Address | empty | Override the sender address. Blank uses the WordPress default |
+
+Click Save Global Settings after changing these options. If you enter a sender address, use one your store is configured to send from.
+
+### Reminders
+
+| Setting | Default | What it does |
+| Enable Reminder Jobs | Enabled | Master switch for automatic reminders |
+| Reminder Before Start | Enabled | Send a reminder before the booking starts |
+| Hours Before Start | 24 | How long before |
+| Reminder After Start | Disabled | Send a follow-up after it starts |
+| Hours After Start | 1 | How long after |
+| Reminder Before End | Disabled | Send a reminder before it ends |
+| Hours Before End | 1 | How long before |
+| Reminder After End | Disabled | Send a follow-up after it ends |
+| Hours After End | 2 | How long after |
+
+The hourly job checks recent Confirmed and Processing bookings. It sends each automatic reminder type at most once per booking. A before-start or before-end reminder must run before that time passes. Choose a lead time long enough for the hourly check.
+
+Important
+
+A completed booking no longer qualifies for reminders. If Reminder After End is set for two hours after the booking, allow extra time before [Auto-Complete After End](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs). For example, set automatic completion to four hours. At 0, completion can happen on the first check after the booking ends.
+
+#### What each reminder is for
+
+| Reminder | Typical use |
+| Before start | "Your stay begins tomorrow — check-in is from 2 pm." |
+| After start | Let customers know their booking has started |
+| Before end | "Check-out is at 11 am tomorrow." |
+| After end | Thank customers after their booking ends |
+| Balance due | "The remaining ₹7,245 is due before arrival." |
+
+### Balance-due reminders
+
+Open Payments to set the reminder time. Keep Enable Reminder Jobs on under Reminders.
+
+| Setting | Default | What it does |
+| Enable Deposit Balance Reminder | Disabled | Remind customers that they still have a balance to pay |
+| Balance Due Reminder Before Start (hours) | 24 | How long before the booking starts |
+
+The reminder names the outstanding amount and the booking's start time. It is only sent for bookings that actually carry a balance — see [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html).
+
+### SMS messaging
+
+In Notification and Alerts → Messaging, turn on Enable Twilio SMS Hook if you use Twilio for booking messages. Enter the Twilio Account SID, Twilio Auth Token, Twilio Sender ID (Phone or Service SID) and Twilio SMS Template. The configured SMS hook can send messages when a booking order is placed or completed. Save the settings and verify delivery to a test recipient.
+
+### Automatic reminders need WP-Cron
+
+All automatic reminders run on an hourly scheduled job. If your host has disabled WP-Cron, or your site gets very little traffic, scheduled jobs may run late.
+
+See [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#automatic-reminders-are-not-being-sent) if a reminder does not arrive.
+
+### A sensible starting configuration
+
+| Setting | Value |
+| Enable Reminder Jobs | Enabled |
+| Reminder Before Start | Enabled |
+| Hours Before Start | 24 |
+| Reminder After End | Enabled, 2 hours after the booking ends |
+| Auto-Complete After End (hours) under Global Settings → Bookings | 4, to leave time for the reminder |
+| Enable Deposit Balance Reminder | Enabled if you take deposits |
+| Balance Due Reminder Before Start | 48 |
+
+### Next step
+
+- [Managing Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) — check the booking and linked order.
+- [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html) — set up deposits and balance payments.
+
+## The Customer Booking Experience
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html
+
+This page walks through a booking exactly as your customer sees it. It is worth reading once before you go live, so you know what your settings actually produce.
+
+### The booking panel
+
+On a bookable product, Plan your booking appears above the booking button. The controls depend on the booking type and the product’s settings.
+
+| Part | Where it comes from |
+| The booking type badge | The product's [booking type](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html) |
+| Location: … line | The [Location](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) tab, when enabled |
+| The date fields | The booking type — a calendar, a date box, times, or a duration |
+| Guests | The [Persons](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) tab |
+| Person types | The person types you created |
+| Room (or your own label) | The [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html) tab |
+| Availability | A live check against your availability rules and existing bookings |
+| Services | The [Services](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) tab |
+| Fees and extras | The [Extras / Fees](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/services-and-extras.html) tab |
+| Booking summary and Estimated price | Selected booking details and the calculated estimate |
+| Book now | The Booking Button Label under Product data → Booking, or Book now |
+
+The panel refreshes availability and the estimate as the customer makes selections.
+
+### The availability calendar
+
+Date-based booking types show a calendar rather than a plain date box.
+
+| Control | What it does |
+| ‹ › | Move a month at a time |
+| 1 / 2 | Show one month or two side by side |
+| The legend | Available · Booked · Not available · Selected range |
+
+The calendar marks dates that are closed, fully booked or outside the permitted booking period. For a stay, customers choose check-in and check-out dates. For multiple dates, the prompt uses the product’s limits. For example, Minimum Dates of 1 and Maximum Dates of 10 give the prompt “Choose 1 to 10 available dates.”
+
+Tips
+
+The calendar is the fastest way to check your own availability rules. Open the product on your storefront and look at which days are grey — that is exactly what a customer will see.
+
+### Guests, person types and resources
+
+Depending on the product, the booking panel lets customers enter a guest count, choose person types, or select a resource such as a room. The available options come from [Persons](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) and [Resources](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/resources.html). When a resource can be assigned automatically, the customer may see Best available.
+
+### Services, fees and extras
+
+Customers can select optional services and extras. Required services, hidden services and applicable fees are included automatically. Check Estimated price to see the total.
+
+### The live price
+
+After a valid selection, Estimated price shows the booking cost. Where a deposit applies, eligible signed-in customers can see the amount payable now and the remaining balance.
+
+A rental can show a unit such as ₹500.00 / day beside the booking form. Select both pickup and return dates and times, then check the quoted duration and price.
+
+### What happens when a booking is refused
+
+When the customer clicks Book now, the plugin checks the details for that booking type. These are some common messages.
+
+| Message | Cause | What the customer should do |
+| Please provide valid booking dates. | No dates chosen, or the page was left open too long | Re-pick the dates and try again |
+| This product allows up to N people per booking. | More guests than the product allows | Reduce the guest count or choose a larger option |
+| Selected booking slot is not available. | Someone booked it first, or a rule blocks it | Choose another date or another resource |
+
+Tips
+
+For a rental, also check that the duration is a whole number within the allowed range. If a page has been open for a long time, refresh it and select the dates again.
+
+### Adding the booking to the cart
+
+Click Book now after reviewing the availability and estimate. The booking details pass to WooCommerce. Depending on your store’s checkout and redirect options, the customer proceeds to checkout or opens the cart.
+
+### In the cart
+
+The line item shows the booking type, the selected dates or times and the number of guests. If a deposit applies to the customer, check the payment line for the amount due today and any remaining balance.
+
+### At checkout and on the order
+
+Check the booking type, reservation dates and price in the order summary before placing the order.
+
+Guest checkout requires full payment. Sign in to check the amount due today and the remaining balance. An outstanding balance can be paid on the same order using [Pay Balance](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance).
+
+After checkout, the order retains the booking details, and a signed-in customer can review the reservation in [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html).
+
+### Coupons
+
+Open Global Settings → Products → Global Pricing to allow coupons, control whether customers can apply more than one and set the maximum discount per coupon. See [Pricing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#global-pricing-settings).
+
+### Testing it yourself before launch
+
+1. On a test store, open the product as a signed-in customer. Use a separate private window to compare the guest price.
+2. Check the calendar greys out the days you expect.
+3. Select a valid window and confirm the price breakdown matches your rules.
+4. Deliberately break the rules — too many guests, a closed day — and read the error.
+5. Complete a test booking as the signed-in customer and check the dates and total in the admin Bookings list.
+6. Open My account → My Bookings and confirm it is there too.
+
+### Next step
+
+- [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html) — what happens after the booking is made.
+- [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html) — if any of the above does not behave.
+
+## My Bookings
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html
+
+Signed-in customers can open My account → My Bookings to check their reservations, pay a remaining balance or add dates to their calendar. You can also allow them to cancel or request a new date.
+
+The page shows the booking status and the WooCommerce order status separately. Check both to see whether a reservation is confirmed and whether the order still needs payment.
+
+Note
+
+Guest bookings are linked to the order. They do not appear in a customer’s booking list.
+
+### What each booking shows
+
+| Column | Meaning |
+| Booking | The booking number, with the linked order number underneath |
+| Product | The product name, linked, with its booking type beneath |
+| When | The reserved dates and times |
+| Booking status | In plain language — see the table below |
+| Order status | The WooCommerce order status, or Not linked if there is no linked order |
+| Total | What the booking is worth |
+| Actions | The buttons described below |
+
+#### Booking status in plain language
+
+Use this table to match a status in the booking records to the label customers see.
+
+| Internal status | Customer sees |
+| pending | Awaiting confirmation |
+| confirmed | Confirmed |
+| processing | In progress |
+| completed | Completed |
+| cancelled | Cancelled |
+| refunded | Refunded |
+| expired | Expired |
+
+### List and grid views
+
+Use List or Grid above the bookings to switch layouts.
+
+| View | Best for |
+| List | A table — good for scanning many bookings on a desktop |
+| Grid | A card per booking — easier on a phone |
+
+Long lists are paginated with Previous, Next and a Page X of Y indicator.
+
+### The actions
+
+| Action | What it does | When it appears |
+| View order | Open the WooCommerce order | A linked order is available |
+| View product | Open the product page | There is no order to open and the product has a link |
+| Pay Balance | Pay the amount still due on the order | [The order can accept payment](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance) and has an unpaid balance |
+| Google | Open a Google Calendar event with the dates filled in | The booking has start and end dates |
+| iCal / .ics | Download a calendar file | The booking has start and end dates |
+| Cancel | Cancel the booking directly | Cancellation is enabled, the status allows it and the customer has given enough notice |
+| Reschedule | Request a change for staff to review | Rescheduling is enabled, the booking is eligible and unlocked, and there is enough notice |
+
+#### Adding a booking to a personal calendar
+
+Select Google to review the event and save it to Google Calendar. For Apple Calendar or Outlook, select iCal / .ics, then open the downloaded calendar file. If the dates change, replace the old event with the updated dates.
+
+See [Calendar and Calendar Feeds](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/calendar-sync.html) for the calendar steps.
+
+### Letting customers cancel
+
+Cancellation is off by default. Turn it on under Global Settings → Bookings:
+
+| Setting | What to set |
+| Allow Customer Cancellation | Enabled |
+| Cancellation Window Duration | How much notice you require, e.g. 24 |
+| Cancellation Window Unit | Hours or Day |
+
+An eligible customer can select Cancel while there is still enough notice. The booking changes to Cancelled and releases its reserved capacity without waiting for staff approval.
+
+The following settings control what happens to the linked order.
+
+| Setting | Default | Effect |
+| Auto-Cancel Woo Order On Customer Cancel | Disabled | Also cancels the WooCommerce order |
+| Add Refund Reminder Note On Customer Cancel | Enabled | Leaves a note on the order so a refund is not forgotten |
+
+Warning
+
+Cancelling the booking or order does not by itself return money. Check the linked order for any refund already made before issuing one.
+
+Customers cannot cancel or reschedule a booking that is already cancelled, refunded, expired or completed. A 24-hour notice period requires at least 24 hours until the booking starts.
+
+### Letting customers request a reschedule
+
+Enable Allow Customer Rescheduling under Global Settings → Bookings and set Rescheduling Window Duration and Rescheduling Window Unit.
+
+1. In My account → My Bookings, the customer finds an eligible reservation and clicks Reschedule.
+2. The customer chooses a new date or time, reviews any price difference and clicks Submit reschedule request.
+3. The customer can see Pending review until staff approve or reject the request in the [booking editor](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#answering-a-reschedule-request).
+4. After review, the customer sees Approved or Rejected. An approved request can show an additional balance and a Pay Balance button when the order is eligible.
+
+Use Block Reschedule on the booking row or Lock Rescheduling in the editor when staff need to manage changes for a particular booking.
+
+#### Paying a remaining balance
+
+Select Pay Balance to open checkout for the amount still due on the original WooCommerce order. A balance can also arise after a schedule change.
+
+If the button is missing, check the linked order.
+
+- The order must have a remaining balance and a status of Partially Paid, Processing or Completed. An On hold deposit is still awaiting payment.
+- When all linked bookings are cancelled, refunded or expired, the balance action is unavailable.
+
+For a rental, the booking can also show a security deposit as held or refunded. This is separate from the unpaid balance.
+
+### Being told when a customer acts
+
+In Global Settings → Bookings, Notify Admin On Customer Action emails the store administrator when a customer cancels or requests a new date. This option is enabled by default.
+
+### Errors a customer might see
+
+| Message | Cause |
+| Please login to see bookings. | Not signed in |
+| Invalid booking selected. | The booking no longer exists |
+| Security check failed. Please try again. | The page was left open too long — reload it |
+| You cannot access this booking calendar file. | The booking belongs to someone else |
+| Booking dates are not available for ICS export. | The booking has no usable dates |
+| Cancellation window has passed for this booking. | Too close to the start time |
+| This booking cannot be cancelled anymore. | Already cancelled, refunded, expired or completed |
+| Customer cancellation is disabled. | You have not enabled it |
+
+### A recommended configuration
+
+For a service that needs a day’s notice, enable cancellation and rescheduling. Set each duration to 24 and each unit to Hours. Turn on Notify Admin On Customer Action. If you review refunds manually, leave Auto-Cancel Woo Order On Customer Cancel disabled and enable Add Refund Reminder Note On Customer Cancel.
+
+### Next step
+
+- [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html) — turn cancellation and rescheduling on.
+- [Managing Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) — approve or reject the requests that arrive.
+
+## Shortcodes and Blocks
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html
+
+Use these five shortcodes and four WordPress blocks to add a booking form, product list or availability search to a page. To try a shortcode, add a Shortcode block, paste the example into it and preview the page.
+
+### The shortcodes
+
+| Shortcode | Block | What it renders |
+| [wcbrs_booking_form product_id="123"] | Booking Form | A complete booking form for one bookable product |
+| [wcbrs_bookable_products] | Bookable Products | A list of your bookable products |
+| [wcbrs_available_bookings] | Available Bookings | Products available between the supplied from and to times |
+| [wcbrs_booking_search] | Booking Search Form | A Search / From / To form with a Find bookings button |
+| [wcbrs_booking_search_results] | — | The results of the search above |
+
+You can also add a search shortcode to a text widget in a sidebar or footer that supports shortcodes.
+
+### The booking form
+
+To add a single room or service to a landing page, find the product’s number in Booking Products → Booking Settings. For example, if the header shows #1452, use the following shortcode.
+
+[wcbrs_booking_form product_id="1452"]
+
+Replace 1452 with your product ID. The form shows the date or time fields for the booking type, any guest or resource choices you enabled, and a Book now button.
+
+On the product’s own page, the form can use the current product if you omit product_id. If no form appears, check the ID and confirm that the product is bookable.
+
+### Listing bookable products
+
+[wcbrs_bookable_products]
+
+Lists your bookable products. Use it to build a simple directory page.
+
+### Showing what is free
+
+Include both from and to to check availability for a specific period. Replace the example dates and times with the period you want to check.
+
+[wcbrs_available_bookings from="2027-05-10 09:00" to="2027-05-10 11:00"]
+
+The list hides unavailable products. If nothing matches, it displays “No matching bookable products found.” Without both times, the shortcode lists products without checking that period. To let visitors pick their own dates, use the search form below.
+
+### The search form and its results
+
+[wcbrs_booking_search]
+
+Customers can enter a keyword in Search. To check a particular period, enter both From and To, then select Find bookings. The standard results show matching available products.
+
+Choose where results appear under Global Settings → General → Search results mode.
+
+| Mode | Behaviour |
+| Inline | Results appear directly below the form |
+| Modal | Results open in an overlay |
+| Redirect | The customer is sent to a page you nominate |
+
+For Redirect, build a results page first:
+
+1. Create a page, for example Booking results.
+2. Put [wcbrs_booking_search_results] on it and publish.
+3. Note its page ID.
+4. Enter that ID in Redirect results page ID and set Search results mode to Redirect.
+
+Test one product’s date window in its Search Builder tab. See [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html).
+
+### Using the blocks
+
+Open the WordPress block editor and click +. Search for Booking Form, Bookable Products, Available Bookings or Booking Search Form. Preview the published layout to see the form or list.
+
+To choose a specific product on a landing page, use the [booking form shortcode](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html#the-booking-form). The plugin’s Booking Form block has no product picker in its sidebar.
+
+### Page builders
+
+Under Global Settings → General, Elementor/page builder enables shortcode processing in text widgets. Preview the page in your theme to confirm the form is visible.
+
+### Worked examples
+
+A dedicated landing page for one hotel room
+
+[wcbrs_booking_form product_id="1452"]
+
+A "check availability" box in the sidebar
+
+Add a text widget containing [wcbrs_booking_search], and set Search results mode to Modal so the results open over the current page.
+
+A search page with its own results page
+
+- Find a room page: [wcbrs_booking_search]
+- Booking results page: [wcbrs_booking_search_results]
+- Search results mode: Redirect, pointing at the results page ID
+
+### Checking your work
+
+1. Publish the page and open it as a visitor, not as an administrator.
+2. Confirm the form renders and the fields match the product's booking type.
+3. Run a search you know should return something, and one you know should not.
+4. Make a test booking through the standalone form and confirm it reaches your [Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html) list.
+
+### Next step
+
+- [Location and Search](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/location-and-search.html) — configure the search behaviour.
+- [The Customer Booking Experience](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/customer-booking.html) — what the form does once it is filled in.
+
+## Help Center
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/help-center.html
+
+Search by task, symptom or message to find the right guide.
+
+- [Install and activate the plugin — Check requirements, add a licence and open Booking Management System.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/installation.html)
+- [Create a bookable product — Choose a booking type and open the product’s booking settings.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/product-setup.html)
+- [Choose the right booking type — Compare dates, appointments, packages, rentals and event schedules.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#choosing-the-right-type)
+- [Understand automatic booking changes — Check what zero hours means for expiry, completion and cancellation.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs)
+- [Check remaining places — Find out why a completed booking can still reserve a future date.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#how-availability-is-decided)
+- [Find why a date or slot is unavailable — Check booking windows, closures, resources and capacity.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#the-calendar-shows-no-available-days-at-all)
+- [Check rental rates and times — Review pickup and return times, billing units and security deposits.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-types.html#rental-booking)
+- [Check a price adjustment — Confirm the rule is active and the selected dates and guests qualify.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#a-price-adjustment-is-not-applying)
+- [Price a time slot — Add a charge for bookings starting between specific times.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#slot-based-price-adjustments)
+- [Check how discounts affect deposits — Work out the amount due when several price rules apply.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#when-more-than-one-rule-applies)
+- [Collect a remaining balance — Check deposit eligibility and the Pay Balance action on the linked order.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#deposits-and-instalments)
+- [Find a missing Pay Balance button — Check the order status and the amount still due.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance)
+- [Change the booking schedule — Edit dates or slots and check whether a refund has locked the amount.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#editing-a-booking)
+- [Add a booking form to a page — Choose the right product ID for a booking form shortcode.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html#the-booking-form)
+- [Search for available products — Check a date range and choose where to display the results.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/shortcodes-and-blocks.html#the-search-form-and-its-results)
+- [Review a reschedule request — Check the requested dates and any price difference before approving or rejecting.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#answering-a-reschedule-request)
+- [Check customer cancellation and rescheduling — Review notice periods, booking status and booking-specific restrictions.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#there-is-no-cancel-or-reschedule-button)
+- [Investigate missing reminders — Check the booking status, reminder time and email delivery.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#automatic-reminders-are-not-being-sent)
+- [Preview a legacy migration — Run a dry run and check which booking records or products are eligible.](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html#woocommerce-bookings-migration)
+
+### Common questions
+
+| What you are seeing | Where to start |
+| Booking Management System is missing | [Check installation, activation and permissions](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#the-booking-management-system-menu-is-missing). |
+| There is no booking panel on the product | [Check the product type and booking settings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#there-is-no-booking-panel-on-the-product). |
+| A selected slot is no longer available | [Check the availability rules and existing bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#how-availability-is-decided). |
+| A guest sees the full amount at checkout | [Review who can pay a deposit](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#deposits-and-instalments). |
+| A booking marked completed still holds a date | [Check how the plugin counts available places](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/availability.html#how-availability-is-decided). |
+| A pending reservation was cancelled after its start | [Check the automatic cancellation delay](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs). |
+| The booking amount is locked | [Review the refund and schedule rules](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#editing-a-booking). |
+| A customer cannot reschedule | [Check the notice period and booking-level restrictions](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#letting-customers-request-a-reschedule). |
+| An order was placed but the booking is missing | [Check the linked order and booking records](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html#an-order-was-placed-but-no-booking-appears). |
+
+See the [FAQ](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html), [troubleshooting guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html) or [changelog](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html) for more detail.
+
+### Contact Webkul Support
+
+[Open a Webkul support ticket](https://webkul.com/ticket/) if the issue persists. Include the plugin, WooCommerce and WordPress versions, the affected product, booking or order number, the steps to reproduce the issue, and the exact message shown. For date or time issues, include your store timezone. Remove customer details and licence information from any screenshots or log excerpts you share.
+
+## Troubleshooting
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/troubleshooting.html
+
+Find the message or problem below, then check the suggested causes before changing your store settings.
+
+### The admin screen
+
+#### "You are not authorized. Kindly remove the custom script and add the license key."
+
+| | |
+| Cause | No valid licence key is saved |
+| How to check | Open Webkul WC Addons → License and look at the saved key |
+| Fix | Enter the purchase code from your Webkul or CodeCanyon account and save, then reload the Booking Management System screen |
+
+Until the key is there, the tabs do not render and none of the booking screens will load.
+
+#### "Booking Reservation could not be activate. It requires WooCommerce plugin in order to work."
+
+| | |
+| Cause | WooCommerce is missing or inactive |
+| How to check | Plugins → Installed Plugins — is WooCommerce active? |
+| Fix | Activate WooCommerce, then deactivate and reactivate this plugin so it sets itself up properly |
+
+#### The Booking Management System menu is missing
+
+| | |
+| Cause | Your user does not have the Manage WooCommerce capability |
+| How to check | Users — what role is your account? |
+| Fix | Use an administrator or shop manager account |
+
+#### "Select Product First"
+
+| | |
+| Cause | You opened a product-specific tab without choosing a product |
+| Fix | Click Open Global Settings or Change Product and pick a bookable product |
+
+### The product page
+
+#### There is no booking panel on the product
+
+| | |
+| Cause | The product is not marked bookable |
+| How to check | In Products, edit the product and check the Product data type selector. |
+| Fix | Select Bookable product, choose a Booking Type on the Booking tab, and update the product |
+
+#### The calendar shows no available days at all
+
+Work through these in order:
+
+1. Is the product's booking window open? Check Max Advance Booking (days) on the product’s Booking Products tab, and Booking window in days under Global Settings → General.
+2. Is a rule closing everything? Open the Availability tab and read the What it does column on each rule. A weekday rule with the wrong numbers, or a Close entire month(s) rule, will empty the calendar. Weekdays are 0 Sunday to 6 Saturday.
+3. Is the cutoff too long? A large Cutoff Before Start (hours) pushes the first bookable day into the future.
+4. Are all the resources busy or closed? Check the resource schedules on the Resources tab.
+5. Is there enough capacity? Pending, confirmed, processing and completed bookings use capacity for overlapping dates. Check the [Booking Dashboard](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/booking-dashboard.html) calendar and compare the remaining places or units with the quantity requested.
+
+Tips
+
+Use Search Builder → Search Availability with a specific From and To. It answers for one window at a time and is far quicker than reloading the storefront.
+
+#### Some days are greyed out that should be open
+
+The most common cause is a weekday rule with the wrong numbers. 1,2,3,4,5 is Monday to Friday — Saturday is 6, and Sunday is 0, not 7. Add 6 if you open on Saturdays.
+
+Next most common: a Block specific dates (holidays) rule with a date that is no longer relevant, or a closure window whose end date has been mistyped.
+
+#### "Please provide valid booking dates."
+
+| Cause | Fix |
+| No dates were chosen | Pick dates on the calendar before clicking Book now |
+| The page was open for a long time and its security token expired | Reload the page and re-select |
+| A required field for that booking type is empty (a start time, a duration) | Fill every field in the panel |
+
+#### "This product allows up to N people per booking."
+
+The guest count is above the product's maximum. Either lower it, or raise Maximum people per booking on the [Persons](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/persons.html) tab.
+
+Remember that when person types are in use, the total across all types is the guest count — three adults and two children is five people, not two.
+
+#### "Selected booking slot is not available."
+
+| Cause | How to check |
+| Somebody booked it first | Enter the product name in Search Bookings and compare the dates and remaining capacity |
+| An availability rule blocks it | Read the rules on the Availability tab |
+| The chosen resource is taken or off-duty | Try Best available instead, and check that resource's schedule |
+| The product is Private booking and one booking already covers the window | Switch to Shared capacity if several bookings should be allowed |
+
+#### The price is zero, or a percentage rule does nothing
+
+Check the current product price in Product data → General, including any active sale. For rentals, also check the selected hourly or daily rate. Confirm the discount conditions match the dates or group size. A percentage discount needs a positive price to reduce.
+
+#### The price does not update as the customer chooses
+
+Choose a complete, available date or time and review Estimated price. Confirm the applicable rule is Active and its dates or guest count match. If the rule is global, check Use Global Price Adjustments in the product’s Pricing tab.
+
+#### A price adjustment is not applying
+
+| Check | Where |
+| Is the rule Active? | The Status column on the Pricing tab |
+| Do its months / dates / weekdays match? | The What it does summary |
+| Do several rules apply? | Lower priority numbers run first. Review the [deposit and discount examples](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#when-more-than-one-rule-applies) |
+| Is it on the right tab? | Check Availability for timed slot adjustments, Resources for a resource and Persons for guest types |
+
+### Cart, checkout and orders
+
+#### The customer is taken straight to checkout instead of the cart
+
+After Book now, the storefront can send the customer directly to checkout. Check the booking line on the checkout page and review your WooCommerce checkout and redirect settings if you want a different flow.
+
+#### The cart line does not show the booking details
+
+The details are attached when the booking is added. If they are missing, the product was probably added to the cart some other way — through a "quick add" button, an old bookmarked add-to-cart link, or a plugin that bypasses the booking form. Empty the cart and book again from the product page.
+
+#### The booking total and the order total do not match
+
+At deposit checkout, the amount due today can be smaller than the full booking price. Check the paid amount and the remaining balance on the linked order. Taxes and discounts can also affect WooCommerce totals.
+
+#### A booking shows "Booking/Order mismatch"
+
+Open the booking and its linked WooCommerce order. Review payments, refunds and the booking history before changing a status. The order tracks the sale and the booking tracks the reservation, so their labels can differ. If the records disagree, confirm what happened before saving a correction.
+
+#### The amount is locked when editing a booking
+
+If the booking item already has a recorded refund, you can change the schedule but cannot recalculate the amount. Check the refund on the linked order. Otherwise, review [Update Total Amount with Schedule](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/bookings.html#editing-a-booking).
+
+#### An order was placed but no booking appears
+
+| Check | |
+| Was the product actually bookable when the order was placed? | Bookings are only created for bookable products |
+| Is the booking there but filtered out? | Open the All view and clear Search Bookings |
+| Did the order fail before completing? | Bookings are created as the order is processed |
+
+### Customer account
+
+#### There is no Cancel or Reschedule button
+
+Both are off by default. Enable them under Global Settings → Bookings — see [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html).
+
+If an action is missing, check how much time remains before the start. Cancelled, refunded, expired and completed bookings do not offer either action. For a missing Reschedule button, also check Lock Rescheduling in the booking editor.
+
+#### The Pay Balance button is missing
+
+Check that the linked order still has an unpaid balance and can accept payment. An on-hold order may still be waiting for the deposit. See [Paying a remaining balance](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance).
+
+#### "Cancellation window has passed for this booking."
+
+The booking starts sooner than your Cancellation Window Duration allows. Shorten the window if it is too strict, or cancel the booking yourself from the admin.
+
+#### "Security check failed. Please try again."
+
+Reload My account → My Bookings and try again. If necessary, sign back in.
+
+#### The My Bookings page is empty for a customer who has definitely booked
+
+| Cause | Fix |
+| They booked as a guest | Guest bookings are not tied to an account; find them by order instead |
+| They are signed in to a different account | Check the email on the order |
+| The order has no customer account attached | Review the order and its customer details in WooCommerce |
+
+### Reminders and email
+
+#### Automatic reminders are not being sent
+
+| Check | |
+| Is the booking confirmed or processing? | The automatic job skips other statuses. For an after-end reminder, compare the reminder time with Auto-Complete After End (hours) |
+| Is Enable Reminder Jobs on? | Global Settings → Notification and Alerts → Reminders |
+| Is the specific reminder type enabled? | Same section — Before start, After start, and so on |
+| Is WP-Cron working? | Automatic reminders run hourly on WordPress's scheduler. Confirm the scheduler runs regularly, especially on stores with little traffic |
+| Does your site send email at all? | Trigger any WooCommerce email as a test |
+
+Check the [reminder timing](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/notifications.html#reminders) and your store’s email delivery logs for the booking.
+
+#### A reminder has no recipient
+
+Check the customer and contact information on the linked WooCommerce order.
+
+#### There is no booking confirmation email
+
+Check order email settings in WooCommerce → Settings → Emails, then confirm the order has booking details. Review Enable Booking Emails under Global Settings → Notification and Alerts → Booking Emails.
+
+#### SMS is not going out
+
+Check Enable Twilio SMS Hook, the account SID, auth token, sender ID and template in Notification and Alerts → Messaging. Confirm the linked order has a reachable phone number.
+
+### Automation
+
+#### Pending bookings never expire / bookings never auto-complete
+
+| Check | |
+| Auto-Expire Pending | 0 disables expiry. Other values count hours from creation. An order on hold is skipped during expiry checks |
+| Auto-Complete After End | 0 allows the next hourly check after the end to complete a confirmed or processing booking |
+| Auto-Cancel Pending After Start | 0 allows the next hourly check after the start to cancel a booking that is still pending |
+| Is WP-Cron running? | WordPress runs the three status checks and the reminder check hourly. A delayed job delays the change |
+
+Review [the automatic jobs](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs) before adjusting the timers.
+
+### Calendar and migration
+
+#### A customer cannot download calendar dates
+
+Confirm the customer is signed in and the reservation has valid booking dates. Use the booking’s iCal / .ics link in My Bookings.
+
+#### A migrated product is missing from Booking Products
+
+Open Logs and Tools → Migration, select the type for your previous Webkul version and check the results in Dry Run. Verify the product type and booking settings before and after applying changes.
+
+### Still stuck?
+
+Collect this before you raise a ticket:
+
+- WordPress, WooCommerce, PHP and plugin versions (Tools → Site Health → Info)
+- The exact message you see, word for word
+- The booking or order number involved
+- A screenshot of the settings page concerned — with your licence key and any Twilio credentials cropped out
+
+Then raise a ticket at [webkul.com/ticket](https://webkul.com/ticket/).
+
+### Next step
+
+- [FAQ](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html) — shorter answers to common questions.
+
+## Frequently Asked Questions
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/faq.html
+
+### Getting started
+
+Do I need WooCommerce? Yes — WooCommerce 9.0 or newer, installed and active. The plugin will not run without it.
+
+Do I need a licence key? Yes. Without one the Booking Management System screen shows an authorisation error and nothing can be configured. Add the key under Webkul WC Addons → License.
+
+Where is everything? Open Webkul WC Addons → Booking Management System to manage reservations. Choose Bookable product under Product data in the WooCommerce editor. Customers can find their bookings under My account → My Bookings.
+
+Does it work with HPOS and the block checkout? Yes. The plugin declares compatibility with High-Performance Order Storage and with the Cart and Checkout blocks. It is also WPML and multisite compatible.
+
+Can I try it without publishing anything? Create the product as a draft in WooCommerce. Publish after configuring and previewing its booking settings.
+
+### Products and booking types
+
+Can I make an existing product bookable? Yes. Edit it in WooCommerce and choose Bookable product in Product data. Save, then open the product’s Booking Settings from the Booking Products tab.
+
+Can different products use different booking types? Yes — every product carries its own booking type and its own rules. A hotel room, a consultation and a van hire can all live in the same catalogue.
+
+What is the difference between Appointment and Fixed Time Slots? Version 5.0.0 groups these under Appointment / Fixed Time Slot in the Booking Type dropdown. Set the duration, available times and capacity for your service.
+
+Can I change a product's booking type after it has bookings? Yes. Existing bookings keep their original dates and times. Check that the product’s availability and pricing rules still apply to the new type.
+
+What happens to my old 3.x bookable products? Use Logs and Tools → Migration and select Legacy v3 Data Migration. Review the dry run and check the migrated booking types and schedules.
+
+Why does my product page say "Book now" instead of "Add to cart"? Change Booking Button Label under Product data → Booking in the WooCommerce product editor.
+
+### Availability
+
+How do I say I am closed on Sundays? Add an availability rule of type Only allow selected weekdays with 1,2,3,4,5,6. Weekdays run 0 Sunday to 6 Saturday.
+
+How do I close for public holidays? Add Block specific dates (holidays) with a comma-separated list of YYYY-MM-DD dates, then preview the calendar to confirm those dates are blocked.
+
+How do I stop bookings being made at the last minute? Set the product’s cutoff field for booking-specific notice, or use Buffer before booking in minutes under Global Settings → General for the store-wide lead time.
+
+How far ahead can customers book? Check the product’s advance window where its booking type exposes one, and Booking window in days under Global Settings → General.
+
+Can I limit how many bookings I take a day? Yes. Add Limit bookings per period, choose Per day, and enter the Limit. Timed products can also limit bookings per start hour or booked time window.
+
+Do cancelled bookings free up their slot? Yes. Cancelled, expired and refunded bookings release their reserved capacity. Pending, confirmed, processing and completed bookings still use capacity for dates they cover. Marking a future reservation completed early keeps those places reserved.
+
+Why can customers still book a time someone else has reserved? If you use shared capacity or have multiple resource units, more than one booking can fit. For example, a tour with 20 places still has 17 places after three guests book.
+
+### Pricing
+
+Where does the base price come from? Start with the current WooCommerce price, including an active sale price where applicable. A rental can have its own hourly or daily rate. The [pricing guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#how-a-booking-price-is-built) explains how the plugin adds guest charges, services and fees.
+
+Can I charge more in peak season? Yes — a Multiply the price adjustment with the peak months listed.
+
+Can I take a deposit instead of the full amount? Yes — a Take a deposit percent or Take a fixed deposit adjustment. The customer pays the deposit at checkout when eligible and the balance is recorded on the order. Guest checkout requires full payment.
+
+Is the balance charged automatically? No. Customers use [Pay Balance](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/my-bookings.html#paying-a-remaining-balance) from their account for eligible orders. Configure balance reminders under Notification and Alerts → Payments.
+
+Which rule wins when two apply? Lower Priority numbers run first. Several adjustments can apply. For deposits, the last matching deposit rule applies unless an older partial-payment rule takes precedence. See [pricing examples](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/pricing.html#when-more-than-one-rule-applies).
+
+Do coupons work on bookings? Yes, subject to three settings under Global Settings → Products → Global Pricing: whether coupons apply, whether they stack, and the maximum percentage one may take off a booking line.
+
+Why is my percentage discount doing nothing? Check the current price, the dates, the group size and whether the rule is active. A percentage discount on a zero price gives no reduction.
+
+### Resources, guests and extras
+
+What is a resource? The actual limited thing behind the booking — a room, a therapist, a van, a camera. Add one per distinguishable item so two bookings cannot land on the same one.
+
+Do I have to use resources? No. If the product is the thing being booked — one meeting room, one boat — you do not need them.
+
+How do I sell twenty seats on the same tour? For Event Booking, set Attendees Per Slot to 20. For another timed product using shared capacity, set Booking capacity style to Shared capacity and Total capacity at the same time to 20.
+
+Can Adults and Children be priced differently? Yes — create person types on the Persons tab, each with its own price, minimum and maximum.
+
+What is the difference between a Service and an Extra? A Service can use a checkbox, a quantity or the booking duration. Required and hidden services are included automatically. An Extra can be optional or required. A Fee applies when its condition is met.
+
+Can a fee apply only in certain circumstances? Yes — extras support conditions: minimum amount, minimum persons, minimum nights, specific dates, specific months and specific weekdays.
+
+### Customers
+
+Can customers cancel their own bookings? Yes. Enable Allow Customer Cancellation in Global Settings → Bookings and set the notice period. Eligible customers can then select Cancel without waiting for approval.
+
+Can customers reschedule? Enable Allow Customer Rescheduling in Global Settings → Bookings. Customers with eligible bookings click Reschedule and submit their preferred date or slot. Review the request in the booking editor.
+
+Do guests get a My Bookings page? No. It is for logged-in customers. A guest's booking is tied to their order instead.
+
+Why does the booking status differ from the order status? They are separate on purpose. An order can be paid while the booking is still awaiting your confirmation. Both are shown side by side in the admin and in My account.
+
+### Emails and reminders
+
+Where do I configure booking reminders? Open Global Settings → Notification and Alerts → Reminders. Enable reminder jobs, select the reminder type, and set its lead time. Verify that WordPress scheduled jobs and mail delivery are working.
+
+Why did the after-end reminder never arrive? The hourly job only checks confirmed and processing bookings. Check whether [automatic completion](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/global-settings.html#the-automatic-jobs) ran before the reminder was due.
+
+Can I send SMS? Configure the Twilio fields under Notification and Alerts → Messaging, save, then verify delivery with a test recipient.
+
+### Managing bookings
+
+Can I change several bookings at once? Select the rows, choose a status action under Bulk actions, and click Apply.
+
+Does entering zero stop all automatic status changes? No. Zero turns off Auto-Expire Pending. For Auto-Complete After End and Auto-Cancel Pending After Start, zero means no delay before the next scheduled check.
+
+Can I change the price when I edit a booking? Select Update Total Amount with Schedule to recalculate the price. If a refund has already been recorded for that booking item, you can change the schedule but its amount stays locked.
+
+How do I review a deposit and remaining balance? Open the booking and check Payment Breakdown under Financials & WooCommerce Order. Follow the linked order to review payment and taxes. Eligible customers can use Pay Balance for the original order.
+
+### Calendars and integrations
+
+Can customers add dates to their calendars? Customers can use Google or iCal / .ics in My Bookings.
+
+### Maintenance
+
+Can I move my configuration to another store? Use Export Global Settings and Import Global Settings under Global Settings → General.
+
+How do I upgrade earlier Webkul booking data? Use Logs and Tools → Migration, select the type for your previous version, and verify the counts with Dry Run before applying changes.
+
+### Support
+
+Where do I get help? Raise a ticket at [webkul.com/ticket](https://webkul.com/ticket/). Include your WordPress, WooCommerce, PHP and plugin versions, the exact message you see, the booking or order number, and a screenshot with your licence key and any credentials cropped out.
+
+## Changelog & Version History
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html
+
+See what changed in each release. If you are upgrading from v3 or v4, review the [migration guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/logs-and-tools.html#woocommerce-bookings-migration) before applying changes to your store.
+
+### [v5.0.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v5-0-0)
+
+Latest Release
+
+2026-12-23
+
+- Added — Dedicated Rental Booking with hourly, daily, weekly, monthly and fixed-duration rates, custom date and time ranges and scheduled slots.
+- Added — An Hour + Day option that lets customers choose hourly or daily billing for the same rental.
+- Added — Rental quantities, buffer times and refundable security deposits with refund tracking.
+- Added — Event Booking schedules with one fixed slot for the whole event or multiple slots per date, a slot selector and attendee limits.
+- Added — Weekly schedules and a multi-day slot picker for One Booking for Many Days.
+- Added — Hourly or flat per-date pricing for Multiple Dates + Fixed Time.
+- Added — Partially Paid order status and a Pay Balance action in My Account for payments on the original WooCommerce order.
+- Added — A setting to require full payment within a specified number of days before a booking starts.
+- Added — WordPress list tables for Bookings and Booking Products with search, filters, pagination and bulk actions.
+- Added — Shortcuts in Booking Products to edit, trash and restore products.
+- Added — An Edit Booking screen for changing schedules, individual dates, guest counts and booking status, with payment details and activity history.
+- Added — Optional price recalculation for schedule changes that updates the linked order, taxes and outstanding balance while preserving payments already received.
+- Added — A Lock Rescheduling option to prevent customer reschedule requests for individual bookings.
+- Added — Migration tools with a dry run for legacy v3 booking data and eligible 4.0.0 products.
+- Added — Optional SMS notifications when WooCommerce creates or completes a booking order.
+- Added — Calendar download links in booking emails.
+- Improved — Combined date-time and duration settings and moved fixed-block bookings into Rental Booking.
+- Improved — Improved rescheduling in My Account with date and slot selection, availability checks and price adjustments.
+- Improved — Updated Global Settings → Products to manage shared availability and pricing rules. Compatible global availability rules can apply alongside product rules.
+- Improved — Improved resource selection, guest pricing, services, extras and slot capacity checks.
+- Improved — Admins can now delete multiple booking activity logs at once.
+- Improved — Updated the admin interface with rule dialogs, responsive tabs and loading indicators.
+- Improved — Guest bookings now require full payment at checkout. Signed-in customers can still use eligible deposit and partial payment options.
+- Improved — Improved the booking form and calendar layout on narrow product pages across WooCommerce themes.
+- Fixed — Tax and price calculations for booking items, guest types and additional services.
+- Fixed — Time zone differences between booking calendars, date pickers and WooCommerce orders.
+- Fixed — Incorrect deposit and remaining balance amounts at checkout.
+- Fixed — Closed weekdays could still show available slots outside previously saved hours.
+- Fixed — Group discounts could ignore guest counts when the product quantity was fixed at one.
+- Fixed — Automatic resource assignment could block bookings or leave the assigned resource off the WooCommerce order.
+- Fixed — Unavailable fixed schedules could prompt customers to choose dates they could not change.
+- Fixed — Rental slot validation, buffer times and duration calculations.
+- Fixed — Approving a lower-priced reschedule could mark the difference as refunded without recording a WooCommerce refund. Unpaid orders now reflect the reduced total.
+
+### [v4.0.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v4-0-0)
+
+2026-08-21
+
+- Added — Licence-key activation for booking settings and APIs.
+- Improved — Reorganized the WordPress booking administration screen into tabs.
+
+### [v3.2.1](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-2-1)
+
+- Added — Rental bookings and booking order emails with an ICS calendar attachment.
+- Fixed — Corrected mobile selection of the current date, multi-day slot display and management of multiple booking items when extending or cancelling the remainder.
+
+### [v3.2.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-2-0)
+
+2024-06-20
+
+- Added — Bookable orders support high-performance order storage. Customers can extend bookings or cancel the remainder, with configurable penalties.
+- Improved — New booking products default to the Bookable product type. The slot editor shows remaining stock.
+- Fixed — Fixed duplicate cart items, multi-day slot creation, invoice downloads and slot stock checks.
+
+### [v3.1.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-1-0)
+
+2023-08-10
+
+- Added — Added customer cancellation, rescheduling and PDF booking invoices, plus email notifications for schedule changes and cancellations.
+- Improved — Added booking-product shortcuts, individual deletions and WordPress date and time settings.
+- Fixed — Corrected booking slot edits and closing times. Required Google API and SMS template fields where applicable.
+
+### [v3.0.2](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-0-2)
+
+- Improved — Updated compatibility with WooCommerce.
+- Fixed — Maintenance fixes.
+
+### [v3.0.1](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-0-1)
+
+- Added — Added a module status setting, a store timezone option and SMS booking alerts.
+- Fixed — Corrected date formatting.
+
+### [v3.0.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v3-0-0)
+
+- Improved — Refreshed the admin and customer layouts, date picker and translation support.
+- Fixed — Corrected slot handling and WooCommerce compatibility issues.
+
+### [v2.1.3](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-1-3)
+
+- Improved — Updated WooCommerce compatibility.
+- Fixed — General bug fixes.
+
+### [v2.1.2](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-1-2)
+
+- Improved — Updated order metadata formatting and compatibility with Booking POS.
+- Fixed — Corrected admin fields.
+
+### [v2.1.1](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-1-1)
+
+- Improved — Used the WordPress time format for booking times.
+
+### [v2.1.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-1-0)
+
+- Added — Added translation support.
+
+### [v2.0.2](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-0-2)
+
+- Improved — Updated booking templates and automatically refreshed booking slots when a product changed.
+- Fixed — Corrected disabled dates and displayed slots in the configured timezone.
+
+### [v2.0.1](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-0-1)
+
+- Added — Added stock tracking per slot and let customers add several slots to the cart.
+- Improved — Improved responsive booking templates.
+
+### [v2.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v2-0)
+
+- Improved — Improved the booking template and slot management. Dates without availability become disabled.
+- Fixed — Corrected cart issues.
+
+### [v1.0.0](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/booking-and-reservation/changelog.html#v1-0-0)
+
+- Added — Initial release.
