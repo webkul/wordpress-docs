@@ -1,0 +1,10 @@
+{
+  "name": "Order Return and Exchange for WooCommerce POS",
+  "short_name": "POS Returns",
+  "description": "Order Return and Exchange for WooCommerce POS",
+  "lang": "en-US",
+  "start_url": "/order-return-and-exchange-for-woocommerce-pos/",
+  "scope": "/order-return-and-exchange-for-woocommerce-pos/",
+  "display": "standalone",
+  "icons": [{ "src": "pos.png", "sizes": "196x196", "type": "image/png" }]
+}

@@ -16,6 +16,9 @@
     <loc>https://wpdoc.webkul.com/sitemaps/happy-hours-discount-for-woocommerce.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://wpdoc.webkul.com/sitemaps/order-return-and-exchange-for-woocommerce-pos.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://wpdoc.webkul.com/sitemaps/pos-for-woocommerce.xml</loc>
   </sitemap>
   <sitemap>
@@ -59,6 +62,9 @@
   </sitemap>
   <sitemap>
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-pos-linkly-terminal-connector.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-pos-stripe-reader.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://wpdoc.webkul.com/sitemaps/woocommerce-power-bi-connector.xml</loc>

@@ -1,0 +1,10 @@
+{
+  "name": "WooCommerce POS Stripe Reader",
+  "short_name": "Stripe Reader",
+  "description": "WooCommerce POS Stripe Reader",
+  "lang": "en-US",
+  "start_url": "/woocommerce-pos-stripe-reader/",
+  "scope": "/woocommerce-pos-stripe-reader/",
+  "display": "standalone",
+  "icons": [{ "src": "pos.png", "sizes": "196x196", "type": "image/png" }]
+}
