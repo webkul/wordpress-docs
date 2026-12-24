@@ -1,0 +1,1 @@
+var e=`/order-return-and-exchange-for-woocommerce-pos/images/order-return-exchange/return-order.webp`;export{e as t};

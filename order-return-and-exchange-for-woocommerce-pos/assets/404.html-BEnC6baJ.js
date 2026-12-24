@@ -1,0 +1,1 @@
+import{n as e,r as t,s as n,t as r}from"./app-DRTKU2zq.js";var i=JSON.parse(`{"path":"/404.html","title":"","lang":"en-US","frontmatter":{"layout":"NotFound"},"filePathRelative":null}`),a=r({name:`404.html.vue`},[[`render`,function(r,i,a,o,s,c){return n(),t(`div`,null,[...i[0]||=[e(`p`,null,`404 Not Found`,-1)]])}]]);export{i as _pageData,a as default};

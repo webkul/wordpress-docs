@@ -45,6 +45,8 @@ const CATEGORY = {
     ],
     pos: [
         "pos-for-woocommerce",
+        "order-return-and-exchange-for-woocommerce-pos",
+        "woocommerce-pos-stripe-reader",
         "square-pos-docs",
         "pos-globalpay-terminal-payment",
         "tranzila-payment-for-woocommerce-pos",

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="410" viewBox="0 0 520 410">
+<title>POS checkout with a card and Stripe reader</title>
+<defs>
+  <linearGradient id="cotton" x1=".05" y1="0" x2=".91" y2=".85">
+    <stop stop-color="#fff" stop-opacity=".44"/>
+    <stop offset=".32" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#061336" stop-opacity=".24"/>
+  </linearGradient>
+  <g id="shirt" fill="currentColor">
+    <path id="shape" d="M33 5Q50 12 67 5L85 12Q88 13 90 17L101 43 83 51 77 40 78 94Q50 98 22 94L23 40 17 51 -1 43 10 17Q12 13 15 12Z"/>
+    <use href="#shape" fill="url(#cotton)"/>
+    <path d="M33 5Q50 11 67 5Q63 18 50 18T33 5Z" fill="#121934" opacity=".45"/>
+    <path d="M30 7C36 28 64 28 70 7M2 39l16 8m64 0 16-8M22 89q28 4 56 0" stroke="#fff" opacity=".42" stroke-width="1.8" fill="none"/>
+    <path d="M15 12Q23 20 23 40L30 82 33 63Q25 47 28 32ZM85 12Q77 20 77 40L69 85 68 72Q75 40 71 29Z" opacity=".13" fill="#0e1b40"/>
+    <path d="M55 77q5-12 12-16l-6 11zM28 24l5 19 5 4z" fill="#fff" opacity=".14"/>
+  </g>
+</defs>
+<defs>
+  <linearGradient id="edge" x2=".16" y2="1">
+    <stop stop-color="#969fac"/>
+    <stop offset=".12" stop-color="#333e4c"/>
+    <stop offset=".74" stop-color="#131926"/>
+    <stop offset=".93" stop-color="#48586f"/>
+    <stop offset="1" stop-color="#182437"/>
+  </linearGradient>
+  <linearGradient id="base" x2=".75" y2="1">
+    <stop stop-color="#8896a6"/>
+    <stop offset=".53" stop-color="#444e61"/>
+    <stop offset="1" stop-color="#172136"/>
+  </linearGradient>
+  <linearGradient id="front" x2=".74" y2="1">
+    <stop stop-color="#4a5569"/>
+    <stop offset=".21" stop-color="#1f2632"/>
+    <stop offset=".64" stop-color="#0e1522"/>
+    <stop offset="1" stop-color="#2f3747"/>
+  </linearGradient>
+  <linearGradient id="stand" x2="0" y2="1">
+    <stop stop-color="#141b25"/>
+    <stop offset=".5" stop-color="#293040"/>
+    <stop offset="1" stop-color="#505d71"/>
+  </linearGradient>
+  <linearGradient id="blue" x1=".2" y1="0" x2=".8" y2="1">
+    <stop stop-color="#4e9bff"/>
+    <stop offset=".55" stop-color="#1465ff"/>
+    <stop offset="1" stop-color="#1242d2"/>
+  </linearGradient>
+  <filter id="shadow" x="-45%" y="-90%" width="190%" height="280%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="8"/>
+  </filter>
+  <filter id="lift" x="-30%" y="-45%" width="180%" height="210%" color-interpolation-filters="sRGB">
+    <feDropShadow dx="1" dy="5" stdDeviation="4" flood-color="#0f2249" flood-opacity=".19"/>
+  </filter>
+</defs>
+<ellipse cx="245" cy="361" rx="211" ry="14" fill="#36538a" opacity=".22" filter="url(#shadow)"/>
+<ellipse cx="202" cy="356" rx="129" ry="8" fill="#0f1b37" opacity=".45" filter="url(#shadow)"/>
+<path fill="url(#edge)" d="M71 338v9q0 7 13 9l133 10q12 1 25-2l87-20q9-2 9-9v-9z"/>
+<path fill="url(#base)" stroke="#646f7e" d="M85 332l85-16q9-2 21-1l136 7q22 2 3 9l-92 24q-11 3-25 1L83 345q-23-4 2-13Z"/>
+<path fill="#070e1c" opacity=".64" filter="url(#shadow)" d="M126 331l47-12 116 6-52 19z"/>
+<path fill="url(#stand)" d="M162 264h92l-9 56q-1 14 19 17l-105-4q-19-1-10-20Z"/>
+<path fill="#1a2433" d="M254 264h15l-11 53q-2 14 20 15l-14 5q-24-1-19-21Z"/>
+<g transform="translate(62 79) rotate(-3) skewX(-10)">
+  <rect x="6" y="5" width="352" height="221" rx="23" fill="url(#edge)"/>
+  <rect width="352" height="221" rx="23" fill="url(#front)" stroke="#6c7687" stroke-width="1.4"/>
+  <rect x="3" y="3" width="346" height="215" rx="20" fill="none" stroke="#070e1a" opacity=".54"/>
+  <circle cx="176" cy="8" r="2.4" fill="#090e1c"/>
+  <circle cx="176" cy="7.5" r="1.2" fill="#526581"/>
+  <rect x="16" y="16" width="320" height="189" rx="8" fill="#fff"/>
+  <path fill="#1c355a" d="M24 16h23v189H24a8 8 0 0 1-8-8V24a8 8 0 0 1 8-8z"/>
+  <g stroke="#cfdeff" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" fill="none">
+    <path d="M26 31h11m-11 4h11m-11 4h11"/>
+    <path d="M26 70v-7l5.5-5 5.5 5v7h-4v-4h-3v4z"/>
+    <path d="M26 86h11v10H26zm2 0q0-7 3.5-7t3.5 7"/>
+    <path d="M26 110h11v12H26zm3 4h5m-5 4h3"/>
+    <circle cx="31.5" cy="141" r="3"/>
+    <path d="M26 151q5-8 11 0M26 191v-6m5 6v-12m5 12v-9"/>
+  </g>
+  <text x="63" y="45" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1d3257">Checkout</text>
+  <path stroke="#dfebfc" stroke-width="2" d="M64 57H316M64 116H316"/>
+  <rect fill="#f1f5ff" x="63" y="67" width="56" height="42" rx="7"/>
+  <g transform="translate(65 68) scale(.5)" filter="url(#lift)">
+    <path fill="url(#blue)" d="M14 58Q19 1 66 10Q95 15 96 59Z"/>
+    <path fill="#1649c5" d="M48 53C46 67 22 74 3 67Q-3 63 14 57Z"/>
+    <path fill="#2168ef" d="M65 10Q51 16 48 53L94 59Q98 11 65 10Z"/>
+    <path fill="none" stroke="#4e91ff" stroke-width="2" d="M65 10Q46 19 48 54"/>
+    <ellipse cx="65" cy="10" rx="6" ry="3" fill="#234fe1"/>
+  </g>
+  <rect fill="#f1f5ff" x="63" y="125" width="56" height="42" rx="7"/>
+  <use href="#shirt" transform="translate(72 127) scale(.38)" color="#ff7654" filter="url(#lift)"/>
+  <path d="M134 80h67m-67 59h53" stroke="#354c76" stroke-linecap="round" stroke-width="7"/>
+  <path d="M134 95h31m-31 58h31" stroke="#a3b5d6" stroke-linecap="round" stroke-width="5"/>
+  <rect x="64" y="177" width="252" height="16" rx="5" fill="url(#blue)"/>
+</g>
+<defs>
+  <linearGradient id="violet" x2=".8" y2=".9">
+    <stop stop-color="#aa97ff"/>
+    <stop offset=".45" stop-color="#7466fe"/>
+    <stop offset="1" stop-color="#4431c7"/>
+  </linearGradient>
+  <linearGradient id="gold" x2="1" y2="1">
+    <stop stop-color="#ffe085"/>
+    <stop offset=".5" stop-color="#fff5c7"/>
+    <stop offset="1" stop-color="#eeb74c"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".84" y2="1">
+    <stop stop-color="#526179"/>
+    <stop offset=".48" stop-color="#202531"/>
+    <stop offset="1" stop-color="#10131c"/>
+  </linearGradient>
+</defs>
+<ellipse cx="376" cy="368" rx="104" ry="12" filter="url(#shadow)" fill="#111a33" opacity=".56"/>
+<g transform="translate(274 59) rotate(-13)" filter="url(#lift)">
+  <rect y="3" width="201" height="125" rx="15" fill="#32248e"/>
+  <rect width="201" height="125" rx="15" fill="url(#violet)" stroke="#b6aaff" stroke-width="1.6"/>
+  <path d="M91 0q-1 68 100 102L201 98V15q0-15-15-15Z" fill="#c7d0ff" opacity=".23"/>
+  <path d="M128 0q-6 40 73 62V15q0-15-15-15Z" fill="#ece8ff" opacity=".17"/>
+  <rect x="20" y="27" width="34" height="27" rx="5" fill="url(#gold)"/>
+  <path d="M20 35h8l4 3v8l-4 2h-8m34-13h-8l-4 3v8l4 2h8M32 27v11h10V27M32 54v-8h10v8" fill="none" stroke="#be9755"/>
+  <g fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round">
+    <path d="M161 26q4 5 0 10m5-14q7 9 0 18m6-22q10 13 0 26m6-30q13 17 0 34"/>
+  </g>
+</g>
+<g transform="translate(321 98) rotate(5) skewX(-4)">
+  <rect x="7" y="7" width="164" height="256" rx="25" fill="url(#edge)"/>
+  <rect width="164" height="256" rx="24" fill="url(#glass)" stroke="#778497" stroke-width="2"/>
+  <rect x="4" y="4" width="156" height="248" rx="21" fill="#0f131f"/>
+  <rect x="13" y="30" width="138" height="194" rx="11" fill="#f7faff"/>
+  <path d="M64 17h36" stroke-width="3" stroke="#354056" stroke-linecap="round"/>
+  <circle cx="49" cy="17" r="3" fill="#414658"/>
+  <circle cx="49" cy="17" r="1.8" fill="#142440"/>
+  <rect x="55" y="238" width="54" height="4" rx="2" fill="#444f61"/>
+  <text x="82" y="66" text-anchor="middle" fill="#635bff" font-size="24" font-family="Arial, sans-serif" font-weight="900" letter-spacing="-1.6">stripe</text>
+  <circle cx="82" cy="123" r="39" fill="#d5f7ef"/>
+  <circle cx="82" cy="123" r="29" fill="#04b585"/>
+  <path d="M69 123l9 9 18-19" fill="none" stroke="white" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="82" y="186" text-anchor="middle" fill="#132945" font-size="16" font-family="Arial, sans-serif" font-weight="700">Paid</text>
+</g>
+</svg>
