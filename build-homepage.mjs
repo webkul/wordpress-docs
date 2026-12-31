@@ -52,6 +52,7 @@ const CATEGORY = {
     ],
     pos: [
         "pos-for-woocommerce",
+        "woocommerce-booking-reservation-pos",
         "order-return-and-exchange-for-woocommerce-pos",
         "woocommerce-pos-stripe-reader",
         ...FREE_POS_PAYMENTS,
