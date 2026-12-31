@@ -1,0 +1,16 @@
+{
+  "name": "PAYARC Payment for WooCommerce POS",
+  "short_name": "PAYARC",
+  "description": "Connect PAYARC to Webkul WooCommerce POS with the free payment add-on. Set up readers, assign an outlet and take card or split payments.",
+  "lang": "en-US",
+  "start_url": "/payarc-payment-for-woocommerce-pos/",
+  "scope": "/payarc-payment-for-woocommerce-pos/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "pos.png",
+      "sizes": "196x196",
+      "type": "image/png"
+    }
+  ]
+}

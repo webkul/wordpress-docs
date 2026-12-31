@@ -1,0 +1,1 @@
+import{d as e,o,s,t}from"./app-BWmi5_1P.js";var i=JSON.parse(`{"path":"/404.html","title":"","lang":"en-US","frontmatter":{"layout":"NotFound"},"git":{},"filePathRelative":null}`),a=t({name:`404.html.vue`},[[`render`,function(t,i,a,r,n,c){return e(),s(`div`,null,[...i[0]||=[o(`p`,null,`404 Not Found`,-1)]])}]]);export{i as _pageData,a as default};

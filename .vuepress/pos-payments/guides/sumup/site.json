@@ -1,0 +1,53 @@
+{
+  "title": "SumUp Payment for WooCommerce POS",
+  "description": "Connect SumUp to Webkul WooCommerce POS with the free payment add-on. Set up readers, assign an outlet and take card or split payments.",
+  "brand": "SumUp",
+  "folder": "sumup-reader",
+  "tagline": "Pair a SumUp Solo with your WooCommerce POS register. Take a full card payment or send just the balance after cash, then check the receipt.",
+  "cards": [
+    [
+      "gateway",
+      "Sandbox Setup",
+      "Connect your test account to WooCommerce POS and check the SumUp settings before you accept a real payment."
+    ],
+    [
+      "readers",
+      "Pair a Solo",
+      "Find existing devices on your merchant account or pair a new Solo with a temporary code from its screen."
+    ],
+    [
+      "outlets",
+      "Outlet Payments",
+      "Choose the readers and payment options for each outlet so cashiers can send a sale to the right counter."
+    ],
+    [
+      "register",
+      "Cashier Setup",
+      "Open the drawer and check the SumUp reader in the POS header before sending a customer’s payment to the counter."
+    ],
+    [
+      "checkout",
+      "Cash and Card",
+      "Enter the cash first and send only the balance to the SumUp Solo. Check the total before the customer pays."
+    ],
+    [
+      "recovery",
+      "Payment Recovery",
+      "Find a pending order after a lost connection and verify the original transaction before asking a customer to pay again."
+    ]
+  ],
+  "highlights": [
+    [
+      "readers",
+      "Pair a Solo or refresh the readers already linked to your merchant account."
+    ],
+    [
+      "checkout",
+      "Collect a full card payment or split the total between cash and card."
+    ],
+    [
+      "recovery",
+      "Verify an interrupted payment from the original order."
+    ]
+  ]
+}

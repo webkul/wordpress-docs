@@ -504,6 +504,15 @@ body {
   text-transform: uppercase;
 }
 
+.card .free-addon {
+  margin-inline-start: 6px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  letter-spacing: 0.04em;
+}
+
 .card strong {
   font-size: 19px;
   font-weight: 700;

@@ -1,0 +1,1 @@
+import{c,o,r,s,t}from"./app-bjmZCCHH.js";var a=JSON.parse(`{"path":"/","title":"","lang":"en-US","frontmatter":{"home":true,"heroText":null,"tagline":null,"actions":[]},"git":{},"filePathRelative":"README.md"}`),i=t({name:`README.md`},[[`render`,function(t,a,i,n,e,l){let u=c(`PaymentHome`);return s(),r(`div`,null,[o(u)])}]]);export{a as _pageData,i as default};
