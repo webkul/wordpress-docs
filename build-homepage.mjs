@@ -66,6 +66,7 @@ const CATEGORY = {
         "woocommerce-quickbooks-connector",
         "woocommerce-salesforce-connector",
         "webkul-data-sync-for-odoo-and-woocommerce",
+        "webkul-data-sync-for-magento-and-woocommerce",
         "woocommerce-power-bi-connector",
         "woocommerce-icecat-connector",
         "woocommerce-aliexpress-dropship",
