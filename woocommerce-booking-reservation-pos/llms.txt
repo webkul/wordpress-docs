@@ -1,0 +1,59 @@
+# WooCommerce POS Booking Documentation
+
+> Webkul WooCommerce POS Booking v4.3.0. Set up booking products, sell at a register and manage reservations in the POS calendar.
+
+[Documentation home](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/) · [Full documentation](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/llms-full.txt)
+
+## Getting Started
+
+- [WooCommerce POS Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/)
+- [How to Take a Booking in WooCommerce POS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html)
+- [What You Can Book at the Counter](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/features.html)
+- [Installation and Activation](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html)
+
+## Store Administration
+
+- [Outlets and POS Settings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html)
+- [Booking Dashboard and Reservations](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html)
+- [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html)
+- [Notifications and Reminders](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html)
+
+## Bookable Products
+
+- [Create a Bookable Product](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html)
+- [Ten Booking Types](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html)
+- [Availability and Pricing Rules](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html)
+- [Resources, Guests and Extras](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html)
+
+## At the Register
+
+- [POS Home and Customers](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html)
+- [Day Passes, Separate Dates and Overnight Stays](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html)
+- [Appointments, Durations and Packages](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html)
+- [Rental Periods and Security Deposits](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html)
+- [Event Tickets and Multi-day Trips](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html)
+- [Checkout, Orders and Receipts](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html)
+- [POS Calendar, Rescheduling and Cancellation](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html)
+
+## Customer Account
+
+- [My Bookings and Customer Changes](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html)
+
+## Help and Support
+
+- [Help Center](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/help-center.html)
+- [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html)
+- [Frequently Asked Questions](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/faq.html)
+- [Changelog and Version History](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html)
+
+## Common tasks
+
+- [Create a bookable product](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#create-or-convert-a-product)
+- [Find bookable products in POS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html#find-a-booking-product)
+- [Set up appointment slots](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#appointments)
+- [Book a rental](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html)
+- [Reprint a receipt](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order)
+- [Reschedule a POS booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#reschedule-a-booking)
+- [Customer reschedule request](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#request-a-different-date)
+- [Set automatic reminders](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#reminders)
+- [What’s new in v4.3.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-3-0)

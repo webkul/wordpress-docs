@@ -43,6 +43,7 @@ The WooCommerce eBay Connector guide includes a [topic index](https://wpdoc.webk
 - [Webkul Data Sync for Odoo and WooCommerce](https://wpdoc.webkul.com/webkul-data-sync-for-odoo-and-woocommerce/)
 - [WooCommerce AliExpress Dropship](https://wpdoc.webkul.com/woocommerce-aliexpress-dropship/)
 - [WooCommerce Booking and Reservation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/)
+- [WooCommerce Booking Reservation POS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/)
 - [WooCommerce Canva Connector](https://wpdoc.webkul.com/woocommerce-canva-connector/)
 - [WooCommerce eBay Connector](https://wpdoc.webkul.com/woocommerce-ebay-connector/)
 - [eBay Motors Item Compatibility for WooCommerce](https://wpdoc.webkul.com/woocommerce-ebay-item-compatibility-doc/)

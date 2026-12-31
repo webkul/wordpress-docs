@@ -1,0 +1,1249 @@
+# WooCommerce POS Booking Documentation
+
+> Webkul WooCommerce POS Booking v4.3.0. Set up booking products, sell at a register and manage reservations in the POS calendar.
+
+## WooCommerce POS Booking
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/
+
+WordPress · Point of Sale · User Guide
+
+Use WooCommerce POS Booking to take reservations at the counter. Check a time, quote the total, collect payment and find the booking again when plans change.
+
+[Get Started](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html)
+
+[View Demo ↗](https://wpdemo.webkul.com/woocommerce-booking-pos/)
+
+[Buy Now ↗](https://store.webkul.com/woocommerce-booking-reservation-pos-system.html)
+
+### Explore WooCommerce POS Booking
+
+Choose a topic to see setup steps, examples and screenshots.
+
+[Your First Reservation — Follow a spa reservation from product setup to a printed receipt. See how the room, guest and optional services affect the total.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html)
+
+[Outlet Setup — Connect staff and bookable products to an outlet, check which items reach the register and review the order status setting.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html)
+
+[Ten Booking Types — Choose the right calendar for a single visit, a stay, a series of classes or a trip with a fixed itinerary.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html)
+
+[Store Policies — Set your advance window and notice periods in WordPress so staff know when they can change or cancel a reservation.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html)
+
+[Guests and Extras — Assign a room, set guest limits and offer services by quantity. See which charges the cashier can select and which apply automatically.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html)
+
+[Bookable Product Filters — Find a service on POS Home by name or booking type and check its location before you discuss dates with a customer.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html)
+
+[Appointments and Packages — Compare an appointment with a timed package. Check available starts and choose the right duration before adding the service to the cart.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html)
+
+[Equipment Rentals — Set a pickup time, compare hourly and daily hire, and explain the refundable security deposit before collecting the rental charge.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html)
+
+[Events and Trips — Check ticket capacity for a workshop or choose the start of a weekend trip that already has a scheduled return time.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html)
+
+[Payment and Receipts — Review dates, guest charges and tax with the customer, take payment, then retrieve the order when they need another receipt.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html)
+
+[POS Calendar — Find a reservation in the month, week, day or agenda view. Check the order number and availability before changing the date.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html)
+
+[Customer Self-Service — Help customers find a reservation in their account, save it to a personal calendar or request a different date.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html)
+
+### What's New in v4.3.0
+
+- [POS Home](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html) · Use Bookable and Booking Type to narrow the catalog. The location icon opens the address and a map.
+
+- [Live prices](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html) · Check how a room, guest type, service or extra changes the price before confirming a booking.
+
+- [Rental periods](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html) · Set weekly, monthly and fixed rental periods and include a refundable deposit.
+
+- [Calendar changes](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html) · Check the new slot before saving a rescheduled reservation.
+
+### Ready to take a booking at the counter?
+
+Check the required plugins and connect your first product to the register.
+
+[Installation Guide](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html)[Help Center](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/help-center.html)[Get Support](https://webkul.com/ticket/)
+
+### Helpful Links
+
+- [Read the illustrated POS booking walkthrough](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html)
+- [Identify a missing product or unavailable date](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html)
+- [Read the full changelog](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html)
+- [WooCommerce Booking and Reservation guide](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/)
+- [Point of Sale guide](https://wpdoc.webkul.com/pos-for-woocommerce/)
+
+## WooCommerce POS Booking
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/
+
+A customer at the counter wants a spa day for Wednesday. The cashier needs to know which room is free, what a premium visit costs and whether the price includes towels. WooCommerce POS Booking brings those choices into the register. The cashier can check availability, take payment and issue a receipt with the reservation details.
+
+Important
+
+Before installing WooCommerce POS Booking, install and activate both Webkul extensions on the same WooCommerce store.
+
+- [WooCommerce Point of Sale (POS)](https://store.webkul.com/woocommerce-point-of-sale.html) — version 6.0 or later
+- [WooCommerce Booking & Reservation](https://store.webkul.com/WooCommerce-Booking-Reservation.html) — version 5.0.0 or later
+
+### Where to start
+
+| Who you are | What to open | What you can do |
+| Store owner | [Installation](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html) and [outlets](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html) | Connect the booking catalog to a register and assign staff. |
+| Booking manager | [Booking Management System](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html) | Set policies, configure products and check a reservation against its order. |
+| Cashier | [POS Home](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html) | Find a service, select the customer and collect payment. |
+| Customer | [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html) | Review a reservation, save the date and see available actions. |
+
+This guide covers WooCommerce POS Booking 4.3.0 with Booking and Reservation 5.0.0 and Point of Sale 7.4.2. Screens use Indian rupees and example rates. Your store sets the currency, tax and available payment methods.
+
+[Follow the first sale from start to finish](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html) or [choose a booking type](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html).
+
+## How to Take a Booking in WooCommerce POS
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html
+
+A customer asks for a Garden Spa Day Pass on 13 January. They want a premium visit, a towel set and access to the lounge. Here is how the store manager prepares the pass and how the cashier takes the booking.
+
+Important
+
+Before installing WooCommerce POS Booking, install and activate both Webkul extensions on the same WooCommerce store.
+
+- [WooCommerce Point of Sale (POS)](https://store.webkul.com/woocommerce-point-of-sale.html) — version 6.0 or later
+- [WooCommerce Booking & Reservation](https://store.webkul.com/WooCommerce-Booking-Reservation.html) — version 5.0.0 or later
+
+### Set the store’s booking rules
+
+Use a connected register for this sale. After [installing the add-on](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html), [create or check the outlet and cashier account](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#assign-the-cashier). In WordPress, go to Webkul WC Addons → Booking Management System. Booking Dashboard shows reservations by status. Use Booking Products to set up the pass and Bookings to look up a customer’s visit after payment.
+
+Before the first sale, agree on three things with the staff at the counter.
+
+| What the cashier needs to know | Where to set it |
+| How far ahead can someone reserve a room? | In [Global Settings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html), set the booking window. Check the product’s [availability and pricing rules](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html) for exceptions. |
+| Who can move or cancel a visit, and how much notice is required? | Under [Global Settings → Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#bookings), check each customer action and its notice period. These settings also affect the POS calendar. |
+| Will the customer receive a reminder? | Open [Notification and Alerts](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html) and review the delivery method and reminder schedule. |
+
+If your previous guide shows WC Booking System → Configuration, see [where to find the current settings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/faq.html#where-did-the-old-configuration-options-go).
+
+### Prepare the pass in WordPress
+
+1. Select Booking Products and check whether the pass already exists. [Edit the existing product or create one](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html).
+2. For a new pass, choose Add New Product. Enter the name and a regular price of ₹100. Add a photo and select Bookable product. Choose Single Day Booking in the Booking tab and save.
+3. Open [Booking Settings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html). Give the product a room under Resources and add Premium under Persons. Use Services for the towel set and Extras / Fees for optional lounge access.
+4. Publish the pass and [enable it for the cashier’s outlet](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html). Check that it appears under Filters → Bookable on POS Home.
+
+### Find the pass at the register
+
+[Sign in and open the drawer](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html). On Home, the pass shows its starting price of ₹100. To narrow the list, choose Filters → Bookable or enter Garden in the product search.
+
+Open Customers, find the visitor and choose Change Customer. Check the name beside the cart, then return to Home and open the pass.
+
+### Check the date and quote the price
+
+Select 13 January. Wait for the availability check to finish. The form shows Available (1 left). Choose Room A, enter one Premium guest, select one fresh towel set and check Lounge access.
+
+| Selection | Charge |
+| Day pass | ₹100.00 |
+| One premium guest supplement | ₹50.00 |
+| Room A | ₹10.00 |
+| One towel set | ₹20.00 |
+| Lounge access | ₹30.00 |
+| Calculated Price | ₹210.00 |
+
+Read the choices back before selecting Confirm. The cart shows ₹37.80 in tax for this example. The customer pays ₹247.80.
+
+### Collect payment and issue a receipt
+
+Select Pay, choose Cash Payment, and enter the amount received. Check Tendered and Change. The customer gives exactly ₹247.80, so no change is due.
+
+Select Confirm Payment & Generate Invoice once, then Print Invoice. Check the visit date, room and services on the receipt. For an emailed copy, check the customer’s billing email and use Send order email when available. To print another copy later, use [Orders](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order).
+
+### Check the reservation after the sale
+
+Open Booking Management System → Bookings and find the reservation using the product, customer and date. Two visits for the same customer appear below. Use the one starting on 13 January. The receipt shows order #95 and WordPress lists the visit as booking #22.
+
+Open the reservation and [match the linked order](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html) to the receipt. In this example the order was Completed while the booking still needed confirmation. Set Booking Status to Confirmed when the room is ready to reserve and save.
+
+### When the customer needs a different date
+
+Open Calender in POS, choose the original date and select the reservation. Match the order number before choosing Reschedule. Check availability for the new date and confirm it with the customer.
+
+Check the [booking status](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html) even if a visit appears on the calendar. In this example the cancelled visit on 18 January is still visible. A signed-in customer can also [request a new date](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html) if the store allows it.
+
+Warning
+
+In this version, Cancel booking takes effect as soon as you select it. Confirm the customer’s intent and the order number first. Check the linked order separately for a refund.
+
+### Other bookings at the counter
+
+The [ten booking types](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html) use different date and time controls. For hotel stays and day passes, check [arrival, departure and chargeable days](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html). For consultations and studio sessions, compare [available slots, duration and packages](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html). Equipment hire has [pickup periods and security deposits](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html). For [events and trips](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html), check attendee limits or the scheduled return.
+
+Tips
+
+Try this process first with a test customer and a test payment. Check which options appear on your own receipt template and who is responsible for confirming reservations.
+
+## What You Can Book at the Counter
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/features.html
+
+Choose the register workflow by asking the customer what they already know about the visit.
+
+| Customer request | Use | What the cashier checks |
+| “Can I come on Wednesday?” | [Single Day](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html) | Available places, room and guests |
+| “I need a few separate visits.” | [Multiple Dates](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#separate-visits) | Number of dates and price per visit |
+| “Can we train from 8 to 10 on two mornings?” | [Multiple Dates + Fixed Time](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#the-same-hours-on-each-date) | The same hours on each date and the hourly or flat rate |
+| “We need the hall from Monday through Thursday.” | [Full-Day](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#consecutive-days) | The first and last days both count |
+| “We leave on Thursday morning.” | [Multiple Nights](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#overnight-stays) | The departure date ends the stay |
+| “What is your next appointment?” | [Fixed Time Slot](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html) | Open starts and turnaround time |
+| “Can we hire the studio for two hours?” | [Date-Time or Duration](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html#duration-in-hours) | Start time, duration or packages |
+| “Can I return it tomorrow?” | [Rental](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html) | Pickup, return, billing unit and security deposit |
+| “Are there seats for this session?” | [Event](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html) | Remaining tickets and attendee limits |
+| “When does the weekend trip finish?” | [One Booking for Many Days](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html#weekend-trips) | Valid departure and scheduled return |
+
+### Before and after payment
+
+- [Filter, search and pin products](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html#find-a-booking-product) on POS Home. Check the location badge before agreeing on a meeting point.
+- Add people, a resource and services where the product offers them. Check Calculated Price before Confirm.
+- Use [Orders](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html) for invoices and [Calender](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html) for schedule changes. Review refunds separately in the linked order.
+- Find [website and counter bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#website-and-counter-bookings) by visit date. Customers can [save the visit to a calendar](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#save-to-a-personal-calendar) or request a change.
+- Set [customer action windows](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#bookings), [email reminders](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#reminders) and [Twilio SMS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#sms-messaging) in WordPress.
+
+See the [4.3.0 release notes](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-3-0) for changes from older versions.
+
+## Installation and Activation
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html
+
+### Requirements
+
+Before installing WooCommerce POS Booking, install and activate WooCommerce and both Webkul extensions listed below on the same WordPress site.
+
+| Component | Minimum declared by POS Booking 4.3.0 |
+| WordPress | 6.5 |
+| PHP | 7.4 |
+| WooCommerce | 9.0 |
+| [Webkul WooCommerce Point of Sale](https://store.webkul.com/woocommerce-point-of-sale.html) | 6.0 |
+| [Webkul WooCommerce Booking and Reservation](https://store.webkul.com/WooCommerce-Booking-Reservation.html) | 5.0.0 |
+
+Check the requirements of the versions you install as well. For the register screens in this guide, use the POS 7.4 interface.
+
+### Store compatibility
+
+- Connection. Use a connected browser at the register. Booking needs current availability and prices from the store. If you lose the connection, check [Order History](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order) after reconnecting before attempting the payment again. The base POS offline order queue cannot reserve a time slot.
+- Order storage. POS Booking supports WooCommerce High-Performance Order Storage (HPOS). This guide was tested with HPOS enabled.
+
+### Install the add-on
+
+1. Activate WooCommerce, WooCommerce Point of Sale and WooCommerce Booking Reservation in Plugins → Installed Plugins.
+2. In Plugins → Add Plugin, choose Upload Plugin. Select the WooCommerce POS Booking ZIP from your purchase and click Install Now.
+
+1. Choose Activate Plugin. Return to Installed Plugins and check that all four rows show Deactivate. This means they are active.
+
+1. Complete any licence prompts for the base plugins using the License entries under Webkul WC Addons or Point of Sale. Keep purchase details private.
+2. Open Webkul WC Addons → Booking Management System and Point of Sale → Settings. The integration adds controls to these workflows. The cashier uses the store’s POS address.
+
+Important
+
+If WordPress reports that Booking and Reservation must be version 5.0.0 or later, update that plugin before using the register. Review [migration options](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#upgrading-an-older-booking-store) on a staging copy first.
+
+Continue with [outlet and register setup](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html). For the base systems, see the [Point of Sale manual](https://wpdoc.webkul.com/pos-for-woocommerce/) and the [Booking and Reservation manual](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/).
+
+## Outlets and POS Settings
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html
+
+An outlet determines which products staff can sell. The booking product determines the dates and places they can reserve. Check both when a service is missing.
+
+### Assign the cashier
+
+Open Point of Sale → Outlets. Check whether the location is already listed. If it is, edit the existing row and confirm the outlet is active.
+
+#### Create an outlet
+
+1. Select Add New. Enter the outlet name, address, city and postcode, then select the country.
+2. Set Select Status to Active. Select the invoice template and any additional payment methods for this register.
+3. Under Tones on pos end, keep the global setting or choose an outlet preference. Select Save Outlet and check the row in the outlet list.
+
+#### Add a POS user
+
+Open Point of Sale → Users → Add New. Enter the operator’s user name, first and last names, telephone and email. Set a password, choose the outlet under Select Outlet, set Status to Active and select Save User. A profile image is optional.
+
+For an existing operator, verify the outlet and status on the Users list. If the cashier signs in but cannot find a service, check the products assigned to that same outlet.
+
+### Enable the booking products
+
+1. [Create and publish a bookable product](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html).
+2. Return to Outlets, point to the outlet name and select Manage Outlet. Open Manage Products.
+3. Find the product and check POS Status. Select the rows you need, choose Enable under Bulk actions and click Apply. Enable All Products affects the entire outlet.
+
+1. In Point of Sale → Products, select an outlet and choose Filter. Verify the product name, image, price, stock and publication status. Barcode actions are available on this list.
+
+### General settings
+
+Go to Point of Sale → Settings → General. The login heading and footer options identify the store. Under POS Panel Configurations, check the following before the first shift.
+
+| Setting | What to check |
+| Inventory type and default product status | Use the stock model for the outlet and decide whether new items start enabled. |
+| Multi pricing, zero price, unit price and out of stock options | Review which products staff can see and what prices they can use. Booking availability still depends on dates and capacity. |
+| Opening Amount Drawer Status | Decide whether the cashier enters opening cash at the start of a shift. |
+| POS Invoice Option and Enable Mails at POS end | Decide whether to offer invoices and email from the register. Booking reminders have [separate controls](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html). |
+| Keyboard shortcuts, header logo, order status permission and audio | Choose the register controls staff need. |
+
+#### POS Default Order Status
+
+In Order & Stock Configurations, choose POS Default Order Status and select Save Configurations. This setting applies to POS orders. Choose a status that fits your payment and fulfilment process. Verify it on a test sale.
+
+The same section contains the low stock warning, roundoff amount, offline order sync, Load WooCommerce Orders and order prefix. Keep a connection available to check live booking capacity. Automatic order sync cannot guarantee that a proposed slot is still open.
+
+Also review cron and drawer closing options for the shift. The WhatsApp, barcode, web app and media sections concern the register as a whole. Keep the order number visible on the invoice so the cashier can find it again.
+
+### Customer and payment
+
+Customer holds the default customer details and address. Click Update Customer after changes. For account access and booking correspondence, choose the actual customer at the register before payment.
+
+Use Payment → Add New to add a payment method. Check its status and the outlet assignment. The [worked sale](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html) uses cash.
+
+### Invoice and printer
+
+- Under Invoice Printer, choose the default printer type and upload the invoice logo. The available sizes include A3, A4, A5, A6 and Epson TM-T88V thermal. Save and check a sample receipt.
+- Under Printing, enable the print service only if you use it. Enter the service details, save and refresh printers. The counter computer needs the service app for direct printing.
+
+### Appearance
+
+Choose a theme mode, colour scheme and primary, secondary and lighter accent colours. Under POS UI Modes, choose New style for the category bar used in this guide. Set the product image shape, payment listing, variation layout, cart images, total display, item expansion and newest item order. Save and reload the register.
+
+### Register address and connections
+
+Endpoints sets the POS address. After changing it, save the endpoint, then save Settings → Permalinks in WordPress and update the cashier’s bookmark.
+
+Custom CSS & JS holds optional styling and scripts for the register. Leave these empty for the standard interface.
+
+Mobile & Desktop Connection pairs a device. Set and save the app connection password. On the device choose Scan QR, scan the code and verify the new entry under Connected Devices. Keep the code private.
+
+API Configuration holds the Twilio WhatsApp number, account SID and auth token for the POS WhatsApp integration. For booking SMS, use [Messaging in Booking Management System](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#sms-messaging).
+
+## Booking Dashboard and Reservations
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html
+
+Open Webkul WC Addons → Booking Management System in WordPress. Its five tabs cover the dashboard, reservations, products, store policies and tools. Use Booking Products to change what can be sold. Use Bookings to change a reservation already made.
+
+### Read the dashboard
+
+Booking Dashboard shows total, pending, confirmed and completed bookings. Global Booking Configuration counts shared resources, services, availability and price rules. An individual product can have its own rules even when these counters show zero.
+
+Choose the month and year or move with the arrows. Change Calendar View to Month, Week or Day and use Refresh Calendar after a change. Check Upcoming Bookings below the calendar or use View All Bookings for the list.
+
+### Find the reservation
+
+Open Bookings. Use Search Bookings, a status filter or the page controls. Check the booking number, customer, product, service dates, total and status. The booking number and order number can differ. Select the booking number or Edit.
+
+### Confirm or edit a booking
+
+1. Check General Details against the receipt. Confirm the product, customer, guest count and selected options. Use the linked order number to review the sale.
+2. In Actions & Status, check both Booking Status and WooCommerce Order Status. A paid order can still have a pending reservation. Choose Confirmed only when the time and resources are secured.
+
+1. To move a reservation, review Booking Schedule & Availability. Enter the new local start and end and check the store timezone. Use Update Total Amount with Schedule if the change should reprice the booking and linked order. Review the amount and any remaining balance before saving.
+2. Use Lock Rescheduling when the customer should no longer request changes for this reservation. Choose Save Changes and check the activity history.
+
+Warning
+
+Force Admin Override bypasses capacity, slot limits and blocked dates. Check the resource independently before using it. A booking status change alone does not establish that money has been refunded.
+
+For several reservations, select their rows and use Bulk actions to mark them confirmed, completed or cancelled, or to block or allow rescheduling. Review the selected rows before applying a change.
+
+#### Customer requests
+
+When a customer uses Reschedule in [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#request-a-different-date), the original reservation remains in place during review.
+
+1. In Bookings, find the booking number. Check the current schedule, requested dates, available capacity and price difference with the customer.
+2. Choose Approve Reschedule to accept the change. If the price has changed since the quote, review the updated request before proceeding. To decline, select Reject Reschedule and confirm with Yes, Reject.
+3. For an increase, review the linked order for Partially Paid and the outstanding amount. Direct the customer to Pay Balance if it appears in their account. For a decrease, read the adjustment details before choosing Confirm and approve. Check any refund already recorded before returning money.
+4. Reopen the booking, confirm the dates in the [POS calendar](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#website-and-counter-bookings) and tell the customer the outcome. If a payment adjustment was interrupted, check the order and payment provider before retrying.
+
+Use Block Reschedule or Allow Reschedule on a booking row to change future access. These actions are separate from accepting or declining a pending request. A cashier who [reschedules directly in POS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#reschedule-a-booking) changes the reservation at the register.
+
+### Activity logs
+
+Open Logs and Tools → Logs. Filter by Info, Notice, Warning or Error. Search for the booking or order reference, open View Details, then check the event time. Refresh Logs reloads the list. Preserve evidence for support before deleting entries or using Clear Logs.
+
+### Upgrading an older booking store
+
+Skip this step for a fresh install. Back up the store and test Logs and Tools → Migration on a staging copy.
+
+| Migration option | Use it for |
+| Legacy v3 Data Migration | Bringing older Webkul booking data forward |
+| 4.0.0 Simple to Bookable Product Sync | Converting eligible simple products with existing booking settings |
+| All | Stores needing both operations |
+
+Keep Dry Run checked for the first pass. Leave Source DB blank for the current database, choose a batch size and click Run Migration. Review counts and sample records. Only clear Dry Run when ready to write changes. Recheck product types, dates and linked orders before taking new sales.
+
+## Global Settings
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html
+
+Open Webkul WC Addons → Booking Management System → Global Settings. Choose General, Bookings, Products or [Notification and Alerts](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html). Save the current panel before switching.
+
+### General
+
+| Setting | What to enter or choose |
+| Booking window in days | How far ahead the store accepts reservations. Check the product’s advance limit too. |
+| Buffer before booking in minutes | Minimum advance notice. Allow enough time to prepare for the customer. |
+| Search results to show | Maximum results in the storefront availability search. |
+| Search layout | Horizontal or vertical layout for that search form. |
+| Search results mode | Inline, Modal or Redirect. For Redirect, enter the destination in Redirect results page ID. |
+| Calendar feeds | Enable the shared calendar feed when needed. Customers also have individual calendar links. |
+| Elementor/page builder | Enable support for booking layouts in the page builder. |
+| Quick View flow | Choose the storefront quick view route for bookable links. |
+| Catalog mode | Show product information without purchase controls on supported catalog pages. |
+
+Click Save General Settings. Before importing a configuration, use Export Global Settings to keep the current JSON file. Import Global Settings applies the uploaded store configuration. Keep a copy for recovery.
+
+### Bookings
+
+These policies determine when the store changes a reservation and when a customer or operator can act. The default values below are for a new booking setup. Existing stores may differ.
+
+| Setting | Default | Effect |
+| Auto-Expire Pending | 24 hours | Expires pending reservations after creation. Zero disables this timeout. Orders on hold are skipped. |
+| Auto-Complete After End | 0 hours | Completes eligible confirmed or processing bookings after the end. Zero adds no delay. |
+| Auto-Cancel Pending After Start | 0 hours | Cancels reservations still pending after the start. Zero adds no delay. |
+| Allow Customer Cancellation | Disabled | Allows eligible customers to cancel. Also controls the POS cancellation action. |
+| Cancellation Window Duration and Unit | 1 hour | Minimum notice before the scheduled start. Select Hours or Day. |
+| Allow Customer Rescheduling | Disabled | Offers eligible customers a change request and enables rescheduling at POS. |
+| Rescheduling Window Duration and Unit | 1 hour | Minimum notice required for a change. Set it independently of cancellation. |
+| Notify Admin On Customer Action | Enabled | Tells the store about a customer action. |
+| Auto-Cancel Woo Order On Customer Cancel | Disabled | Can cancel the linked order. Check for other items before enabling it. |
+| Add Refund Reminder Note On Customer Cancel | Enabled | Leaves an order note so staff can review whether a refund is needed. |
+
+For a Friday visit at 3 pm and a 24 hour notice period, the customer should contact the store by Thursday at 3 pm. Refresh the register after changing these policies. Check Lock Rescheduling on the booking if one customer still cannot request a change.
+
+Important
+
+WordPress checks the automatic status rules on an hourly schedule. Setting expiry to zero leaves the separate after-start cancellation rule in effect. Confirm pending bookings in time.
+
+### Products
+
+Choose a module on the left. Use Save Global Settings for shared defaults or Save people settings in Persons. Save individual rules and records in their own dialogs. For exceptions, open Booking Products → Booking Settings, choose the corresponding tab and select Save Product Override. Use Global Settings restores inheritance where available.
+
+#### Global Availability
+
+Enable shared rules, then add opening hours, holidays or booking limits. Supported shared rules apply alongside product rules. A capacity limit is counted separately for each product. [See the rule types](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html).
+
+#### Global Pricing
+
+Set Use Global Price Adjustments, the days before a booking when full payment is due, coupon eligibility, coupon stacking and maximum coupon percentage. A product can inherit adjustments in categories where it has no active rule of its own.
+
+#### Global Location
+
+Enable the location, enter the venue or meeting address and choose whether to show it on the product page. Set an address on a product when it has its own venue. Check the [POS map](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html#check-the-location) after saving.
+
+#### Global Resources
+
+Set whether resources are enabled by default, whether customers choose a resource and its display label. Offer Global Resources To Products makes the shared pool available if the product’s own resources cannot cover the booking. Add rooms or equipment and maintain their schedules.
+
+#### Global Persons
+
+Decide whether to ask for guests, what to call the field and whether to show one count or separate counts per type. Set sharing for person types, the base price per booking or per person, maximum guests, private or shared capacity and total simultaneous capacity.
+
+#### Global Services
+
+Enable services, set their visible label and add common choices such as breakfast. Products without services of their own can use these records. Review quantity limits before applying them across the store.
+
+#### Global Extras
+
+Enable fees and extras, set the display label and add common charges for products without their own extras. Check when a charge applies and whether it is optional. See [Resources, Guests and Extras](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html) for worked examples.
+
+Continue with [booking emails, payments and SMS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html).
+
+## Notifications and Reminders
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html
+
+Go to Booking Management System → Global Settings → Notification and Alerts. Choose a panel, change the settings and click Save Global Settings. Use a test recipient before turning on messages for customers.
+
+### Booking Emails
+
+Turn on Enable Booking Emails and choose Send Admin Copy if staff need a copy. Email From Name and Email From Address override the default sender. Use an address your store is configured to send from.
+
+#### Which message should I expect?
+
+| Task | What to check |
+| Give the buyer a receipt | Check the customer’s billing email, then use Orders → Order History → Send order email when enabled. Use [Print Invoice](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order) for a paper copy. |
+| Remind a customer about a visit | Enable booking emails and reminder jobs. The reminder can include an Add to Calendar (.ics) link. For an individual visit, the customer can also use [Google or iCal in My Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#save-to-a-personal-calendar). |
+| Alert staff to a customer change | Use Notify Admin On Customer Action in [Global Settings → Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#bookings). Check the WordPress administration email. Send Admin Copy also uses that address for copies of customer booking emails. |
+| Confirm a change made at the register | Check the saved reservation and tell the customer the result. Verify that a change email was delivered before relying on it. |
+
+The 5.0.0 setup shown here has no separate booking order or reschedule templates in WooCommerce → Settings → Emails. Older versions could attach a calendar file to a booking email. Use the calendar link or My Bookings if there is no attachment. Check the customer’s actual email before payment. A generic walk-in address will not deliver a receipt to the visitor.
+
+### Reminders
+
+Turn on Enable Reminder Jobs. Select the reminders you want and set the corresponding hours. The settings start with the following values.
+
+| Reminder | Initially | Example use |
+| Before start | Enabled, 24 hours | Appointment or arrival instructions |
+| After start | Disabled, 1 hour | Check that a guest has arrived |
+| Before end | Disabled, 1 hour | Equipment return reminder |
+| After end | Disabled, 2 hours | A follow-up after a visit |
+
+The hourly job checks eligible confirmed and processing bookings. Leave enough time for it to run. When sending an after-end reminder, set Auto-Complete After End later than the reminder. Completed bookings are no longer eligible.
+
+### Payments
+
+Turn on Enable Deposit Balance Reminder and enter Balance Due Reminder Before Start (hours). The initial lead time is 24 hours and this reminder starts disabled. Keep reminder jobs enabled. Check that the reservation actually has an amount outstanding.
+
+### SMS messaging
+
+Open Messaging and turn on Enable Twilio SMS Hook. Enter your Twilio Account SID, Twilio Auth Token, Twilio Sender ID (Phone or Service SID) and Twilio SMS Template. Save the panel. Check the customer’s billing phone number and country. Use an authorized test number when verifying delivery.
+
+#### Which text uses the template?
+
+The initial booking message acknowledges that the order was placed. Completing the order can send a separate text using Twilio SMS Template. Acknowledging an order does not confirm the booking. Use the reservation status to check approval.
+
+For example, enter Hello {customer_name}, your booking on order {order_id} is with {config_name}. {booking_details} and save. Keep the braces around each field.
+
+| Field | What it inserts |
+| {customer_name} | Customer name on the order |
+| {order_id} | WooCommerce order ID |
+| {booking_details} | Summary of the booking items |
+| {config_name} | Site name |
+| {config_address} | Store city |
+| {config_email} | WordPress administration email |
+
+Reminder texts use their own wording. If a reminder text is missing, check that the booking is eligible, the reminder email was sent successfully, SMS is enabled and the order has a billing number. Check the time zone before reading reminder times to the customer. Timed reminder texts can show UTC.
+
+Note
+
+The WhatsApp fields under Point of Sale are separate from booking SMS. Keep tokens, device pairing codes and customer phone numbers out of screenshots and support tickets.
+
+## Create a Bookable Product
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html
+
+### Create or convert a product
+
+Open Webkul WC Addons → Booking Management System → Booking Products. Choose Add New Product. For an existing service, select Edit on its row or find it under Products → All Products.
+
+1. Give the service a name that a cashier can search for. Use a photo of the room, experience or item. For example, use City Bike Rental with a bicycle photo.
+2. In Product data, select Bookable product. Enter the regular price in General. Check Virtual for a service that needs no shipping.
+3. Open Booking. Choose the type, fill in its fields and set Booking Button Label if you want a different storefront button. Save the draft or update the product.
+
+### Open Booking Settings
+
+Return to Booking Products. Search by name or filter by booking type. On the product row, select Booking Settings. Check the product name and number at the top before saving. Change Product switches the workspace to another item. Back returns to the list and View opens the storefront.
+
+| Tab | Set up |
+| [Booking Products](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html) | How customers choose dates, times and duration |
+| [Availability and Pricing](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html) | Opening rules, limits, costs and discounts |
+| Location | Venue address and visibility |
+| [Resources and Persons](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html) | Rooms, staff, guests and capacity |
+| [Services and Extras / Fees](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html#services) | Selectable add-ons and automatic charges |
+| Search Builder | Test a time window for this product |
+
+The list also offers Enable Booking, Disable Booking and Move to Trash as bulk actions. For a product that should stay available online but disappear at one counter, change its [outlet assignment](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#enable-the-booking-products).
+
+### Location
+
+Turn on Enable Location For This Product. Enter Location / Address and enable Show Location On Product Page. Click Save Product Override. To share the store address, choose Use Global Settings and check [Global Location](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#global-location).
+
+### Test a time window
+
+Under Search Builder, enter From and To in the store timezone. Select Search Availability. This checks storefront search for the product. Repeat with a known closure and compare the result.
+
+Publish the product and [enable it for the outlet](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html). Open the product on the storefront and in POS. Verify the name, image, address, availability and price for the same date.
+
+## Ten Booking Types
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html
+
+In Booking Products → Booking Settings → Booking Products, choose Booking Type. Complete the fields for that type and click Save Booking Products. Set the price in the WooCommerce product editor and check [availability and pricing rules](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html) before selling.
+
+| Type | What the customer chooses | Example |
+| [Single Day Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#single-day) | One date | Spa pass |
+| [Multiple Dates](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#multiple-dates) | Separate dates | Fitness visits |
+| [Multiple Dates + Fixed Time](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#fixed-hours-on-several-dates) | Several dates with common hours | Yoga classes |
+| [Full-Day Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#full-day) | An inclusive range of days | Venue hire |
+| [Multiple Nights](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#multiple-nights) | Arrival and departure dates | Hotel suite |
+| [Appointment / Fixed Time Slot](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#appointments) | An available time on one date | Consultation |
+| [Date-Time / Duration Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#timed-bookings) | A duration, exact range or package count | Studio session |
+| [Rental Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#rental-booking) | Pickup and hire period | Bike or car |
+| [Event Booking](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#event-booking) | Admission to an event or a dated session | Concert or workshop |
+| [One Booking for Many Days](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#one-booking-for-many-days) | A departure with a preset return | Weekend trek |
+
+Where offered, Allow Same-Day Booking controls today, a Cutoff sets minimum notice and Max Advance Booking sets the furthest date. A store window or closure can still restrict a product. Older instructions for many bookings in one day correspond to the [appointment workflow](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html).
+
+### Single day
+
+Select Single Day Booking. Set same-day access, cutoff before the start and advance days. Add [guest and resource options](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html) for a pass that includes a specific room.
+
+### Multiple dates
+
+Choose Minimum Dates and Maximum Dates for one reservation. Set same-day access, notice before the first date and the advance limit. Each separate visit contributes to the price.
+
+### Fixed hours on several dates
+
+For Multiple Dates + Fixed Time, enter the date limits, First Available Slot Time, Last Slot Start Time, same-day setting, cutoff before the first slot and advance limit. Choose Per Hour to charge for duration on each day or Per Slot for a flat charge per date.
+
+### Full day
+
+Set Minimum Days, Maximum Days, same-day access and advance limit. Choose day, week or month under Billing Unit. For weekly office hire, make the permitted range long enough to reserve a week. Check [how POS counts seven-day weeks and 30-day months](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#weekly-and-monthly-rates).
+
+### Multiple nights
+
+Set Minimum Nights, Maximum Nights and the advance window. The customer selects a check-in and a later checkout date. See [the same range priced by day and by night](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#consecutive-days).
+
+### Appointments
+
+Use Appointment / Fixed Time Slot. Choose Slot Duration (minutes) and the first and last permitted starts. Set Cutoff Before Slot (hours) and Break Time Between Slots (minutes). For a 30 minute service followed by 10 minutes of preparation, allow 40 minutes between starts. The last start may be earlier than closing time.
+
+### Timed bookings
+
+Select Date-Time / Duration Booking and choose Booking Mode. These modes share the advance and cutoff controls.
+
+#### Duration in hours
+
+Set minimum, maximum and step in hours. For example, a minimum of two, maximum of six and step of two give a choice of two, four or six hours. Choose an hourly, daily, weekly, monthly or fixed rate. [Compare the five rate examples at the register](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html#duration-in-hours).
+
+#### Date-time range
+
+Set Minimum Range (hours) and Maximum Range (days). Use this when the visitor needs to choose both endpoints.
+
+#### Fixed duration package
+
+Set Unit Duration (hours) and the minimum and maximum package units. Two units of a three hour package reserve six consecutive hours. This option is under Booking Mode.
+
+### Rental booking
+
+Choose Per hour, Per day (24 hours), Per week, Per month, Per fixed block or Hour + Day. Enter Hourly Price for hourly hire, both rates for Hour + Day, or the Block Duration for fixed hire. Set the minimum and maximum length when shown.
+
+Set Pickup & Return From, Pickup & Return Until, Pickup Time Interval, the buffer between rentals, cutoff before pickup and advance limit. For Security Deposit, choose none, a percentage of the rental price or a fixed amount per item. Enter the amount and test a [rental at POS](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html). A fixed block is now a rental billing option.
+
+### Event booking
+
+Enter the event dates and times. For a single day, the end date may be left empty. Choose One fixed slot for the whole event if everyone attends the same performance.
+
+For Multiple slots on every event date, specify Slot Length and Gap Between Slots in minutes. Set Attendees Per Slot across reservations and Minimum Attendees and Maximum Attendees for each reservation. Set advance days and cutoff before the event.
+
+### One Booking for Many Days
+
+Set Booking Start Date, Booking End Date, the advance window, cutoff and same-day option. These dates bound the period in which the trip runs.
+
+Open Availability → Add availability rule. Choose One Booking for Many Days Schedule. Add each departure weekday and time and its ending weekday and time. Save the active rule. The example offers Friday morning to Sunday afternoon or Saturday morning to Sunday evening.
+
+At the register, [choose the departure first](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html#weekend-trips) to see matching schedules.
+
+## Availability and Pricing Rules
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html
+
+Open Booking Products → Booking Settings on the service. Availability controls whether staff can reserve the time. Pricing controls what the customer owes. Test both with the same date and party size.
+
+### Availability
+
+Choose whether the product follows Use Global Availability Rules. Save the override, or restore Use Global Settings to follow shared defaults.
+
+Select Add availability rule. Choose what to control, fill in the dates or times, choose a priority and set Status to Active. Use Internal Note to explain the rule to staff. Click Save Rule. Refresh the list and check the summary.
+
+| Need | Rule or setting |
+| Open on selected days | Allow selected weekdays, numbered Sunday 0 through Saturday 6, or enter a weekly open and close schedule. |
+| Close for holidays | Block specific dates, whole months, a date and time range or the same daily break. |
+| Limit reservations | Limit by day, start hour or booked window where offered, or close a window after a specified booking count. |
+| Offer fixed starts | Use weekly slots with capacity limits or multiple slots per day with quantities. |
+| Change event capacity | Override the attendee limit for a window. Zero closes it. |
+| Reserve a trip as one unit | Choose a [multi-day schedule](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#one-booking-for-many-days). |
+
+Available rules vary by product. Check shared closures as well as local ones. A pending, confirmed, processing or completed reservation can still occupy a future date. Check the resource, guest capacity and cutoff before treating a blank calendar as an error.
+
+### Pricing
+
+Under Pricing, review shared adjustments, full payment lead time and coupon policy. Use Add price adjustment to define the rule. Lower priority numbers run first. A product can still use a shared pricing category if it has no active adjustment of that kind.
+
+| Adjustment | What to specify |
+| Multiply or add | A multiplier and applicable months, or a fixed amount to add. |
+| Percentage discount | Discount rate. For Group discount, enter the minimum group size. Check guest count even when quantity is locked at one. |
+| Early bird or last minute | Percentage and the number of days in advance or hours remaining. |
+| Weekday, specific date or date range | Applicable days, dates or valid period and the amount. |
+| Deposit | A fixed booking deposit or percentage for eligible partial payments. |
+
+Choose status and priority, add an internal note if useful and select Save Adjustment. Test both a qualifying and a nonqualifying date. For a two guest discount, compare the calculated price for one and two guests. Manage charges tied to a specific person or room in [Persons or Resources](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html).
+
+### Deposits and coupons
+
+Full Payment Within (days of start) can require full payment close to the booking. Zero disables this restriction. Eligible signed-in storefront customers can pay a booking deposit and settle an outstanding amount on the same order. Guest checkout requires full payment. Check the actual amount due on the POS payment screen before accepting cash.
+
+Enable Coupons, Allow Stackable Coupons and Max Coupon Discount (%) control coupon use. Verify the final discount and tax in the cart. A rental [security deposit](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html#security-deposits) serves a different purpose and can be charged in addition to the amount due for the service.
+
+## Resources, Guests and Extras
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html
+
+In Booking Products → Booking Settings, start with what limits a reservation. A treatment room is a resource, a visitor is a guest, a towel set is a service and lounge access is an optional extra.
+
+### Resources
+
+Enable resources and decide whether customers can choose them. Set the displayed label and whether the product uses the shared pool. Click Add resource.
+
+Enter a name, the number of units available at the same time, any extra price per booking, automatic assignment and sort order. Click Save Resource. For a single room, set one unit. Use Add resource schedule for closures or hours specific to the room. Use Add resource pricing for its price rules.
+
+At POS, choose the required resource when an asterisk appears. Best Available lets the system assign an eligible resource when offered. If the resource changes, check the price and availability again.
+
+### Persons
+
+Choose whether to show a guest selector. Give it a label, choose one count or separate quantities by type, and decide whether to use global types. Set the maximum guests in one reservation and the base price per person or once per booking.
+
+- Private booking blocks the time after one reservation. Use it for a private room.
+- Shared capacity accepts other parties until the simultaneous limit is reached. Use it for a class.
+- Add person type creates a category with an internal name, customer label, per-person supplement, quantity limits, display order and description. Save the type. Use Add person pricing for more adjustments.
+
+For the [spa example](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html), Premium adds ₹50 to a ₹100 pass. Standard has no supplement. The form can still ask how many guests will attend when a product’s cart quantity is fixed.
+
+### Services
+
+Enable services, set the display label and choose Add service. Set a name and price. Optional checkbox offers one choice, Customer chooses quantity allows a range, and Based on booking duration scales the service with the reservation length.
+
+Set required or optional status, visibility, quantity limits where applicable, description and sort order. Hidden automatic charges still affect the total. Select Save Service.
+
+#### Explain a service at the register
+
+If a service has a description, hover over its information icon before selecting it. For the Garden Spa Day Pass, one Fresh towel set contains one bath towel and one hand towel. Choose the number of sets under Qty. Check the unit charge with the customer before confirming.
+
+### Extras and fees
+
+Enable extras and fees, set the label and select Add extra/fee. Use Extra for a choice such as lounge access. Use Fee for a charge the store adds automatically when the conditions apply.
+
+Choose an amount type, such as fixed, percentage of booking price, per person, per day or per night. Set the requirement or visibility and a condition. Options include always, minimum booking amount, minimum persons or nights, selected dates, months or weekdays. Add the description and display order, then select Save Extra / Fee.
+
+Open the product at the register. Select a service quantity and an extra, then compare the line items to [Calculated Price](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html). Hover over an information icon when provided to check the conditions. Explain automatic charges before payment.
+
+## POS Home and Customers
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html
+
+### Start the shift
+
+Open the POS address supplied by the store manager in a connected browser. If the address has changed, check [Endpoints](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#register-address-and-connections). Sign in with the operator account assigned to this outlet. Wait for the catalog to finish importing.
+
+When the opening prompt appears, count the cash in the drawer. Enter Opening Drawer Amount, add an Opening Drawer Note if needed and choose Okay. Later defers the entry where offered. This figure is the opening cash float.
+
+### Find a booking product
+
+Select Home. Each product card includes the photo, name and price. The small calendar icon identifies a bookable item. The amount on the card is the starting price. The final quote depends on the dates and options.
+
+1. Select All or a product category, then open Filters. Select Bookable to show the booking catalog.
+2. Choose the sliders icon beside Clear All. Select the required Booking Type, such as Rental Booking. Use Clear All to remove restrictions before looking for another item.
+3. If the filter bar is missing, ask the manager to check Category UI in [Appearance](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#appearance).
+
+Type part of a name in Search product. Searching for “Rental” in this example finds a bike, tent, laptop, camera and two cars. Clear the search to return to the catalog.
+
+Use the pin on a frequently sold product to bring it to the beginning of the grid. Select the pin again to remove it.
+
+### Check the location
+
+Select the location pin on the card to open the address. Read the meeting point to the customer. Choose View on Google Maps to open it or Close to return. For a missing badge, check [Location](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#location).
+
+### Assign the customer
+
+Open Customers or select the current customer beside the cart. Search by name, email or phone. Select the customer and click Change Customer. Accept the confirmation and check the name beside the cart. Use Add Customer for a new visitor.
+
+Return to Home and select a card. Follow the form for [dates](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html), [appointments](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html), [rentals](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html) or [events](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html). Check availability while connected before promising a time.
+
+## Day Passes, Separate Dates and Overnight Stays
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html
+
+On POS Home, select the customer and open the product. Enter Booking Info shows the controls for that product. Wait for a positive availability check before choosing Confirm.
+
+### Single day with a room
+
+Open Garden Spa Day Pass. Select one date and check the number of places left. Choose a room in Select Resource, then set the count under Person Types. A required choice has an asterisk.
+
+Select any requested Services and adjust Qty if offered. Check Fees & Extras. Read the breakdown under Calculated Price and click Confirm. The [worked example](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html) shows how ₹100 becomes ₹210 before tax. For products limited to a single unit, the form and cart can hide the quantity control. Use the guest fields for people.
+
+### Separate visits
+
+In Fitness Club Visits, select each requested day. The customer in this example chose 11 and 14 January. Only those two dates are charged, for a total of ₹200 before tax. Check both dates against the minimum and maximum.
+
+#### Choose a room for several visits
+
+For Meeting Room Reservations, choose the dates and then use Select Resource. Leave Best Available if the customer has no preference or choose a specific room. Recheck availability after changing the room.
+
+For 11 and 14 January the register charges two visits at ₹200 each. Selecting Room B adds ₹50 once in this example. The quoted total is ₹450 before tax.
+
+### The same hours on each date
+
+For Beach Yoga Classes, select the dates, then set Start Time and End Time. The same interval applies to each date. Keep the start within the hours shown and the end later than the start.
+
+A one hour class on two dates uses two billable hours. A two hour class on two dates uses four hours with Per Hour, or two flat charges with Per Slot. Check the duration in the breakdown after changing times.
+
+For Running Club Sessions, choose 11 and 14 January and enter 8 am to 10 am. The label Per Slot (Flat per Date) means the ₹250 rate applies once on each date. The total is ₹500 for both mornings.
+
+### Consecutive days
+
+For Banquet Hall Hire, select the first and last dates. From 11 through 14 January, the hall is reserved on the 11th, 12th, 13th and 14th. At ₹8,500 per day the total is ₹34,000. Check the configured unit for weekly or monthly hire.
+
+#### Weekly and monthly rates
+
+For a Full-Day Booking, count both endpoints. POS rounds a started week up to seven days and uses 30 days per monthly unit. Check the end date before quoting an extra unit.
+
+- Weekly Office Suite costs ₹4,500 per week. The 11th through the 17th is seven days. Adding the 18th starts a second week and brings the quote to ₹9,000.
+
+- Monthly Workspace costs ₹12,000 per 30 days. A reservation from 1 through 31 January spans 31 days. POS charges ₹24,000 for two units. Let the customer know before confirming.
+
+### Overnight stays
+
+For Garden View Hotel Suite, select the check-in date and a later check-out date. From 11 to 14 January the guest stays for three nights. At ₹2,800 per night the total is ₹8,400.
+
+Read back the dates and guest numbers, choose Confirm and [check the cart](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html).
+
+## Appointments, Durations and Packages
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html
+
+Ask whether the customer needs an appointment offered by the business, a length of time or a specific finish time. The product’s [booking mode](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#timed-bookings) determines the form.
+
+### Appointment or fixed time slot
+
+1. Open Doctor Consultation and choose the date.
+2. Wait for Select Time Slot to load. Check slot length, opening hours and available starts. Choose a slot and enter the number of people.
+3. Verify the availability message, price and any resource, then select Confirm.
+
+If the price or availability check fails, restore the connection and select Retry when offered. If a time remains unavailable, check the [cutoff, breaks, closures and capacity](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html#unavailable-time). Offer another start before taking payment.
+
+### Duration in hours
+
+For Recording Studio Session, choose a date and start time. Set Duration (hours) within the indicated minimum, maximum and step. Check the billing unit. The example starts at 9 am and charges ₹450 for one hour.
+
+#### Daily, weekly, monthly and fixed rates
+
+Duration (hours) always asks for the length of the visit in this mode. The Billing label tells you how the store charges for it. Use the displayed minimum, maximum and step.
+
+Important
+
+While Checking availability is visible, the amount can change substantially. Wait for Available and the updated Calculated Price before quoting the total. Recheck the cart before payment.
+
+| Product | Billing | Duration entered | Confirmed quote before tax |
+| Daily Film Set Access | ₹2,500 per day | 48 hours | ₹5,000 |
+| Project Team Office | ₹6,500 per week | 168 hours | ₹6,500 |
+| Furnished Studio Stay | ₹18,000 per month | 720 hours | ₹18,000 |
+| Wedding Photography Session | Fixed price | 4 hours | ₹7,000 |
+
+Daily Film Set Access starts at 9 am. Enter 48 to reserve two days from that time.
+
+For Project Team Office, the control advances in 24-hour steps. Enter 168 for a week.
+
+For Furnished Studio Stay, 720 hours gives one 30-day period. If the visitor wants specific check-in and check-out dates, compare the [overnight booking form](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#overnight-stays).
+
+For Wedding Photography Session, choose a duration from two to six hours. The fixed price applies once. Use the next section when the customer needs to specify an exact end time.
+
+### Exact start and end
+
+For Private Gaming Room, choose Start Date & Time and End Date & Time. If the session crosses midnight, move the end to the next day. A 9 am to 11 am session at ₹300 per hour costs ₹600.
+
+### Fixed duration package
+
+For Scuba Diving Package, choose the date, start time and Package Units. One package covers three hours. Two consecutive packages occupy six hours. Confirm that the entire interval is available, then [review the cart](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html).
+
+## Rental Periods and Security Deposits
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html
+
+Open the item from Filters → Bookable → Booking Type → Rental Booking. Check the pickup location and whether the customer needs one item or several. The [configured billing unit](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#rental-booking) determines which controls appear.
+
+### Hourly hire
+
+Select the rental date, choose the pickup time and adjust Rental Duration (Hours). Use the displayed minimum and maximum. For City Bike Rental, two hours at ₹80 plus a refundable ₹200 deposit comes to ₹360 before tax.
+
+### Daily hire
+
+For Sports Car Rental, set Pickup Date & Time and Return Date & Time. Each started 24-hour period counts as one day. A noon pickup followed by a 1 pm return the next day spans 25 hours and uses two days.
+
+This example has both a ₹50 booking deposit rule and a ₹100 security deposit. The payment shown is ₹150 against a ₹1,000 rental rate. Check the outstanding amount on the order before telling a customer the rental is paid in full.
+
+### Weekly and monthly hire
+
+Choose pickup, then use the duration controls to select the number of weeks or months. For Camping Tent Rental one week is ₹950. For Laptop Rental one month is ₹2,400 plus a 10 percent security deposit of ₹240.
+
+### Fixed block
+
+Select the pickup for Camera Kit Rental. One block reserves four hours. The return follows the block length. Check both times in the cart.
+
+Warning
+
+In version 4.3.0 this example shows ₹600 under Calculated Price and ₹2,400 on the Rate line. The cart carries ₹600 before tax. Compare the cart with the configured block price. If the amounts disagree, pause the sale and ask the manager to verify the charge.
+
+### Hourly or daily hire
+
+When the product offers Hour + Day, compare Daily Basis with Hourly Basis before choosing a period. For City Car Rental, daily hire is ₹1,500 and hourly hire is ₹180. Changing the basis changes the time controls. Verify the new quote.
+
+### Security deposits
+
+A security deposit covers the rented item. A booking deposit is a part payment toward the booking. Explain each separately. For a fixed deposit, check the item count. For a percentage, check the rental price used in the calculation. On return, review the order and refund record before releasing a deposit.
+
+If the product offers pickup slots, choose an available one. Check opening hours, closed dates, the pickup interval, the buffer between rentals and the permitted length if a return time is missing. Select Confirm and [verify pickup and return on the order](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html).
+
+## Event Tickets and Multi-day Trips
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/events.html
+
+### One scheduled event
+
+Open Winter Music Festival. Read Event Schedule to the customer. One admission covers the displayed performance. Check the remaining tickets and set Attendees within the stated range. The example allows one to ten attendees per reservation even though more tickets remain for the event.
+
+### Multiple sessions per event date
+
+1. Open Baking Workshop. Choose an event date, then Select Time Slot.
+2. Compare the start, end and remaining places. The 10 am session ends at 11:30 am. A 30 minute break leaves the next session starting at noon.
+3. Select the room when required, enter attendees and review the price. The example adds ₹20 for the room to a ₹100 booking.
+
+If the party exceeds either the per-booking maximum or remaining places, offer another eligible session. Check the [event cutoff](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#event-booking) if an earlier session disappears.
+
+### Weekend trips
+
+Open Weekend Mountain Trek, configured as One Booking for Many Days. Select the departure date first. Booking Schedule shows itineraries that begin on that weekday. A Friday departure at 8 am in this example ends on Sunday at 4 pm.
+
+Confirm the return date and time with the customer. Check people, units where offered and remaining capacity. Click Confirm and [collect payment](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html). If no schedule appears, check the [active start days](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#one-booking-for-many-days).
+
+## Checkout, Orders and Receipts
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html
+
+### Check the cart
+
+After Confirm, expand the cart item if necessary. Read the customer’s name, product, dates or time range, resource, guests, services and extras back to them. Rentals show pickup and return details. If the dates are wrong, remove the item and select the correct schedule before payment.
+
+Check Sub Total, Tax and Grand Total. In the sample sale, ₹210 plus ₹37.80 tax makes ₹247.80. Confirm that any booking deposit, security deposit or discount is reflected as expected. For Hold, retrieve the cart from Orders → Hold Sale and recheck availability before payment.
+
+### Take a cash payment
+
+1. Select Pay. Check the line and customer again. Use Apply Coupon, Apply Discount or Take Fee only when appropriate and review the revised total.
+2. Choose Cash Payment and enter the amount received using the keypad or a suggested amount. Check Tendered and Change. For a different method, use Other Payments and the options enabled at the outlet.
+3. Once payment is received, select Confirm Payment & Generate Invoice.
+
+Wait for the success message. Select Print Invoice or Skip. If the response is interrupted, check Orders before taking payment again.
+
+### Find and print an order
+
+In Orders → Order History, use the order ID or customer search. Choose the order and verify the date, order status, total, payment and change. Print Invoice reproduces the receipt. Send order email uses the selected customer’s details, so check the address first.
+
+Check the printed booking date, resource, guest types, service and extras against the reservation. The receipt also shows the order number, tax, amount paid and change. The [printer and outlet template](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#invoice-and-printer) affect its layout.
+
+### Reconcile the shift
+
+Go to Cashier → Today Cash. Compare Opening Amount, receipts, change, refunds and Expected Amount in Drawer with the counted cash. Use Print Drawer Report for the shift record. Select Close Drawer only when ready, enter actual cash and any closing notes, and check the closing report option.
+
+For date changes, use the [POS Calendar](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html). For confirmation or balance questions, review the [booking and order together](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#confirm-or-edit-a-booking).
+
+## POS Calendar, Rescheduling and Cancellation
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html
+
+Select Calender in the POS sidebar. This is the spelling used in the register. The summary shows total bookings, current month bookings and today’s bookings. Today, Back and Next move the visible period.
+
+### Website and counter bookings
+
+The calendar can show reservations linked to WooCommerce orders placed on the website as well as at a register. A shopper who booked online may have no POS receipt. Ask for their WooCommerce order number, product and visit date. Open the service date in Calender and match the order ID in Booking Data. Use [Bookings in WordPress](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#find-the-reservation) to check the actual status.
+
+#### Read the counters
+
+| Counter | How to read it |
+| Total Bookings | Counts distinct order numbers. One order with several sessions can appear more than once on the calendar and count once here. |
+| Current Month Booking | Counts distinct orders by the month in which a booking starts. Browsing another month leaves the counter tied to the current month. |
+| Today Booking | Counts entries starting today according to the register’s date. An overnight stay that began yesterday can still occupy the room. |
+
+In version 4.3.0 the month counter compares the month number across years. Check the year in the calendar before reporting a monthly total. For capacity, check the availability of the specific product and date.
+
+### Choose a view
+
+The week starts on Monday. Month helps you find the date. Choose the month containing the reservation. For a busy day, open the date before selecting the booking.
+
+Choose Week to compare dates or Day to check one day’s schedule. All-day bookings can appear above the hourly grid.
+
+Use Agenda for a chronological list. Check the displayed start and end dates if it appears empty.
+
+### Identify the booking
+
+Select the event to open Booking Data. Match the order ID, product, customer and schedule to the receipt. A customer can have several similar reservations. For an order with several bookable lines, verify the exact item in [WordPress Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html) before changing anything.
+
+### Reschedule a booking
+
+1. Select Reschedule on the correct event. Wait for the eligibility check.
+2. In Enter Booking Info, choose the replacement date, slot or range for this booking. Review quantity where shown. Wait for the availability result.
+3. After the customer agrees, select Reschedule in the form. Wait for success, open the new date and verify the booking. Check any price difference against the linked order.
+
+For multiple dates, review the full list of visits and any shared start and end times. For a stay, check both arrival and departure. For an appointment, select a replacement slot with enough capacity. For a rental, verify pickup and return. For a ticket or trip, check the event session or departure schedule.
+
+After saving, reopen Calender, select the new date and match the order again. Confirm the revised time with the customer and ask them to replace any calendar entry they imported earlier.
+
+A customer request from [My Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html) follows a separate review process. If the POS action is unavailable, check [store policy and notice periods](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#bookings).
+
+### Cancel a booking
+
+Warning
+
+Confirm the order number and the customer’s intent first. In the tested register, selecting Cancel booking cancelled the reservation immediately. There was no second confirmation dialog.
+
+Open the event, select Cancel booking and wait for the result. Reopen the record and check Booking Status → Cancelled. A cancelled booking may still appear on the calendar. Check the status before treating it as a scheduled visit.
+
+Review the linked WooCommerce order separately for any refund or balance. Check that the correct customer receives the change notice. For missing actions, see [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html).
+
+## My Bookings and Customer Changes
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html
+
+### Book online or at the counter
+
+For a counter sale, ask the cashier to choose the customer’s account before payment. A reservation made with a generic walk-in customer will not appear in another person’s account. Keep the order number from the receipt.
+
+Customers can also open the bookable product on the storefront. Check the location, select the required dates and choose guests, a resource and any services.
+
+Wait for the availability check. Read the booking summary and price breakdown, then click Book now.
+
+Check the schedule, options and tax in the cart. Select Proceed to Checkout and complete payment using a method available on the store. A single day can run from midnight on the chosen date to midnight at the start of the following day.
+
+### Find an existing reservation
+
+Sign in to My account → My Bookings to manage the visit. Use My account → Orders to check payment and purchase details. Choose List or Grid. Match the product and visit date, then check the booking number and linked order number. View order opens the sale.
+
+| Booking status | Meaning |
+| Awaiting confirmation | The store still needs to confirm the reservation. Check with staff even if the order is completed. |
+| Confirmed or In progress | The booking has been accepted or is underway. |
+| Completed | The reservation is marked complete. |
+| Cancelled, Expired or Refunded | Check the order or contact the store before planning a visit. |
+
+For eligible deposit orders, use Pay Balance on the linked order or under My Bookings when available. Check the balance on the original order before paying.
+
+### Save to a personal calendar
+
+Under Add to calendar, select Google or iCal / .ics. Check the time zone and save the event. If the booking moves, replace the old calendar entry with the new dates. An imported file is a snapshot of the original time.
+
+### Request a different date
+
+Choose Reschedule, review the current schedule and pick an available replacement. Select any required time or duration, review the proposed change and click Submit reschedule request. Wait for the store to review it before relying on the new date.
+
+#### Track the request
+
+Reopen My Bookings and look for Reschedule Request. Check the requested dates or time window and the review status. While one request is pending, the store cannot accept a second request for the same booking.
+
+After approval, verify the revised time and any Additional balance due. Use Pay Balance when offered. If the request is rejected, check the original reservation before making new plans. [See how staff review requests](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#customer-requests).
+
+### Cancel a visit
+
+Check the product, visit date and order first. Choose Cancel on the correct reservation and follow the prompt. Recheck its status. Contact the store about any refund. If neither action appears, give staff the order number and visit date so they can [review the policy](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html#missing-change-buttons).
+
+## Help Center
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/help-center.html
+
+Search by task, product or problem. Try outlet, rental, appointment or cancel. Press / for page search or Ctrl+K (Cmd+K on Mac) for the guide assistant.
+
+- [Check plugin requirements — Activate WooCommerce, Webkul Point of Sale and Booking and Reservation 5.0.0 or later before activating POS Booking.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html#requirements)
+- [Create a bookable product — Choose Add New Product, select Bookable product, set a price and choose a type in Booking. Save and open Booking Settings on the product row.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#create-or-convert-a-product)
+- [Set the product location — Enable Location For This Product, enter the venue address and enable Show Location On Product Page. Save the product override.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#location)
+- [Enable products at an outlet — Choose Manage Outlet and open Manage Products. Select the product, choose Enable and click Apply. Check POS Status and the assigned operator.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#enable-the-booking-products)
+- [Set POS default order status — Open General and find Order & Stock Configurations. Set POS Default Order Status, save and verify both statuses on a test sale.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#pos-default-order-status)
+- [Choose a booking type — Use Single Day for a visit, Multiple Dates for separate days and Multiple Nights for a stay. See the type table for timed bookings, rentals and events.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html)
+- [Set up appointment slots — Choose Appointment / Fixed Time Slot. Set the duration, first and last start, cutoff and break between slots. Check availability for one date at POS.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#appointments)
+- [Configure duration and packages — Choose Date-Time / Duration Booking and set Booking Mode. Use a duration for hours, a range for two endpoints or packages for a preset length.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#timed-bookings)
+- [Set event ticket limits — Choose one fixed slot or several daily slots. Set capacity per slot and minimum and maximum attendees per reservation.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#event-booking)
+- [Schedule a multi-day trip — Set the booking period. In Availability add One Booking for Many Days Schedule, set start and end weekdays and times, and save the active rule.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html#one-booking-for-many-days)
+- [Block dates for holidays — Click Add availability rule. Choose specific dates, a blocked range or a recurring closure. Save the active rule and check both store and product rules.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html#availability)
+- [Set a group discount — Use Add price adjustment under Pricing. Choose Group discount, enter the percentage and minimum group size, and save it as active.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html#pricing)
+- [Take a booking deposit — Add a fixed or percentage deposit rule. Check the full payment window. Eligible signed-in customers can use Pay Balance on the original order.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/availability.html#deposits-and-coupons)
+- [Set guest limits — Choose one guest count or separate person types. Set the maximum per booking and decide whether the time is private or shared.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html#persons)
+- [Add a room or resource — Choose Resources and Add resource. Enter units, price and automatic assignment. Save the resource and review its schedule.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html#resources)
+- [Add services and extras — Use Services for checkboxes, quantities or duration. Use Extras / Fees for optional extras or automatic fees with conditions.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/options.html#services)
+- [Find bookable products in POS — Open Filters, select Bookable, then open the sliders for Booking Type. Search by name or use the pin on a frequent product.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html#find-a-booking-product)
+- [Choose the customer — Select Customers, find the customer and choose Change Customer. Check the name beside the cart before payment.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html#assign-the-customer)
+- [Book a rental — Choose a pickup and the return or duration offered by the product. For Hour + Day choose the billing basis first, then check the quote.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html)
+- [Check a rental security deposit — Check the fixed amount per item or percentage of rental price. Review the refund separately from any part payment for the booking.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html#security-deposits)
+- [Take a cash payment — Review the cart and select Pay. Choose Cash Payment, enter the amount received and verify change. Select Confirm Payment & Generate Invoice once.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#take-a-cash-payment)
+- [Reprint a receipt — Find the order under Order History. Check the customer and service date, then choose Print Invoice or Send order email.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order)
+- [Find a booking in the calendar — Open Calender. Use Today, Back or Next to find the period. Choose an event and match the customer, date and order number.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#choose-a-view)
+- [Reschedule a POS booking — Select the event, check its order ID and choose Reschedule. Wait for availability on the new date before selecting Reschedule in the form.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#reschedule-a-booking)
+- [Cancel a POS booking — Verify the reservation and customer instructions before choosing Cancel booking. The action can take effect immediately. Check the linked order separately for refunds.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#cancel-a-booking)
+- [Customer reschedule request — Choose Reschedule, select an available replacement and submit the request. Wait for store approval before relying on the new date.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#request-a-different-date)
+- [Add a visit to Google Calendar — Choose Google or iCal / .ics under Add to calendar. After a date change, replace the previously saved event.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/my-bookings.html#save-to-a-personal-calendar)
+- [Confirm a reservation — Match the order and dates. Check the booking separately from payment. Choose Confirmed in Booking Status when ready and save changes.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#confirm-or-edit-a-booking)
+- [Set automatic reminders — Open Reminders, enable reminder jobs and choose the timing. Check the reservation remains eligible until the hourly check runs.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#reminders)
+- [Configure Twilio SMS — Open Messaging. Enable the Twilio SMS hook, enter the account and sender details, and save. Test delivery with a test number.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#sms-messaging)
+- [Offline use and HPOS — The register needs an internet connection to check prices and availability. POS Booking supports WooCommerce High-Performance Order Storage (HPOS).](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html#store-compatibility)
+- [Find the old configuration options — Check Booking Products, Bookings and Global Settings. Use Location for the POS map and Print Invoice for a receipt. The earlier PDF switch is absent in this setup.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/faq.html#where-did-the-old-configuration-options-go)
+- [Add a POS user — Choose Users → Add New in Point of Sale. Enter the operator details, select the outlet, set Active and choose Save User.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#add-a-pos-user)
+- [Create an outlet — Choose Outlets → Add New, enter the location, select Active, check the invoice template and payment options, then choose Save Outlet.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#create-an-outlet)
+- [Weekly and monthly full-day prices — Count both dates. Every started seven-day week or 30-day monthly unit is charged. Eight days of weekly hire use two units.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#weekly-and-monthly-rates)
+- [Compare per slot and hourly prices — Per Slot charges once per date. Per Hour charges the duration on each selected date. Verify the hours before confirming.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#the-same-hours-on-each-date)
+- [Duration billing rates — Enter the number of hours. Check the Billing label and wait for Available and the updated Calculated Price before quoting a total.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html#daily-weekly-monthly-and-fixed-rates)
+- [Website bookings in the POS calendar — Open Calender and find the visit date. The calendar can show website and counter reservations linked to orders. Verify the order ID and the reservation status.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#website-and-counter-bookings)
+- [Calendar totals and counters — Total Bookings counts distinct orders. Today Booking counts entries starting today. Check the year in the calendar before reporting a monthly figure.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html#read-the-counters)
+- [Approve or reject a reschedule request — Choose Approve Reschedule or Reject Reschedule on the booking row. Verify capacity, the price adjustment and any balance due before confirming the result with the customer.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#customer-requests)
+- [Booking email and calendar links — Use Send order email for the receipt. Check Booking Emails for reminder settings and My Bookings for a calendar link. Confirm the result of a POS change with the customer.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#which-message-should-i-expect)
+- [Twilio SMS template fields — The completed order text can use order, customer, booking and store fields. The first acknowledgment and reminders have separate wording. Check the billing phone and country.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#which-text-uses-the-template)
+- [Product missing in POS — Clear filters. Check publication, price, stock, Bookable product, POS Status and the cashier’s assigned outlet. Reload while online.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html#product-missing-at-the-register)
+- [Unavailable date or time — Check store time, notice, opening hours, closures, limits and remaining resource capacity. Retry if a connection error interrupted verification.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html#unavailable-time)
+- [Missing change buttons — Review Global Settings → Bookings, notice windows and the booking status. Check Lock Rescheduling and the account used at checkout.](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html#missing-change-buttons)
+
+### Contact Webkul support
+
+[Open a support ticket](https://webkul.com/ticket/) with the following details.
+
+- Versions of WooCommerce, Point of Sale, Booking and Reservation, and POS Booking.
+- Which screen was open, the booking type, relevant date and time, store timezone and the steps to reproduce the issue.
+- The order and booking references when needed, the expected result and the actual message.
+- A cropped or redacted screenshot and relevant [activity log](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#activity-logs) entries.
+
+Remove customer details, private store addresses, access credentials, payment details, licence keys, device codes and Twilio values. Never include a login in a screenshot.
+
+For related features, see [Booking and Reservation](https://wpdoc.webkul.com/woocommerce-booking-and-reservation/) and [Point of Sale](https://wpdoc.webkul.com/pos-for-woocommerce/).
+
+## Troubleshooting
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html
+
+### Product missing at the register
+
+1. Clear the search and select Clear All in Filters. Check the operator’s assigned outlet.
+2. Confirm the WooCommerce product is published with a price, stock status and Bookable product selected. Verify the booking type was saved.
+3. Under Point of Sale → Outlets → Manage Outlet → Manage Products, check POS Status. Enable the item and recheck Point of Sale → Products for that outlet.
+4. Reload the register while online and wait for import. Open Filters → Bookable. If the bar is absent, check the POS category UI under [Appearance](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/outlet.html#appearance).
+
+### Unavailable time
+
+Check store time, the advance window, minimum notice and the product cutoff first. A slot can be visible for one person and unavailable for a larger group. Check the resource, shared capacity, blocked dates and existing bookings. Use [Search Builder](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#test-a-time-window) to check a window.
+
+| Product | Additional checks |
+| Appointment | Check first and last starts, duration, breaks and capacity. For a failed verification, restore the connection and select Retry when offered. |
+| Event | Check event dates, session limits, ticket count and cutoff. For a workshop choose the event date before the time. |
+| Multi-day trip | Confirm there is an active departure for the chosen weekday within the booking period. |
+| Rental | Check pickup and return hours, intervals, minimum and maximum lengths and any gap between hires. |
+| Multiple nights | Choose a departure after arrival. Check every night for availability. |
+
+### Price differs from the card
+
+Check whether the price is per hour, visit, slot, day, night, item or person. Review guest supplements, resource charges, quantities, compulsory fees and active price rules. Compare Calculated Price with the cart before tax. Then check tax, coupons, any part payment and refundable security separately.
+
+For a [fixed block rental](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/rentals.html#fixed-block), verify the block rate against the cart if the displayed breakdown disagrees. Keep the product name, chosen period and a screenshot of both figures for support.
+
+For [timed bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/time-slots.html#duration-in-hours), wait until Checking availability clears. The first amount can change after POS verifies the billing unit. For [full-day bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dates.html#weekly-and-monthly-rates), check whether the end date starts a new weekly or monthly unit.
+
+### Paid order still awaiting confirmation
+
+Open Booking Management System → Bookings. Match the order ID and reservation. A completed POS order can coexist with a pending reservation. Verify payment and availability, then [confirm the correct record](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#confirm-or-edit-a-booking). If the reservation is missing, check Logs and Tools → Logs for the order sync event before creating another sale.
+
+### Missing change buttons
+
+Check Global Settings → Bookings, both action switches, the minimum notice and booking status. Check Lock Rescheduling for a particular booking. Confirm the customer is signed in to the account used for the sale. Refresh the register when a policy changes. Cancelled reservations can remain visible without action buttons.
+
+A completed, expired, cancelled or refunded reservation cannot be changed from the customer account. Check for an existing Reschedule Request before asking the customer to submit another one. See [how to review a request](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#customer-requests).
+
+### No reminder or receipt
+
+Check the selected customer and email address. For receipts, open Orders, verify the order and use Print Invoice or Send order email. For reminders, check [Notification and Alerts](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html), the job schedule and booking status. The reminder time must occur before automatic completion. For SMS, check the billing number, country and sender. The [completion template](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#which-text-uses-the-template) applies when the order is completed. Check the reminder email first for a missing reminder text. Confirm changes with the customer directly if delivery is uncertain.
+
+### Get help
+
+Use the [support checklist](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/help-center.html#contact-webkul-support). Include the step that failed and what the register displayed. Remove personal information first.
+
+## Frequently Asked Questions
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/faq.html
+
+### Does the add-on work by itself?
+
+It requires WooCommerce and both Webkul base plugins. Check [minimum versions and activation](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html#requirements) first.
+
+### Where is the booking menu in POS?
+
+Find products on Home → Filters → Bookable. Open the sliders icon for Booking Type. For reservations already made, open Calender. Use Orders for invoice history.
+
+### Where did the old configuration options go?
+
+In Booking and Reservation 5.0.0, go to Webkul WC Addons → Booking Management System. If you used an earlier version, use the following paths.
+
+| Earlier label or task | Where to go now |
+| WC Booking System → Booking Product | Open [Booking Products](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html) to edit a service, then Booking Settings for its schedule. |
+| Booking Orders | Open [Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#find-the-reservation) for the reservation. Open WooCommerce → Orders for payment and order status. |
+| Module Status | Verify all four plugins in [Installed Plugins](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/installation.html#install-the-add-on). The current General panel has no separate POS Booking activation switch. |
+| Google API Key | Use [Location](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/product-setup.html#location) to set the address. Opening the address from a POS card requires no map key in the booking settings. |
+| Allow Booking Cancellations and Allow Booking Rescheduling | Review both switches and their notice periods in [Global Settings → Bookings](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/global-settings.html#bookings). |
+| SMS keys and template | Open [Notification and Alerts → Messaging](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/alerts.html#sms-messaging) for the Twilio credentials, sender and message text. |
+| Allow PDF | This switch is absent from the current booking settings. For a receipt, use [Print Invoice](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/checkout.html#find-and-print-an-order). If the device offers Save as PDF, choose it in the print dialog. |
+
+For a store upgrade, review [Logs and Tools → Migration](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/dashboard.html#upgrading-an-older-booking-store) before converting older records.
+
+### Where did the old booking types go?
+
+For many bookings in one day use Appointment / Fixed Time Slot. For packages, ranges and durations open Date-Time / Duration Booking. For fixed blocks open Rental Booking → Per fixed block. See the [type selector guide](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html).
+
+### Why can the cashier change guests but not quantity?
+
+Some products reserve a single unit for the chosen schedule. Use Number of Persons or Person Types to enter the party size. Rentals can offer a separate item quantity.
+
+### Can I book nonconsecutive days?
+
+Yes. Choose Multiple Dates for independent visits, or Multiple Dates + Fixed Time for the same hours on each date. Use One Booking for Many Days for one continuous scheduled trip.
+
+### Why are the visit and invoice totals different?
+
+The booking line can exclude tax. Compare the selected options and subtotal, then check tax, discounts and deposits on the order. The [example](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/overview.html) shows ₹210 for the reservation and ₹247.80 due with tax.
+
+### Can the customer change a POS booking?
+
+For a linked account, My Bookings offers eligible actions according to store policy. A reschedule is a request for review. A cashier can move an eligible reservation through [Calender](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/calendar.html).
+
+### Does cancelling a booking issue a refund?
+
+Review the payment separately. A cancelled reservation can still have a completed order. The customer cancellation policy can also cancel the linked order or add a refund reminder note. Verify the refund record before returning money.
+
+### Can an operator reprint a receipt?
+
+Open Orders → Order History, select the matching order and choose Print Invoice. Verify the outlet printer settings if the format is wrong.
+
+### What if there is no connection?
+
+Take bookings online. Reconnect and wait for POS to check the price and availability before promising a time. Check existing orders before retrying payment. See [Troubleshooting](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/troubleshooting.html).
+
+## Changelog and Version History
+
+Source: https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html
+
+Use the version links or filter by change type. For the current interface, see [POS Home](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/pos-home.html) and [booking types](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/booking-types.html).
+
+### [v4.3.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-3-0)
+
+Latest Release
+
+2026-12-30
+
+- Added — POS Home offers Bookable and Booking Type filters. A location badge opens the address and Google Maps.
+- Added — Single day reservations support resources, guest categories and per-person pricing. Multiple dates can share a timed slot billed hourly or per date.
+- Added — Full days support daily, weekly and monthly pricing. Overnight stays use a nightly rate. Timed bookings support an exact range, duration or package.
+- Added — Appointments support generated slots, breaks, buffers, cutoffs and Retry after a failed check. Events support fixed and repeated sessions with ticket limits.
+- Added — The booking form supports service quantities, extras and fees.
+- Improved — Rentals support weekly, monthly and fixed blocks, pickup choices, security deposits and checks against store time and closures.
+- Improved — Multi-day trips filter schedules by start day. Quotes reflect guest discounts and hide quantity for single-unit bookings.
+- Improved — The calendar checks proposed changes. The cart, orders and receipts carry more reservation details.
+- Improved — Compatibility with Point of Sale 7.4, WooCommerce 11.4 and Booking and Reservation 5.0.0 or later.
+
+### [v4.2.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-2-0)
+
+- Added — Rental workflow and calendar file in booking order email.
+- Improved — Compatibility with Point of Sale 6.4.
+- Fixed — Agenda display and slot creation for multiple appointments on one day.
+
+### [v4.1.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-1-0)
+
+2024-05-30
+
+- Added — Booking cancellation, rescheduling and change notifications.
+- Improved — Monday calendar start, toast messages, dynamic theme colours and HPOS support.
+- Fixed — Twilio notification delivery issue.
+
+### [v4.0.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v4-0-0)
+
+- Added — POS booking calendar, SMS support, product search and pinning.
+- Improved — Cart, order and receipt layout, translation and booking timezone handling.
+
+### [v3.0.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v3-0-0)
+
+- Added — Outlet-specific invoice templates.
+
+### [v2.0.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v2-0-0)
+
+- Added — Invoice support.
+
+### [v1.0.0](https://wpdoc.webkul.com/woocommerce-booking-reservation-pos/pos-booking/changelog.html#v1-0-0)
+
+- Added — First release of WooCommerce POS Booking.
