@@ -1,0 +1,16 @@
+{
+  "name": "Windcave Payment for WooCommerce POS",
+  "short_name": "Windcave",
+  "description": "Connect Windcave to Webkul WooCommerce POS with the free payment add-on. Set up readers, assign an outlet and take card or split payments.",
+  "lang": "en-US",
+  "start_url": "/windcave-payment-for-woocommerce-pos/",
+  "scope": "/windcave-payment-for-woocommerce-pos/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "pos.png",
+      "sizes": "196x196",
+      "type": "image/png"
+    }
+  ]
+}

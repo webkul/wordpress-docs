@@ -1,0 +1,1 @@
+import{d as e,p as r,s,t,u}from"./app-BWmi5_1P.js";var a=JSON.parse(`{"path":"/","title":"","lang":"en-US","frontmatter":{"home":true,"heroText":null,"tagline":null,"actions":[]},"git":{},"filePathRelative":"README.md"}`),o=t({name:`README.md`},[[`render`,function(t,a,o,n,c,l){let i=r(`PaymentHome`);return e(),s(`div`,null,[u(i)])}]]);export{a as _pageData,o as default};

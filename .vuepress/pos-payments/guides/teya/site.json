@@ -1,0 +1,29 @@
+{
+  "title": "Teya POSLink Reader for WooCommerce POS",
+  "description": "Connect a Teya store and card machine to Webkul WooCommerce POS. Choose a machine at each register, take card or split payments and check tips and receipts.",
+  "brand": "Teya",
+  "product": "Teya POSLink Reader",
+  "folder": "teya-reader",
+  "slug": "teya-poslink-reader-for-wc-pos",
+  "minimumPOS": "5.2",
+  "freeAddon": false,
+  "labels": {
+    "gateway": "Gateway settings",
+    "readers": "Store and card machine",
+    "recovery": "Cancellations and retries"
+  },
+  "tagline": "Send the card balance straight to the Teya machine at your counter. Follow the payment on screen and check the tip on the receipt.",
+  "cards": [
+    ["gateway", "Gateway Settings", "Register your store’s return address with Teya and enter the application details in WooCommerce before connecting your merchant account."],
+    ["readers", "Store and Machine", "Sign in to Teya, select the store and match the serial number on the card machine to your default counter."],
+    ["outlets", "Outlet Payments", "Check which outlets offer Teya POSLink and make the payment method available to the cashiers who need it."],
+    ["register", "Cashier Setup", "Open the drawer, check the machine name in the register header and switch counters before the next sale."],
+    ["checkout", "Cash and Card", "Try a split payment example, follow the card machine prompts and see how a tip changes the final receipt."],
+    ["recovery", "Cancellations and Retries", "Check the original order after a lost connection and learn when you can safely ask the customer to try again."]
+  ],
+  "highlights": [
+    ["readers", "Connect a merchant account and choose a default Teya card machine."],
+    ["register", "Let cashiers choose a different machine at each register in the same store."],
+    ["checkout", "Take card and split payments and see terminal tips on the POS receipt."]
+  ]
+}

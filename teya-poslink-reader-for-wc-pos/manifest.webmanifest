@@ -1,0 +1,16 @@
+{
+  "name": "Teya POSLink Reader for WooCommerce POS",
+  "short_name": "Teya",
+  "description": "Connect a Teya store and card machine to Webkul WooCommerce POS. Choose a machine at each register, take card or split payments and check tips and receipts.",
+  "lang": "en-US",
+  "start_url": "/teya-poslink-reader-for-wc-pos/",
+  "scope": "/teya-poslink-reader-for-wc-pos/",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "pos.png",
+      "sizes": "196x196",
+      "type": "image/png"
+    }
+  ]
+}

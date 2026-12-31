@@ -38,6 +38,13 @@ const OVERRIDE = {
     "woocommerce-power-bi-connector": { title: "WooCommerce Power BI Connector" },
 };
 
+const FREE_POS_PAYMENTS = [
+    "sumup-payment-for-woocommerce-pos",
+    "payarc-payment-for-woocommerce-pos",
+    "mercadopago-payment-for-woocommerce-pos",
+    "windcave-payment-for-woocommerce-pos",
+];
+
 const CATEGORY = {
     marketplace: [
         "woocommerce-marketplace",
@@ -47,6 +54,8 @@ const CATEGORY = {
         "pos-for-woocommerce",
         "order-return-and-exchange-for-woocommerce-pos",
         "woocommerce-pos-stripe-reader",
+        ...FREE_POS_PAYMENTS,
+        "teya-poslink-reader-for-wc-pos",
         "square-pos-docs",
         "pos-globalpay-terminal-payment",
         "tranzila-payment-for-woocommerce-pos",
@@ -143,7 +152,7 @@ const cards = guides
         (g) => `          <a class="card" role="listitem" href="/${g.slug}/" data-cat="${g.cat}" data-search="${esc(
             `${g.title} ${g.desc}`.toLowerCase(),
         )}">
-            <span class="eyebrow">User Guide</span>
+            <span class="eyebrow">User Guide${FREE_POS_PAYMENTS.includes(g.slug) ? ' <span class="free-addon">Free add-on</span>' : ""}</span>
             <strong>${esc(g.title)}</strong>
             <span class="card-desc">${esc(g.desc)}</span>
             <span class="card-cta">Read the guide &rarr;</span>
